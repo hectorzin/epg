@@ -55,7 +55,7 @@ class XtreamDisplayAliasTests(unittest.TestCase):
         )
         for n in range(6, 14):
             self.assertEqual(aliases[f"MovistarPlus.chap{n - 1}"], [f"M+LCAMPEON{n}"])
-        self.assertEqual(aliases["Orange.11178"], ["TOP BARÇA HD"])
+        self.assertEqual(aliases["Orange.11178"], ["TOP BARÇA HD", "TOP BARÇA"])
         self.assertEqual(aliases["Rally.TV.de"], ["DAZN RALLY TV"])
 
     def test_spanish_first_alias_entries_are_preserved(self):
