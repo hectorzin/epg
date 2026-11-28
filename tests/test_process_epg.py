@@ -1,9 +1,11 @@
 import copy
+import io
 import importlib.util
 import json
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stderr
 from pathlib import Path
 from unittest.mock import patch
 
@@ -123,8 +125,14 @@ class EpgUpdateTests(unittest.TestCase):
                 b'<channel id="ch119"><display-name>Channel 119</display-name></channel>',
                 b'<channel id="ch119"><display-name>Channel 119</display-name></channel><channel id="antena3.es"><display-name>Other</display-name></channel>',
             ), self.aliases, xtream_aliases={"antena3.es": "ch0"})
+        result, channels, programmes = epg.merge(
+            sample(), self.aliases, xtream_aliases={"antena3.es": "missing"}
+        )
+        root = epg.parse_xml(result, "result")
+        self.assertEqual((channels, programmes), (120, 3000))
+        self.assertIsNone(root.find("channel[@id='antena3.es']"))
         with self.assertRaisesRegex(epg.EpgError, "unknown original channel"):
-            epg.merge(sample(), self.aliases, xtream_aliases={"antena3.es": "missing"})
+            epg.merge(sample(), self.aliases, xtream_aliases={"ch1": "missing"})
         with self.assertRaisesRegex(epg.EpgError, "empty or NULL"):
             epg.merge(sample(), self.aliases, xtream_aliases={"NULL": "ch0"})
 
@@ -461,15 +469,53 @@ class EpgUpdateTests(unittest.TestCase):
         self.assertIsNone(root.find("channel[@id='panel.x']"))
         self.assertEqual((channels, programmes), (1, 1))
 
-    def test_strict_mode_rejects_configured_xtream_with_missing_original(self):
+    def test_missing_configured_xtream_original_is_warned_and_skipped(self):
         xml = (
             b'<?xml version="1.0"?><tv>'
             b'<channel id="ch1"><display-name>One</display-name></channel>'
             b'<programme start="20261115000000 +0000" stop="20261115010000 +0000" channel="ch1">'
             b"<title>News</title></programme></tv>"
         )
-        with self.assertRaisesRegex(epg.EpgError, "unknown original channel"):
-            epg.merge(xml, {}, xtream_aliases={"panel.x": "missing.original"}, min_channels=1, min_programmes=1)
+        warnings = io.StringIO()
+        with redirect_stderr(warnings):
+            result, channels, programmes = epg.merge(
+                xml,
+                {},
+                xtream_aliases={"cima.es.tvg": "ElPais.36"},
+                min_channels=1,
+                min_programmes=1,
+            )
+        root = epg.parse_xml(result, "result")
+        self.assertEqual((channels, programmes), (1, 1))
+        self.assertEqual([c.get("id") for c in root.findall("channel")], ["ch1"])
+        self.assertEqual(
+            [epg._programme_fingerprint(p) for p in root.findall("programme")],
+            [epg._programme_fingerprint(p) for p in epg.parse_xml(xml, "source").findall("programme")],
+        )
+        self.assertIn("cima.es.tvg", warnings.getvalue())
+        self.assertIn("ElPais.36", warnings.getvalue())
+
+    def test_missing_configured_original_is_not_resolved_by_catalog_name(self):
+        root = epg.parse_xml(
+            b'<?xml version="1.0"?><tv><channel id="ch1"><display-name>TVG</display-name></channel>'
+            b'<programme start="20261115000000 +0000" stop="20261115010000 +0000" channel="ch1">'
+            b"<title>News</title></programme></tv>",
+            "src",
+        )
+        warnings = io.StringIO()
+        with redirect_stderr(warnings):
+            resolved, summary = epg.resolve_xtream_catalog(
+                root,
+                [xtream_channel("cima.es.tvg", "TVG", "cima.es.tvg")],
+                {},
+                {"cima.es.tvg": "ElPais.36"},
+                auto_region="ES",
+            )
+        self.assertNotIn("cima.es.tvg", resolved)
+        self.assertEqual(summary["skipped_configured_xtream"], 1)
+        self.assertEqual(summary["new_aliases"], 0)
+        self.assertIn("cima.es.tvg", warnings.getvalue())
+        self.assertIn("ElPais.36", warnings.getvalue())
 
     def test_regional_xtream_uses_stem_fallback_when_feed_suffix_differs(self):
         xml = (

@@ -253,6 +253,18 @@ def filter_configured_xtream_aliases(
     for xtream_id, original_id in configured.items():
         target = pick_canonical_original(original_id, original_pool)
         if target is None:
+            if pick_canonical_original(original_id, channel_ids) is None:
+                if xtream_id in channel_ids:
+                    raise EpgError(
+                        f"configured Xtream alias {xtream_id} collides with an original channel ID"
+                    )
+                skipped.append(xtream_id)
+                print(
+                    f"WARNING: Skipping configured Xtream alias {xtream_id}: "
+                    f"original channel {original_id} is absent from the input XMLTV",
+                    file=sys.stderr,
+                )
+                continue
             if tolerate_missing_original:
                 skipped.append(xtream_id)
                 continue
@@ -346,7 +358,10 @@ def resolve_xtream_catalog(
 
     # Existing curated mappings remain authoritative only when all catalog uses
     # consistently support the same destination name.
+    skipped_configured_ids = set(skipped_configured)
     for xtream_id, original_id in configured_aliases.items():
+        if xtream_id in skipped_configured_ids:
+            continue
         rows = groups.get(xtream_id)
         if not rows:
             continue
