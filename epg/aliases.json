@@ -469,9 +469,7 @@
     "À Punt 2"
   ],
   "csurOrange": [
-    "Canal Sur",
-    "Canal Sur 2",
-    "Canal Sur Internacional"
+    "Canal Sur"
   ],
   "andatv": [
     "Andalucía TV"
@@ -490,8 +488,7 @@
   ],
   "tvg2": [
     "TVG 2",
-    "TVG 2 Internacional",
-    "TVG"
+    "TVG 2 Internacional"
   ],
   "extre": [
     "Canal Extremadura"
@@ -654,10 +651,22 @@
     "MTV ESPANA",
     "MTV ESPANA FULL HD"
   ],
-  "ElPais.521": [
-    "TPA 7 Asturias"
-  ],
   "MovistarPlus.veo7": [
     "Veo 7"
+  ],
+  "aragon": [
+    "Aragón TV Internacional"
+  ],
+  "canar": [
+    "Televisión Canaria"
+  ],
+  "btv": [
+    "Betevé Barcelona"
+  ],
+  "7tvmur": [
+    "La 7 Murcia"
+  ],
+  "tpa": [
+    "TPA 7 Asturias"
   ]
 }
