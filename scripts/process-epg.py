@@ -45,6 +45,7 @@ EXPECTED_ALIAS_COUNT = 66
 MIN_ALIAS_IDS = 60
 ID_RE = re.compile(r"^[^\s<>\"']+$")
 XTREAM_NULLS = {"null", "none", "undefined"}
+EQUIVALENCE_COMMENT_PREFIX = "dispatcharr-equivalent-ids-v1:"
 XTREAM_CATALOG_FIELDS = {"xtream_id", "name", "epg_id", "category"}
 COUNTRY_CODES = ("AF", "AR", "BE", "CA", "DE", "DZ", "ES", "FR", "GB", "IT", "MA", "NL", "PR", "PT", "TN", "TR", "UK")
 COUNTRY_PREFIX_RE = re.compile(
@@ -68,7 +69,8 @@ def parse_xml(data: bytes, label: str) -> ET.Element:
     if b"<!DOCTYPE" in data.upper() or b"<!ENTITY" in data.upper():
         raise EpgError(f"{label}: DTD and entity declarations are not accepted")
     try:
-        root = ET.fromstring(data)
+        parser = ET.XMLParser(target=ET.TreeBuilder(insert_comments=True))
+        root = ET.fromstring(data, parser=parser)
     except ET.ParseError as exc:
         raise EpgError(f"{label}: malformed or truncated XML ({exc})") from exc
     if root.tag != "tv":
@@ -594,9 +596,29 @@ def merge(
             duplicate = _programme_with_channel(programme, xtream_id)
             root.append(duplicate)
 
+    # XML comments carry clone identity without adding non-DTD elements or
+    # changing IDs, display names, or programme records. XMLTV readers
+    # ignore these comments.
+    equivalence_groups: dict[str, set[str]] = {}
+    for xtream_id, original_id in alias_destinations.items():
+        if xtream_id != original_id and original_id in channels:
+            equivalence_groups.setdefault(original_id, {original_id}).add(xtream_id)
+    equivalences_complete = True
+    for group in equivalence_groups.values():
+        group_ids = sorted(group, key=str.casefold)
+        for channel_id in group_ids:
+            channel = channels[channel_id]
+            expected_comment = EQUIVALENCE_COMMENT_PREFIX + json.dumps(
+                group_ids, ensure_ascii=True, separators=(",", ":")
+            ).encode("utf-8").hex()
+            existing_comments = {node.text or "" for node in channel if node.tag is ET.Comment}
+            if expected_comment not in existing_comments:
+                ET.SubElement(channel, ET.Comment).text = expected_comment
+                equivalences_complete = False
+
     channel_order_fixed = normalize_channels_in_tree(root)
     has_new_xtream_ids = any(xtream_id != original_id for xtream_id, original_id in alias_destinations.items())
-    if aliases_complete and not has_new_xtream_ids and not channel_order_fixed:
+    if aliases_complete and equivalences_complete and not has_new_xtream_ids and not channel_order_fixed:
         result = source
     else:
         result = ET.tostring(root, encoding="utf-8", xml_declaration=True) + b"\n"
@@ -614,6 +636,15 @@ def merge(
         actual = [node.text for node in final_channels[channel_id].findall("display-name")]
         if any(name not in actual for name in names):
             raise EpgError(f"alias verification failed for channel {channel_id}")
+    for group in equivalence_groups.values():
+        expected_ids = sorted(group, key=str.casefold)
+        for channel_id in expected_ids:
+            comments = [node.text or "" for node in final_channels[channel_id] if node.tag is ET.Comment]
+            expected_comment = EQUIVALENCE_COMMENT_PREFIX + json.dumps(
+                expected_ids, ensure_ascii=True, separators=(",", ":")
+            ).encode("utf-8").hex()
+            if expected_comment not in comments:
+                raise EpgError(f"equivalent ID verification failed for channel {channel_id}")
     for xtream_id, original_id in alias_destinations.items():
         if xtream_id not in final_channels:
             raise EpgError(f"Xtream channel verification failed for {xtream_id}")

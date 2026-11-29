@@ -167,7 +167,8 @@ def filter_programmes(result: ET.Element, window_start: datetime, window_end: da
 
 
 def read_guide(path):
-    root = ET.parse(path).getroot()
+    parser = ET.XMLParser(target=ET.TreeBuilder(insert_comments=True))
+    root = ET.parse(path, parser=parser).getroot()
     if root.tag != 'tv':
         raise ValueError(f'{path}: expected <tv> root')
     channel_ids = [c.get('id') for c in root.findall('channel')]
