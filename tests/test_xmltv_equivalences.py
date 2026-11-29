@@ -97,6 +97,7 @@ class XmltvEquivalenceTests(unittest.TestCase):
         }
         for original, clones in expected.items():
             self.assertEqual({clone for clone, target in catalog.items() if target == original}, clones)
+        self.assertNotIn("cima.es.indie", catalog)
 
 
 if __name__ == "__main__":

@@ -49,6 +49,8 @@ class XtreamDisplayAliasTests(unittest.TestCase):
         self.assertIn("DAZN LALIGA HD+", aliases["daznli"])
         self.assertIn("DAZN LALIGA HD 235", aliases["daznli"])
         self.assertIn("M.LCAMPEONES HD+", aliases["chapio"])
+        self.assertIn("UEFA Champions League", aliases["chapio"])
+        self.assertIn("M. LaLiga", aliases["mliga"])
         self.assertEqual(
             aliases["mhits"],
             ["M+ Series", "M+ Series 2", "M+ SERIES FULL HD", "M+ SERIES 4K"],
@@ -100,6 +102,8 @@ class XtreamDisplayAliasTests(unittest.TestCase):
                 "LA 1 HD",
                 "LA 1 UHD",
                 "M+ VAMOS HD",
+                "UEFA Champions League",
+                "M. LaLiga",
             ],
             "gb": ["UK Bloomberg TV", "UK Sky Sports Arena SD", "UK W"],
             "nl": ["NL TV Oost 4K", "NL RTV Noord HD", "NL RTV Noord 4K", "NL RTV Utrecht HD"],

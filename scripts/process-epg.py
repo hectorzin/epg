@@ -26,6 +26,7 @@ from es_xtream_policy import (  # noqa: E402
     denied_xtream_epg_resolve_ids,
     epg_empty_channel_ids,
     filter_denied_xtream_aliases,
+    invalid_display_names,
     loop_panel_display_names,
     merge_curated_display_aliases,
     prune_loop_panel_display_names,
@@ -736,6 +737,7 @@ def main() -> int:
             if denied_resolve:
                 purge_denied_epg_resolve_channels(source_root, denied_resolve)
             prune_loop_panel_display_names(source_root, loop_panel_display_names())
+            prune_loop_panel_display_names(source_root, invalid_display_names())
             empty_ids = epg_empty_channel_ids()
             if empty_ids:
                 purge_channel_programmes(source_root, empty_ids)

@@ -76,6 +76,11 @@ def loop_panel_display_names() -> frozenset[str]:
     return frozenset(str(x) for x in raw)
 
 
+def invalid_display_names() -> frozenset[str]:
+    raw = load_es_xtream_policy().get("invalid_display_names") or []
+    return frozenset(str(x) for x in raw)
+
+
 def purge_denied_epg_resolve_channels(root, denied: frozenset[str]) -> int:
     if not denied:
         return 0
@@ -101,6 +106,10 @@ def prune_loop_panel_display_names(root, names: frozenset[str]) -> int:
                 channel.remove(node)
                 pruned += 1
     return pruned
+
+
+def prune_invalid_display_names(root, names: frozenset[str]) -> int:
+    return prune_loop_panel_display_names(root, names)
 
 
 def purge_channel_programmes(root, channel_ids: frozenset[str]) -> int:

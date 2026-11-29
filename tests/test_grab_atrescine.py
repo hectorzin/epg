@@ -34,7 +34,7 @@ class GrabAtrescineTests(unittest.TestCase):
 
     def test_pluto_catalog_covers_all_hex_ids(self):
         pluto_ids = fast.fast_provider_channel_ids()["Pluto TV"]
-        self.assertEqual(len(pluto_ids), 36)
+        self.assertEqual(len(pluto_ids), 37)
         for channel_id in pluto_ids:
             self.assertGreaterEqual(len(channel_id), 20)
 

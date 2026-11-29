@@ -27,6 +27,43 @@ def guide(channel, title, *, start='20261117010000 +0000', stop='20261117020000 
 
 
 class NationalGuideMergeTests(unittest.TestCase):
+    def test_global_policy_keeps_canonical_ids_and_removes_unverified_clone_aliases(self):
+        root = ET.Element('tv')
+        mindi = ET.SubElement(root, 'channel', id='mindi')
+        ET.SubElement(mindi, 'display-name').text = 'M+ Indie'
+        ET.SubElement(mindi, 'display-name').text = 'M+ Indie 2'
+        indie_clone = ET.SubElement(root, 'channel', id='cima.es.indie')
+        ET.SubElement(indie_clone, 'display-name').text = 'M+ Indie 2'
+        tvg2_clone = ET.SubElement(root, 'channel', id='TVG2.es@SD')
+        ET.SubElement(tvg2_clone, 'display-name').text = 'TVG 2 Internacional'
+        tvg_unverified = ET.SubElement(root, 'channel', id='cima.es.tvg')
+        ET.SubElement(tvg_unverified, 'display-name').text = 'TVG'
+        tvg2 = ET.SubElement(root, 'channel', id='tvg2')
+        ET.SubElement(tvg2, 'display-name').text = 'TVG 2 Internacional'
+        for channel_id in ('mindi', 'cima.es.indie', 'TVG2.es@SD', 'cima.es.tvg', 'tvg2'):
+            programme = ET.SubElement(
+                root,
+                'programme',
+                channel=channel_id,
+                start='20261117010000 +0000',
+                stop='20261117020000 +0000',
+            )
+            ET.SubElement(programme, 'title').text = channel_id
+
+        module.apply_global_channel_policy(root)
+
+        channels = {node.get('id'): node for node in root.findall('channel')}
+        self.assertEqual(set(channels), {'mindi', 'tvg2'})
+        self.assertEqual(
+            [node.text for node in channels['mindi'].findall('display-name')],
+            ['M+ Indie'],
+        )
+        self.assertEqual(
+            [node.text for node in channels['tvg2'].findall('display-name')],
+            [],
+        )
+        self.assertEqual({p.get('channel') for p in root.findall('programme')}, {'mindi', 'tvg2'})
+
     def test_discover_national_guides_ignores_global_and_empty_files(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)

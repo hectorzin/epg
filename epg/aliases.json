@@ -113,20 +113,17 @@
   "cpacci": [
     "M+ ACCION FULL HD",
     "M+ Acción",
-    "M+ ACCION 4K",
-    "M+ Acción 3"
+    "M+ ACCION 4K"
   ],
   "cpcole": [
     "M+ DRAMA FULL HD",
     "M+ Drama",
-    "M+ DRAMA 4K",
-    "M+ Drama 3"
+    "M+ DRAMA 4K"
   ],
   "cpcome": [
     "M+ COMEDIA FULL HD",
     "M+ Comedia",
-    "M+ COMEDIA 4K",
-    "M+ Comedia 2"
+    "M+ COMEDIA 4K"
   ],
   "cpdep": [
     "M+ DEPORTES FULL HD",
@@ -160,9 +157,7 @@
   ],
   "dcesp": [
     "M+ Cine Español FULL HD",
-    "M+ Cine Español",
-    "M+ Cine Español 2",
-    "M+ Cine Español 3"
+    "M+ Cine Español"
   ],
   "dcr": [
     "DISCOVERY FULL HD"
@@ -288,9 +283,7 @@
   ],
   "mclas": [
     "M+ CLASICOS FULL HD",
-    "M+ Clásicos",
-    "M+ Clásicos 3",
-    "M+ Clásicos 2"
+    "M+ Clásicos"
   ],
   "mhits": [
     "M+ Series",
@@ -301,8 +294,7 @@
   "mindi": [
     "M+ Indie FULL HD",
     "M+ Indie",
-    "M+ Indie 4K",
-    "M+ Indie 2"
+    "M+ Indie 4K"
   ],
   "mligs": [
     "LALIGA TV HYPERMOTION FULL HD",
@@ -336,10 +328,7 @@
   "mv1": [
     "M+ Estrenos FULL HD",
     "M+ Estrenos",
-    "M+ Estrenos 4K",
-    "M+ Estrenos 2",
-    "M+ Cine",
-    "M+ Cine Selección"
+    "M+ Estrenos 4K"
   ],
   "mvf1": [
     "DAZN F1 FULL HD",
@@ -399,11 +388,6 @@
     "#VAMOS HD",
     "M+ VAMOS HD",
     "M+ VAMOS"
-  ],
-  "mellav": [
-    "M+ VAMOS 3 HD",
-    "M+VAMOS 3 4K",
-    "M+ VAMOS 3 FULL HD"
   ],
   "CanalCocina.es": [
     "CANAL COCINA FULL HD",
@@ -487,8 +471,7 @@
     "TVG"
   ],
   "tvg2": [
-    "TVG 2",
-    "TVG 2 Internacional"
+    "TVG 2"
   ],
   "extre": [
     "Canal Extremadura"
@@ -641,8 +624,7 @@
   ],
   "cima.es.a3cine": [
     "Atrescine",
-    "Atrescine 2",
-    "Atrescine Internacional"
+    "Atrescine 2"
   ],
   "6086d3f420fc8500075f8dbf": [
     "Runtime Cine"

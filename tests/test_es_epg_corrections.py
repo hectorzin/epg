@@ -29,10 +29,20 @@ class SpanishLoopEpgTests(unittest.TestCase):
         self.assertNotIn("M+ Acción 2", aliases.get("cpacci", []))
         self.assertNotIn("M+ Drama 2", aliases.get("cpcole", []))
 
-    def test_mv1_covers_cine_panel_streams(self):
+    def test_questionable_movistar_variants_are_not_identity_aliases(self):
         aliases = json.loads(ALIASES.read_text(encoding="utf-8"))
-        self.assertIn("M+ Cine", aliases["mv1"])
-        self.assertIn("M+ Cine Selección", aliases["mv1"])
+        self.assertNotIn("M+ Cine", aliases["mv1"])
+        self.assertNotIn("M+ Cine Selección", aliases["mv1"])
+        self.assertNotIn("M+ Acción 3", aliases["cpacci"])
+        self.assertNotIn("M+ Comedia 2", aliases["cpcome"])
+        self.assertNotIn("M+ Drama 3", aliases["cpcole"])
+        self.assertNotIn("M+ Clásicos 2", aliases["mclas"])
+        self.assertNotIn("M+ Cine Español 2", aliases["dcesp"])
+        self.assertNotIn("M+ VAMOS 3 HD", aliases.get("mellav", []))
+        self.assertNotIn("M+ Indie 2", aliases["mindi"])
+        self.assertNotIn("TVG 2 Internacional", aliases["tvg2"])
+        # The official Atres grid is the documented source for both display names.
+        self.assertIn("Atrescine 2", aliases["cima.es.a3cine"])
 
     def test_virtual_panel_ids_are_blocked_from_resolution(self):
         blocked = policy_mod.denied_xtream_epg_resolve_ids()
@@ -51,6 +61,11 @@ class SpanishLoopEpgTests(unittest.TestCase):
         xtream = json.loads(XTREAM.read_text(encoding="utf-8"))
         self.assertEqual(xtream.get("movistarplus.es"), "MovistarPlus.freeli")
         self.assertEqual(xtream.get("cima.es.bbchistory"), "MovistarPlus.bbhis")
+        self.assertNotIn("cima.es.tvg", xtream)
+        self.assertNotIn("cima.es.indie", xtream)
+        self.assertNotIn("TVG2.es@SD", xtream)
+        self.assertIn("TVG2.es@SD", policy_mod.denied_xtream_clone_ids())
+        self.assertIn("cima.es.tvg", policy_mod.denied_xtream_clone_ids())
 
     def test_runtime_cine_pluto_id_is_curated(self):
         runtime_id = "6086d3f420fc8500075f8dbf"

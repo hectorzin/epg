@@ -9,12 +9,15 @@
     "24horas.es",
     "aragontvint.es",
     "canalsur.es",
+    "cima.es.indie",
+    "cima.es.tvg",
     "movistardcine.es",
     "movistarestrenos.es",
     "moviestardrama.es",
     "movistaraccion.es",
     "movistarcomedia.es",
-    "movistarclasicos.es"
+    "movistarclasicos.es",
+    "TVG2.es@SD"
   ],
   "pending_equivalences": [
     {
@@ -42,6 +45,21 @@
       "stream": "Cima thematic / saga channels",
       "provider_epg_id": "cima.es.*",
       "reason": "Virtual feeds without validated programming; no auto clone."
+    },
+    {
+      "stream": "M+ Indie 2",
+      "provider_epg_id": "cima.es.indie",
+      "reason": "The ID was cloned from mindi, so identical schedules are not independent evidence; panel matching marks it ambiguous. Do not use it as an equivalence."
+    },
+    {
+      "stream": "TVG 2 Internacional",
+      "provider_epg_id": "TVG2.es@SD",
+      "reason": "The ID's schedule was cloned from tvg2 and cannot validate identity independently; international equivalence is unconfirmed. Do not use it as a clone."
+    },
+    {
+      "stream": "TVG",
+      "provider_epg_id": "cima.es.tvg",
+      "reason": "No programmed source validates the previous ElPais.36 target; keep TVG separate from TVG 2 until identity is proven."
     },
     {
       "stream": "M+ Iberian Screen",
@@ -160,5 +178,23 @@
     "Rakuten TV Top 2",
     "Marvel Studios 1",
     "FOX FULL HD"
+  ],
+  "invalid_display_names": [
+    "M+ Acción 3",
+    "M+ Comedia 2",
+    "M+ Drama 3",
+    "M+ Cine Español 2",
+    "M+ Cine Español 3",
+    "M+ Clásicos 2",
+    "M+ Clásicos 3",
+    "M+ Estrenos 2",
+    "M+ Cine",
+    "M+ Cine Selección",
+    "M+ VAMOS 3 HD",
+    "M+ Indie 2",
+    "M+VAMOS 3 4K",
+    "M+ VAMOS 3 FULL HD",
+    "TVG 2 Internacional",
+    "Atrescine Internacional"
   ]
 }

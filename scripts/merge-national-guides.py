@@ -18,6 +18,14 @@ if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
 from guide_layout import national_guide_dir  # noqa: E402
+from es_xtream_policy import (  # noqa: E402
+    apply_channel_id_renames,
+    channel_renames,
+    denied_xtream_clone_ids,
+    invalid_display_names,
+    prune_invalid_display_names,
+    purge_denied_clone_channels,
+)
 from xmltv_channel import normalize_channel_children  # noqa: E402
 
 NATIONAL_GUIDE_PATTERN = re.compile(r'^(?:guide-[a-z]{2}|guide-arabic)\.xml$', re.IGNORECASE)
@@ -239,6 +247,13 @@ def parse_reference_date(value: str) -> datetime:
     return when.replace(tzinfo=MADRID)
 
 
+def apply_global_channel_policy(root: ET.Element) -> None:
+    """Apply stable ID corrections and remove aliases without proven identity."""
+    apply_channel_id_renames(root, channel_renames())
+    purge_denied_clone_channels(root, denied_xtream_clone_ids())
+    prune_invalid_display_names(root, invalid_display_names())
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -267,18 +282,7 @@ def main():
         reference=args.reference_date,
         trim_tomorrow_metadata=not args.no_trim_tomorrow_metadata,
     )
-    _scripts = Path(__file__).resolve().parent
-    if str(_scripts) not in sys.path:
-        sys.path.insert(0, str(_scripts))
-    from es_xtream_policy import (  # noqa: WPS433
-        apply_channel_id_renames,
-        channel_renames,
-        denied_xtream_clone_ids,
-        purge_denied_clone_channels,
-    )
-
-    apply_channel_id_renames(merged, channel_renames())
-    purge_denied_clone_channels(merged, denied_xtream_clone_ids())
+    apply_global_channel_policy(merged)
     window_start, window_end = madrid_two_day_window(args.reference_date)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     ET.indent(merged, space='  ')
