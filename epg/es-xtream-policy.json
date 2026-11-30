@@ -179,22 +179,5 @@
     "Marvel Studios 1",
     "FOX FULL HD"
   ],
-  "invalid_display_names": [
-    "M+ Acción 3",
-    "M+ Comedia 2",
-    "M+ Drama 3",
-    "M+ Cine Español 2",
-    "M+ Cine Español 3",
-    "M+ Clásicos 2",
-    "M+ Clásicos 3",
-    "M+ Estrenos 2",
-    "M+ Cine",
-    "M+ Cine Selección",
-    "M+ VAMOS 3 HD",
-    "M+ Indie 2",
-    "M+VAMOS 3 4K",
-    "M+ VAMOS 3 FULL HD",
-    "TVG 2 Internacional",
-    "Atrescine Internacional"
-  ]
+  "invalid_display_names": []
 }

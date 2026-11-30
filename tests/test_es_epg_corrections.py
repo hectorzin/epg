@@ -3,9 +3,12 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
@@ -21,6 +24,12 @@ POLICY_SPEC = importlib.util.spec_from_file_location("es_xtream_policy", SCRIPTS
 policy_mod = importlib.util.module_from_spec(POLICY_SPEC)
 POLICY_SPEC.loader.exec_module(policy_mod)
 
+MERGE_SPEC = importlib.util.spec_from_file_location(
+    "merge_national_guides", SCRIPTS / "merge-national-guides.py"
+)
+national_merge = importlib.util.module_from_spec(MERGE_SPEC)
+MERGE_SPEC.loader.exec_module(national_merge)
+
 
 class SpanishLoopEpgTests(unittest.TestCase):
     def test_skysho_not_used_as_xtream_bucket(self):
@@ -29,20 +38,83 @@ class SpanishLoopEpgTests(unittest.TestCase):
         self.assertNotIn("M+ Acción 2", aliases.get("cpacci", []))
         self.assertNotIn("M+ Drama 2", aliases.get("cpcole", []))
 
-    def test_questionable_movistar_variants_are_not_identity_aliases(self):
+    def test_owner_configured_aliases_are_restored_without_xtream_clones(self):
         aliases = json.loads(ALIASES.read_text(encoding="utf-8"))
-        self.assertNotIn("M+ Cine", aliases["mv1"])
-        self.assertNotIn("M+ Cine Selección", aliases["mv1"])
-        self.assertNotIn("M+ Acción 3", aliases["cpacci"])
-        self.assertNotIn("M+ Comedia 2", aliases["cpcome"])
-        self.assertNotIn("M+ Drama 3", aliases["cpcole"])
-        self.assertNotIn("M+ Clásicos 2", aliases["mclas"])
-        self.assertNotIn("M+ Cine Español 2", aliases["dcesp"])
-        self.assertNotIn("M+ VAMOS 3 HD", aliases.get("mellav", []))
-        self.assertNotIn("M+ Indie 2", aliases["mindi"])
-        self.assertNotIn("TVG 2 Internacional", aliases["tvg2"])
-        # The official Atres grid is the documented source for both display names.
+        expected = {
+            "mv1": ["M+ Estrenos 2", "M+ Cine", "M+ Cine Selecci\u00f3n"],
+            "dcesp": ["M+ Cine Espa\u00f1ol 2", "M+ Cine Espa\u00f1ol 3"],
+            "cpacci": ["M+ Acci\u00f3n 3"], "cpcome": ["M+ Comedia 2"],
+            "cpcole": ["M+ Drama 3"], "mclas": ["M+ Cl\u00e1sicos 2", "M+ Cl\u00e1sicos 3"],
+            "mindi": ["M+ Indie 2"],
+            "mellav": ["M+ VAMOS 3 HD", "M+VAMOS 3 4K", "M+ VAMOS 3 FULL HD"],
+            "tvg2": ["TVG 2 Internacional"],
+            "cima.es.a3cine": ["Atrescine Internacional"],
+            "csurOrange": ["Canal Sur Internacional"],
+        }
+        for channel_id, names in expected.items():
+            for name in names:
+                with self.subTest(channel_id=channel_id, name=name):
+                    self.assertIn(name, aliases[channel_id])
+        invalid = policy_mod.invalid_display_names()
+        restored_names = {n for values in expected.values() for n in values}
+        self.assertFalse(restored_names & invalid)
+        self.assertFalse(restored_names & policy_mod.loop_panel_display_names())
+        xtream = json.loads(XTREAM.read_text(encoding="utf-8"))
+        for clone_id in ("movistarestrenos.es", "movistaraccion.es", "cima.es.indie", "TVG2.es@SD"):
+            self.assertNotIn(clone_id, xtream)
         self.assertIn("Atrescine 2", aliases["cima.es.a3cine"])
+
+    def test_explicitly_separate_channels_remain_separate(self):
+        aliases = json.loads(ALIASES.read_text(encoding="utf-8"))
+        self.assertNotIn("M+ Drama 2", aliases["cpcole"])
+        self.assertNotIn("M+ Acci\u00f3n 2", aliases["cpacci"])
+        self.assertNotIn("Canal Sur 2", aliases["csurOrange"])
+        self.assertNotIn("TVG", aliases["tvg2"])
+        self.assertIn("TVG", aliases["ElPais.36"])
+        self.assertNotIn("M+ Terror", [name for names in aliases.values() for name in names])
+        self.assertIn("Dark", aliases["Dark.es"])
+
+    def test_restored_names_survive_spanish_and_global_xmltv_generation(self):
+        aliases = json.loads(ALIASES.read_text(encoding="utf-8"))
+        ids = (
+            "mv1", "dcesp", "cpacci", "cpcome", "cpcole", "mclas", "mindi",
+            "mellav", "tvg2", "cima.es.a3cine", "csurOrange",
+        )
+        expected = {
+            "M+ Estrenos 2", "M+ Cine", "M+ Cine Selección", "M+ Cine Español 2",
+            "M+ Cine Español 3", "M+ Acción 3", "M+ Comedia 2", "M+ Drama 3",
+            "M+ Clásicos 2", "M+ Clásicos 3", "M+ Indie 2", "M+ VAMOS 3 HD",
+            "M+VAMOS 3 4K", "M+ VAMOS 3 FULL HD", "TVG 2 Internacional",
+            "Atrescine Internacional", "Canal Sur Internacional",
+        }
+        channels = "".join(
+            f'<channel id="{channel_id}"><display-name>Base {channel_id}</display-name></channel>'
+            for channel_id in ids
+        )
+        programme = (
+            '<programme start="20261130100000 +0100" stop="20261130110000 +0100" '
+            'channel="mv1"><title>Test programme</title></programme>'
+        )
+        source = f'<?xml version="1.0"?><tv>{channels}{programme}</tv>'.encode("utf-8")
+        selected_aliases = {channel_id: aliases[channel_id] for channel_id in ids}
+        spanish, _, _ = epg.merge(
+            source, selected_aliases, min_channels=0, min_programmes=0, alias_mode="relaxed"
+        )
+        spanish_root = ET.fromstring(spanish)
+        spanish_names = {element.text for element in spanish_root.findall("channel/display-name")}
+        self.assertTrue(expected <= spanish_names)
+
+        with tempfile.TemporaryDirectory() as directory:
+            national_path = Path(directory) / "guide-es.xml"
+            national_path.write_bytes(spanish)
+            global_root = national_merge.merge(
+                [national_path],
+                reference=datetime(2026, 11, 30, 12, tzinfo=ZoneInfo("Europe/Madrid")),
+                trim_tomorrow_metadata=False,
+            )
+            national_merge.apply_global_channel_policy(global_root)
+        global_names = {element.text for element in global_root.findall("channel/display-name")}
+        self.assertTrue(expected <= global_names)
 
     def test_virtual_panel_ids_are_blocked_from_resolution(self):
         blocked = policy_mod.denied_xtream_epg_resolve_ids()

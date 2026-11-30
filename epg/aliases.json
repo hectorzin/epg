@@ -113,17 +113,20 @@
   "cpacci": [
     "M+ ACCION FULL HD",
     "M+ Acción",
-    "M+ ACCION 4K"
+    "M+ ACCION 4K",
+    "M+ Acción 3"
   ],
   "cpcole": [
     "M+ DRAMA FULL HD",
     "M+ Drama",
-    "M+ DRAMA 4K"
+    "M+ DRAMA 4K",
+    "M+ Drama 3"
   ],
   "cpcome": [
     "M+ COMEDIA FULL HD",
     "M+ Comedia",
-    "M+ COMEDIA 4K"
+    "M+ COMEDIA 4K",
+    "M+ Comedia 2"
   ],
   "cpdep": [
     "M+ DEPORTES FULL HD",
@@ -157,7 +160,9 @@
   ],
   "dcesp": [
     "M+ Cine Español FULL HD",
-    "M+ Cine Español"
+    "M+ Cine Español",
+    "M+ Cine Español 2",
+    "M+ Cine Español 3"
   ],
   "dcr": [
     "DISCOVERY FULL HD"
@@ -283,7 +288,9 @@
   ],
   "mclas": [
     "M+ CLASICOS FULL HD",
-    "M+ Clásicos"
+    "M+ Clásicos",
+    "M+ Clásicos 3",
+    "M+ Clásicos 2"
   ],
   "mhits": [
     "M+ Series",
@@ -294,7 +301,8 @@
   "mindi": [
     "M+ Indie FULL HD",
     "M+ Indie",
-    "M+ Indie 4K"
+    "M+ Indie 4K",
+    "M+ Indie 2"
   ],
   "mligs": [
     "LALIGA TV HYPERMOTION FULL HD",
@@ -328,7 +336,10 @@
   "mv1": [
     "M+ Estrenos FULL HD",
     "M+ Estrenos",
-    "M+ Estrenos 4K"
+    "M+ Estrenos 4K",
+    "M+ Estrenos 2",
+    "M+ Cine",
+    "M+ Cine Selección"
   ],
   "mvf1": [
     "DAZN F1 FULL HD",
@@ -453,7 +464,8 @@
     "À Punt 2"
   ],
   "csurOrange": [
-    "Canal Sur"
+    "Canal Sur",
+    "Canal Sur Internacional"
   ],
   "andatv": [
     "Andalucía TV"
@@ -471,7 +483,8 @@
     "TVG"
   ],
   "tvg2": [
-    "TVG 2"
+    "TVG 2",
+    "TVG 2 Internacional"
   ],
   "extre": [
     "Canal Extremadura"
@@ -624,7 +637,8 @@
   ],
   "cima.es.a3cine": [
     "Atrescine",
-    "Atrescine 2"
+    "Atrescine 2",
+    "Atrescine Internacional"
   ],
   "6086d3f420fc8500075f8dbf": [
     "Runtime Cine"
@@ -650,5 +664,10 @@
   ],
   "tpa": [
     "TPA 7 Asturias"
+  ],
+  "mellav": [
+    "M+ VAMOS 3 HD",
+    "M+VAMOS 3 4K",
+    "M+ VAMOS 3 FULL HD"
   ]
 }
