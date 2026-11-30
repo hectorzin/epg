@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Deterministic gzip packaging for the published global XMLTV guide.
 
-National guides stay plain XML. The orchestrator writes the merged guide and its
-normalized variant to temporary XML files, validates both, then packs deterministic
-gzip outputs. Each decompressed payload must match its validated XML byte for byte.
+National guides stay plain XML. The orchestrator writes the merged global guide
+to a temporary XML file, validates it, then packs ``guide.xml.gz`` at compression
+level 9 with ``mtime=0``. The decompressed payload must match the validated XML
+byte for byte.
 """
 
 from __future__ import annotations

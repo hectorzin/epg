@@ -125,14 +125,21 @@ class XmltvGzipTests(unittest.TestCase):
     def test_publish_script_packs_gzip_and_drops_plain_global_guide(self):
         text = PUBLISH.read_text(encoding="utf-8")
         self.assertIn('PUBLISHED="$ROOT/guides/guide.xml.gz"', text)
-        self.assertIn('NORMALIZED="$ROOT/guides/guide-normalized.xml.gz"', text)
+        self.assertIn('OBSOLETE_NORMALIZED="$ROOT/guides/guide-normalized.xml.gz"', text)
         self.assertIn("xmltv_gzip.py validate", text)
         self.assertIn("xmltv_gzip.py pack", text)
-        self.assertIn("scripts/normalize-xmltv.py", text)
+        self.assertEqual(text.count("xmltv_gzip.py validate"), 1)
+        self.assertEqual(text.count("xmltv_gzip.py pack"), 1)
+        self.assertNotIn("scripts/normalize-xmltv.py", text)
         self.assertEqual(text.count("scripts/merge-national-guides.py"), 1)
-        self.assertIn('"$NORMALIZED"', text)
+        self.assertIn('git rm -f -- "$OBSOLETE_NORMALIZED"', text)
+        self.assertLess(
+            text.index("git checkout -B main origin/main"),
+            text.index('git rm -f -- "$OBSOLETE_NORMALIZED"'),
+        )
         self.assertIn("git rm -f -- guide.xml", text)
-        self.assertNotIn('git add -f -- "$OUTPUT"', text)
+        self.assertIn('git add -f -- "$PUBLISHED"', text)
+        self.assertNotIn('git add -f -- "$PUBLISHED" "$OBSOLETE_NORMALIZED"', text)
         self.assertNotIn("--output \"$OUTPUT\"", text)
         self.assertIn("mktemp", text)
 
