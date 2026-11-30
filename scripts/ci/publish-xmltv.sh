@@ -1,21 +1,28 @@
 #!/usr/bin/env bash
-# Commit and push XMLTV paths already written in the repo (pull/rebase retries, no artifacts).
+# Commit XMLTV XML files and their deterministic gzip siblings together; retry after fetch.
 set -euo pipefail
 
 if [[ $# -lt 2 ]]; then
-  echo "Usage: publish-xmltv.sh <commit message> <file> [file...]" >&2
+  echo "Usage: publish-xmltv.sh <commit message> <guide-XX.xml> [guide-YY.xml...]" >&2
   exit 2
 fi
 
 MESSAGE=$1
 shift
-FILES=("$@")
+XML_FILES=("$@")
 
-for file in "${FILES[@]}"; do
+for file in "${XML_FILES[@]}"; do
   if [[ ! -s "$file" ]]; then
     echo "::error::Refusing to publish missing or empty file: $file" >&2
     exit 1
   fi
+done
+
+# Prepare deterministic gzip siblings before saving the pair across rebase retries.
+bash scripts/ci/package-national-guides.sh "${XML_FILES[@]}"
+FILES=("${XML_FILES[@]}")
+for file in "${XML_FILES[@]}"; do
+  FILES+=("$file.gz")
 done
 
 BACKUP_DIR=$(mktemp -d)

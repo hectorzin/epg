@@ -24,6 +24,8 @@ from xmltv_gzip import (  # noqa: E402
 
 SCRIPT = ROOT / "scripts" / "xmltv_gzip.py"
 PUBLISH = ROOT / "scripts" / "ci" / "publish-global-guide.sh"
+PUBLISH_NATIONAL = ROOT / "scripts" / "ci" / "publish-xmltv.sh"
+PACKAGE_NATIONAL = ROOT / "scripts" / "ci" / "package-national-guides.sh"
 
 
 def sample_xml() -> bytes:
@@ -142,6 +144,54 @@ class XmltvGzipTests(unittest.TestCase):
         self.assertNotIn('git add -f -- "$PUBLISHED" "$OBSOLETE_NORMALIZED"', text)
         self.assertNotIn("--output \"$OUTPUT\"", text)
         self.assertIn("mktemp", text)
+
+    def test_national_package_all_preserves_xml_and_creates_byte_identical_gzip(self):
+        xml_bytes = sample_xml()
+        with tempfile.TemporaryDirectory(dir=ROOT, prefix=".tmp-national-package-") as directory:
+            root = Path(directory)
+            xml_path = root / "guide-es.xml"
+            gzip_path = root / "guide-es.xml.gz"
+            other_xml_path = root / "guide-fr.xml"
+            other_gzip_path = root / "guide-fr.xml.gz"
+            non_national_path = root / "guide-espa.xml"
+            xml_path.write_bytes(xml_bytes)
+            other_xml_path.write_bytes(xml_bytes)
+            non_national_path.write_text("not a guide", encoding="utf-8")
+            completed = subprocess.run(
+                [
+                    "bash",
+                    "scripts/ci/package-national-guides.sh",
+                    "--all",
+                    root.relative_to(ROOT).as_posix(),
+                ],
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            self.assertIn("Validated global guide: 1 channels, 1 programmes", completed.stdout)
+            self.assertEqual(xml_path.read_bytes(), xml_bytes)
+            packed = gzip_path.read_bytes()
+            self.assertEqual(gzip.decompress(packed), xml_bytes)
+            self.assertEqual(packed[:4], b"\x1f\x8b\x08\x00")
+            self.assertEqual(packed[4:8], b"\x00\x00\x00\x00")
+            self.assertEqual(packed[8], 2)
+            self.assertEqual(gzip.decompress(other_gzip_path.read_bytes()), xml_bytes)
+            self.assertFalse((root / "guide-espa.xml.gz").exists())
+
+    def test_national_publisher_commits_xml_and_gzip_together(self):
+        package_text = PACKAGE_NATIONAL.read_text(encoding="utf-8")
+        publish_text = PUBLISH_NATIONAL.read_text(encoding="utf-8")
+        self.assertIn('"${XML_FILES[@]}"', package_text)
+        self.assertIn('python3 "$ROOT/scripts/xmltv_gzip.py" validate "$xml"', package_text)
+        self.assertIn('python3 "$ROOT/scripts/xmltv_gzip.py" pack "$xml" "$xml.gz"', package_text)
+        self.assertIn('bash scripts/ci/package-national-guides.sh "${XML_FILES[@]}"', publish_text)
+        self.assertLess(
+            publish_text.index('bash scripts/ci/package-national-guides.sh'),
+            publish_text.index('for file in "${FILES[@]}"; do\n  cp -- "$file"'),
+        )
+        self.assertIn('FILES+=("$file.gz")', publish_text)
+        self.assertIn('git add -f -- "${FILES[@]}"', publish_text)
 
 
 if __name__ == "__main__":
