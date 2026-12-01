@@ -17,11 +17,19 @@ module.exports = {
   url({ channel, date }) {
     return `https://www.movistarplus.es/programacion-tv/${channel.site_id}/${date.format('YYYY-MM-DD')}`
   },
-  async parser({ content, date }) {
+  async parser({ content, channel, date, request }) {
     let programs = []
     if (!content) return programs
     try {
     const $ = cheerio.load(content.toString())
+
+    const identity = validateScheduleIdentity({ $, channel, request })
+    if (!identity.valid) {
+      console.warn(
+        `[movistarplus.es] Rejected schedule for ${channel?.site_id || '(unknown channel)'}: ${identity.reason}`
+      )
+      return programs
+    }
     
     // Obtener todos los elementos de programas
     const programElements = $('div[id^="ele-"]')
@@ -196,4 +204,42 @@ function normalizeChannelName(value) {
 function isGenericTitle(value) {
   const normalized = normalizeChannelName(value).toLocaleLowerCase('es')
   return !normalized || GENERIC_TITLES.has(normalized) || normalized === 'sin título'
+}
+
+function validateScheduleIdentity({ $, channel, request }) {
+  const requestedId = String(channel?.site_id || '').trim().toLowerCase()
+  if (!requestedId) return { valid: false, reason: 'requested channel has no site_id' }
+
+  const canonicalHref = $('link[rel="canonical"]').attr('href')
+  if (!canonicalHref) return { valid: false, reason: 'canonical link is missing' }
+
+  const canonical = readMovistarChannelId(canonicalHref)
+  if (!canonical) return { valid: false, reason: `canonical link is invalid (${canonicalHref})` }
+  if (canonical !== requestedId) {
+    return { valid: false, reason: `canonical identifies ${canonical}, not ${requestedId}` }
+  }
+
+  const finalUrl = request?.res?.responseUrl || request?._redirectable?._currentUrl || request?.responseURL
+  if (finalUrl) {
+    const finalId = readMovistarChannelId(finalUrl, { allowDate: true })
+    if (!finalId) return { valid: false, reason: 'final response URL is not a channel schedule' }
+    if (finalId !== requestedId) {
+      return { valid: false, reason: `final response URL identifies ${finalId}, not ${requestedId}` }
+    }
+  }
+
+  return { valid: true }
+}
+
+function readMovistarChannelId(value, { allowDate = false } = {}) {
+  try {
+    const url = new URL(value, 'https://www.movistarplus.es')
+    if (!['www.movistarplus.es', 'movistarplus.es'].includes(url.hostname.toLowerCase())) return null
+    const match = url.pathname.match(
+      allowDate ? /^\/programacion-tv\/([^/]+)(?:\/[^/]+)?\/?$/i : /^\/programacion-tv\/([^/]+)\/?$/i
+    )
+    return match ? decodeURIComponent(match[1]).toLowerCase() : null
+  } catch {
+    return null
+  }
 }

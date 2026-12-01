@@ -469,6 +469,25 @@ class EpgUpdateTests(unittest.TestCase):
         self.assertIsNotNone(root.find("channel[@id='empty.de@SD']"))
         self.assertEqual((channels, programmes), (2, 1))
 
+    def test_unprogrammed_obsolete_movistar_original_does_not_clone_contaminated_schedule(self):
+        xml = sample().replace(
+            b"</tv>",
+            b'<channel id="MovistarPlus.parch"><display-name>Paramount Channel</display-name></channel></tv>',
+        )
+        result, _, _ = epg.merge(
+            xml,
+            {},
+            xtream_aliases={"cima.es.paramount": "MovistarPlus.parch"},
+            min_channels=1,
+            min_programmes=1,
+            alias_mode="tolerant",
+        )
+        root = epg.parse_xml(result, "result")
+        self.assertIsNotNone(root.find("channel[@id='MovistarPlus.parch']"))
+        self.assertIsNone(root.find("channel[@id='cima.es.paramount']"))
+        self.assertEqual(root.findall("programme[@channel='MovistarPlus.parch']"), [])
+        self.assertEqual(root.findall("programme[@channel='cima.es.paramount']"), [])
+
     def test_regional_mode_skips_configured_xtream_when_original_absent(self):
         xml = (
             b'<?xml version="1.0"?><tv>'

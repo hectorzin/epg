@@ -15,6 +15,21 @@ const channel = {
   xmltv_id: 'LaSexta.es'
 }
 
+function page(siteId, body, canonicalSiteId = siteId) {
+  return `<html><head><link rel="canonical" href="https://www.movistarplus.es/programacion-tv/${canonicalSiteId}"></head><body>${body}</body></html>`
+}
+
+function responseRequest(siteId, requestedDate = '2025-05-30') {
+  return {
+    res: {
+      responseUrl: `https://www.movistarplus.es/programacion-tv/${siteId}/${requestedDate}`
+    }
+  }
+}
+
+beforeEach(() => axios.get.mockReset())
+afterEach(() => jest.restoreAllMocks())
+
 it('can generate valid url', () => {
   expect(url({ channel, date })).toBe(
     'https://www.movistarplus.es/programacion-tv/sexta/2025-05-30'
@@ -44,7 +59,7 @@ it('can parse response', async () => {
     }
   })
 
-  let results = await parser({ content, date })
+  let results = await parser({ content, channel, date, request: responseRequest('sexta') })
   results = results.map(p => {
     p.start = p.start.toJSON()
     p.stop = p.stop.toJSON()
@@ -72,7 +87,8 @@ it('can handle empty guide', async () => {
   const results = await parser({
     date,
 	channel,
-    content: '[]'
+    content: page('sexta', '[]'),
+    request: responseRequest('sexta')
   })
 
   expect(results).toMatchObject([])
@@ -106,13 +122,105 @@ it('rejects discovery network errors for caller fallback', async () => {
   await expect(channels()).rejects.toThrow('network unavailable')
 })
 
+it('accepts a channel page when its canonical and final URL identify the requested site_id', async () => {
+  axios.get.mockResolvedValue({ data: '' })
+  const content = '<div id="ele-1"><a href="/programa/1"><li class="title">Noticias</li><li class="time">20:00</li></a></div>'
+  const results = await parser({
+    content: page('sexta', content),
+    channel,
+    date,
+    request: responseRequest('sexta')
+  })
+  expect(results.map(program => program.title)).toEqual(['Noticias'])
+})
+
+it('rejects a stale channel redirected to the generic La 1 schedule before description requests', async () => {
+  const warn = jest.spyOn(console, 'warn').mockImplementation(() => undefined)
+  const content = '<html><head><link rel="canonical" href="https://www.movistarplus.es/programacion-tv"></head><body><div id="ele-1"><a href="/programa/la-1"><li class="title">Telediario</li><li class="time">20:00</li></a></div></body></html>'
+  const results = await parser({
+    content,
+    channel: { site_id: 'parch', name: 'Paramount Channel' },
+    date,
+    request: { res: { responseUrl: 'https://www.movistarplus.es/programacion-tv' } }
+  })
+  expect(results).toEqual([])
+  expect(axios.get).not.toHaveBeenCalled()
+  expect(warn).toHaveBeenCalledWith(expect.stringContaining('canonical link is invalid'))
+})
+
+it('rejects a canonical for another channel and does not request descriptions', async () => {
+  jest.spyOn(console, 'warn').mockImplementation(() => undefined)
+  const content = page('parch', '<div id="ele-1"><a href="/programa/1"><li class="title">Show</li><li class="time">20:00</li></a></div>', 'tve')
+  const results = await parser({
+    content,
+    channel: { site_id: 'parch' },
+    date,
+    request: responseRequest('parch')
+  })
+  expect(results).toEqual([])
+  expect(axios.get).not.toHaveBeenCalled()
+})
+
+it('accepts La 1 when the requested site_id, canonical and final URL all match', async () => {
+  axios.get.mockResolvedValue({ data: '' })
+  const content = page('tve', '<div id="ele-1"><a><li class="title">La 1</li><li class="time">20:00</li></a></div>')
+  const results = await parser({
+    content,
+    channel: { site_id: 'tve', name: 'LA 1' },
+    date,
+    request: responseRequest('tve')
+  })
+  expect(results).toHaveLength(1)
+  expect(results[0].title).toBe('La 1')
+})
+
+it('accepts an empty schedule when the channel identity is valid', async () => {
+  const results = await parser({
+    content: page('sexta', ''),
+    channel,
+    date,
+    request: responseRequest('sexta')
+  })
+  expect(results).toEqual([])
+  expect(axios.get).not.toHaveBeenCalled()
+})
+
+it('uses a matching canonical when final response URL metadata is unavailable', async () => {
+  const content = page('sexta', '<div id="ele-1"><li class="title">Noticias</li><li class="time">20:00</li></div>')
+  const results = await parser({ content, channel, date })
+  expect(results.map(program => program.title)).toEqual(['Noticias'])
+})
+
+it.each([
+  ['missing', '<html><body><div id="ele-1"><li class="title">Show</li><li class="time">20:00</li></div></body></html>'],
+  ['invalid', '<html><head><link rel="canonical" href="https://example.com/programacion-tv/sexta"></head><body><div id="ele-1"><li class="title">Show</li><li class="time">20:00</li></div></body></html>']
+])('rejects a %s canonical without requesting programme descriptions', async (_label, content) => {
+  jest.spyOn(console, 'warn').mockImplementation(() => undefined)
+  const results = await parser({ content, channel, date, request: responseRequest('sexta') })
+  expect(results).toEqual([])
+  expect(axios.get).not.toHaveBeenCalled()
+})
+
+it('rejects a final URL for a different channel even when the canonical matches', async () => {
+  jest.spyOn(console, 'warn').mockImplementation(() => undefined)
+  const content = page('sexta', '<div id="ele-1"><li class="title">Show</li><li class="time">20:00</li></div>')
+  const results = await parser({
+    content,
+    channel,
+    date,
+    request: responseRequest('tve')
+  })
+  expect(results).toEqual([])
+  expect(axios.get).not.toHaveBeenCalled()
+})
+
 it('ignores generic and malformed schedule blocks', async () => {
   const content = `
     <div id="ele-1"><a href="/programa/1"><li class="title">Programación no disponible</li><li class="time">20:00</li></a></div>
     <div id="ele-2"><a href="/programa/2"><li class="title">Sin título</li><li class="time">20:30</li></a></div>
     <div id="ele-3"><a href="/programa/3"><li class="title">Noticia</li><li class="time">25:90</li></a></div>
   `
-  await expect(parser({ content, date })).resolves.toEqual([])
+  await expect(parser({ content: page('sexta', content), channel, date, request: responseRequest('sexta') })).resolves.toEqual([])
 })
 
 it('drops explicit unavailable titles but uses their clock rows as end boundaries', async () => {
@@ -124,7 +232,7 @@ it('drops explicit unavailable titles but uses their clock rows as end boundarie
     <div id="ele-4"><a><li class="title">Sin título</li><li class="time">14:00</li></a></div>
     <div id="ele-5"><a><li class="title">Otro programa</li><li class="time">15:00</li></a></div>
   `
-  const results = await parser({ content, date })
+  const results = await parser({ content: page('sexta', content), channel, date, request: responseRequest('sexta') })
   expect(results.map(p => p.title)).toEqual(['Programa válido', 'Otro programa'])
   expect(results[0].stop.toJSON()).toBe('2025-05-30T11:00:00.000Z')
 })
@@ -141,7 +249,7 @@ it('keeps time-bounded channel-title blocks for discovered channels', async () =
     <div id="ele-3"><a><li class="title">M+ Vamos 2</li><li class="time">14:00</li></a></div>
   `
 
-  const results = await parser({ content, channel, date })
+  const results = await parser({ content: page('mplus2', content), channel: { ...channel, site_id: 'mplus2' }, date, request: responseRequest('mplus2') })
   expect(results.map(program => program.title)).toEqual([
     'M+ Vamos 2', 'Partido de baloncesto', 'M+ Vamos 2'
   ])
@@ -157,7 +265,7 @@ it('assigns a leading late-night block to the previous day on a date page', asyn
     <div id="ele-3"><a><li class="title">M+ Baloncesto</li><li class="time">18:10</li></a></div>
     <div id="ele-4"><a><li class="title">M+ Baloncesto</li><li class="time">00:00</li></a></div>
   `
-  const results = await parser({ content, channel: { name: 'M+ Baloncesto', _movistarDiscovered: true }, date: dayjs.utc('2026-12-01') })
+  const results = await parser({ content: page('mbalct', content), channel: { site_id: 'mbalct', name: 'M+ Baloncesto', _movistarDiscovered: true }, request: responseRequest('mbalct', '2026-12-01'), date: dayjs.utc('2026-12-01') })
   expect(results.map(p => p.start.toJSON())).toEqual([
     '2026-11-30T22:20:00.000Z',
     '2026-12-01T05:10:00.000Z',
@@ -173,7 +281,7 @@ it('uses the requested date and advances the schedule over midnight', async () =
     <div id="ele-1"><a><li class="title">Programa noche</li><li class="time">23:30</li></a></div>
     <div id="ele-2"><a><li class="title">Programa madrugada</li><li class="time">00:15</li></a></div>
   `
-  const results = await parser({ content, date: dayjs.utc('2025-06-01') })
+  const results = await parser({ content: page('sexta', content), channel, request: responseRequest('sexta', '2025-06-01'), date: dayjs.utc('2025-06-01') })
 
   expect(results[0].start.toJSON()).toBe('2025-06-01T21:30:00.000Z')
   expect(results[0].stop.toJSON()).toBe('2025-06-01T22:15:00.000Z')
