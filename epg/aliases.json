@@ -153,6 +153,7 @@
     "DAZN LALIGA HD",
     "DAZN LALIGA HD 235",
     "DAZN LALIGA HD+",
+    "DAZN LALIGA 235",
     "DAZN LALIGA SD",
     "DAZN LALIGA",
     "DAZN LALIGA ",
@@ -262,6 +263,7 @@
     "M+ LaLigaTVHD 235",
     "M+ LALIGA TV HD",
     "M+ LaLigaTV HD",
+    "M+ LaLigaTV 235",
     "M. LaLiga FULL HD",
     "M. LaLiga"
   ],
@@ -517,7 +519,9 @@
     "M+Baloncesto2"
   ],
   "MovistarPlus.dazba": [
-    "DAZNBaloncesto"
+    "DAZNBaloncesto",
+    "DAZN Baloncesto 1",
+    "DAZNBaloncesto1"
   ],
   "MovistarPlus.dazb2": [
     "DAZNBaloncesto2"

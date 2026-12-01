@@ -115,7 +115,21 @@ it('ignores generic and malformed schedule blocks', async () => {
   await expect(parser({ content, date })).resolves.toEqual([])
 })
 
-it('drops generic blocks for discovered channels but keeps real mixed programming', async () => {
+it('drops explicit unavailable titles but uses their clock rows as end boundaries', async () => {
+  axios.get.mockResolvedValue({ data: '' })
+  const content = `
+    <div id="ele-1"><a><li class="title">Programa válido</li><li class="time">12:00</li></a></div>
+    <div id="ele-2"><a><li class="title">Sin programación</li><li class="time">13:00</li></a></div>
+    <div id="ele-3"><a><li class="title">Programación no disponible</li><li class="time">13:30</li></a></div>
+    <div id="ele-4"><a><li class="title">Sin título</li><li class="time">14:00</li></a></div>
+    <div id="ele-5"><a><li class="title">Otro programa</li><li class="time">15:00</li></a></div>
+  `
+  const results = await parser({ content, date })
+  expect(results.map(p => p.title)).toEqual(['Programa válido', 'Otro programa'])
+  expect(results[0].stop.toJSON()).toBe('2025-05-30T11:00:00.000Z')
+})
+
+it('keeps time-bounded channel-title blocks for discovered channels', async () => {
   axios.get.mockResolvedValue({ data: '' })
   const channel = {
     name: 'M+ Vamos 2',
@@ -128,8 +142,29 @@ it('drops generic blocks for discovered channels but keeps real mixed programmin
   `
 
   const results = await parser({ content, channel, date })
-  expect(results.map(program => program.title)).toEqual(['Partido de baloncesto'])
-  expect(results[0].start.toJSON()).toBe('2025-05-30T10:00:00.000Z')
+  expect(results.map(program => program.title)).toEqual([
+    'M+ Vamos 2', 'Partido de baloncesto', 'M+ Vamos 2'
+  ])
+  expect(results[0].start.toJSON()).toBe('2025-05-30T08:00:00.000Z')
+  expect(results[0].stop.toJSON()).toBe('2025-05-30T10:00:00.000Z')
+})
+
+it('assigns a leading late-night block to the previous day on a date page', async () => {
+  axios.get.mockResolvedValue({ data: '' })
+  const content = `
+    <div id="ele-1"><a><li class="title">M+ Baloncesto</li><li class="time">23:20</li></a></div>
+    <div id="ele-2"><a><li class="title">M+ Baloncesto</li><li class="time">06:10</li></a></div>
+    <div id="ele-3"><a><li class="title">M+ Baloncesto</li><li class="time">18:10</li></a></div>
+    <div id="ele-4"><a><li class="title">M+ Baloncesto</li><li class="time">00:00</li></a></div>
+  `
+  const results = await parser({ content, channel: { name: 'M+ Baloncesto', _movistarDiscovered: true }, date: dayjs.utc('2026-12-01') })
+  expect(results.map(p => p.start.toJSON())).toEqual([
+    '2026-11-30T22:20:00.000Z',
+    '2026-12-01T05:10:00.000Z',
+    '2026-12-01T17:10:00.000Z',
+    '2026-12-01T23:00:00.000Z'
+  ])
+  expect(results.every(p => p.stop.isAfter(p.start))).toBe(true)
 })
 
 it('uses the requested date and advances the schedule over midnight', async () => {

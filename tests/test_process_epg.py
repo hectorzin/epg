@@ -40,6 +40,21 @@ class EpgUpdateTests(unittest.TestCase):
         self.assertEqual(root.find("channel[@id='ch65']/display-name[3]").text, "Second alias 65")
         self.assertEqual(len(root.findall("programme")), 3000)
 
+    def test_new_original_alias_is_copied_to_xtream_clone_with_identical_schedule(self):
+        clone_id = "dazn-baloncesto-1.xtream"
+        data, _, _ = epg.merge(
+            sample(),
+            {"ch0": ["DAZN Baloncesto 1", "DAZNBaloncesto1"]},
+            xtream_aliases={clone_id: "ch0"},
+        )
+        root = epg.parse_xml(data, "test")
+        original_names = [n.text for n in root.find("channel[@id='ch0']").findall("display-name")]
+        clone_names = [n.text for n in root.find(f"channel[@id='{clone_id}']").findall("display-name")]
+        self.assertEqual(clone_names, original_names)
+        original = sorted((p.get("start"), p.get("stop"), p.findtext("title")) for p in root.findall("programme[@channel='ch0']"))
+        cloned = sorted((p.get("start"), p.get("stop"), p.findtext("title")) for p in root.findall(f"programme[@channel='{clone_id}']"))
+        self.assertEqual(cloned, original)
+
     def test_reorders_channel_children_after_alias_merge(self):
         messy = sample(channels=120, programmes=3000).decode()
         messy = messy.replace(

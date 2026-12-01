@@ -101,6 +101,66 @@ def fingerprint(node: ET.Element) -> tuple:
     ))
 
 
+def normalized_label(value: str) -> str:
+    import unicodedata
+    decomposed = unicodedata.normalize("NFKD", value or "").casefold()
+    unaccented = "".join(character for character in decomposed if not unicodedata.combining(character))
+    return " ".join(unaccented.split())
+
+
+def generic_programme(programme: ET.Element, channel: ET.Element | None) -> bool:
+    title = normalized_label(programme.findtext("title", ""))
+    if not title or title in {"sin programación", "programación no disponible", "sin título"}:
+        return True
+    names = {normalized_label(n.text or "") for n in channel.findall("display-name")} if channel is not None else set()
+    return title in names
+
+
+def stamp(epoch: int) -> str:
+    return datetime.fromtimestamp(epoch, timezone.utc).strftime("%Y%m%d%H%M%S +0000")
+
+
+def uncovered_supplement_segments(
+    result: ET.Element,
+    current: list[ET.Element],
+    channel: ET.Element,
+    incoming_interval: tuple[int, int],
+) -> list[tuple[int, int]]:
+    """Replace generic overlaps and return Orange portions not covered by specifics."""
+    start, stop = incoming_interval
+    overlaps = [old for old in current if (iv := interval(old)) and start < iv[1] and iv[0] < stop]
+    for old in overlaps:
+        if not generic_programme(old, channel):
+            continue
+        old_start, old_stop = interval(old)
+        current.remove(old)
+        result.remove(old)
+        if old_start < start:
+            left = copy.deepcopy(old)
+            left.set("stop", stamp(start))
+            result.append(left)
+            current.append(left)
+        if stop < old_stop:
+            right = copy.deepcopy(old)
+            right.set("start", stamp(stop))
+            result.append(right)
+            current.append(right)
+    occupied = sorted(
+        (max(start, iv[0]), min(stop, iv[1]))
+        for old in current
+        if (iv := interval(old)) and start < iv[1] and iv[0] < stop
+    )
+    segments = []
+    cursor = start
+    for occupied_start, occupied_stop in occupied:
+        if cursor < occupied_start:
+            segments.append((cursor, occupied_start))
+        cursor = max(cursor, occupied_stop)
+    if cursor < stop:
+        segments.append((cursor, stop))
+    return segments
+
+
 def merge(
     primary: ET.Element,
     orange: ET.Element | None,
@@ -109,6 +169,35 @@ def merge(
     fast: ET.Element | None = None,
 ):
     result = copy.deepcopy(primary)
+    # A two-day Movistar grab can return the same schedule block on adjacent
+    # date pages, sometimes with a shorter stop from one page. Keep one copy
+    # with the widest reported interval.
+    primary_blocks: dict[tuple[str | None, str, str], ET.Element] = {}
+    for programme in list(result.findall("programme")):
+        key = (programme.get("channel"), programme.get("start", ""), programme.findtext("title", ""))
+        previous = primary_blocks.get(key)
+        if previous is None:
+            primary_blocks[key] = programme
+            continue
+        previous_interval = interval(previous)
+        current_interval = interval(programme)
+        if current_interval and previous_interval and current_interval[1] > previous_interval[1]:
+            result.remove(previous)
+            primary_blocks[key] = programme
+        else:
+            result.remove(programme)
+    primary_by_channel: dict[str, list[ET.Element]] = {}
+    for programme in result.findall("programme"):
+        primary_by_channel.setdefault(programme.get("channel", ""), []).append(programme)
+    # Date pages can give their final row a two-hour fallback that reaches past
+    # the next day's first real start. The next listed start is the boundary.
+    for programmes in primary_by_channel.values():
+        ordered = sorted(programmes, key=lambda p: interval(p) or (0, 0))
+        for previous, current in zip(ordered, ordered[1:]):
+            previous_interval = interval(previous)
+            current_interval = interval(current)
+            if previous_interval and current_interval and previous_interval[1] > current_interval[0]:
+                previous.set("stop", stamp(current_interval[0]))
     channels = {node.get("id"): node for node in result.findall("channel")}
     programmes = list(result.findall("programme"))
     per_channel = {}
@@ -170,6 +259,9 @@ def merge(
                 skipped["unknown"] += 1
                 continue
             current = per_channel.setdefault(channel_id, [])
+            if generic_programme(p, channels.get(channel_id)):
+                skipped["overlap"] += 1
+                continue
             fp = fingerprint(p)
             if any(fingerprint(old) == fp for old in current) or any(
                 old.get("start") == p.get("start") and old.findtext("title") == p.findtext("title")
@@ -177,20 +269,31 @@ def merge(
             ):
                 skipped["duplicate"] += 1
                 continue
-            overlaps = False
-            for old in current:
-                old_iv = interval(old)
-                if old_iv and iv[0] < old_iv[1] and old_iv[0] < iv[1]:
-                    overlaps = True
-                    break
-            if overlaps:
+            overlaps = any(
+                old_iv and iv[0] < old_iv[1] and old_iv[0] < iv[1]
+                for old in current
+                for old_iv in [interval(old)]
+            )
+            segments = [iv]
+            if overlaps and label == "orange" and supplement:
+                segments = uncovered_supplement_segments(
+                    result, current, channels[channel_id], iv
+                )
+                if not segments:
+                    skipped["overlap"] += 1
+                    continue
+            elif overlaps:
                 skipped["overlap"] += 1
                 continue
-            accepted = copy.deepcopy(p)
-            accepted.set("channel", channel_id)
-            result.append(accepted)
-            current.append(p)
-            added_programmes[label] += 1
+            for segment_start, segment_stop in segments:
+                accepted = copy.deepcopy(p)
+                accepted.set("channel", channel_id)
+                if (segment_start, segment_stop) != iv:
+                    accepted.set("start", stamp(segment_start))
+                    accepted.set("stop", stamp(segment_stop))
+                result.append(accepted)
+                current.append(accepted)
+                added_programmes[label] += 1
             if supplement:
                 completed[label].add(channel_id)
     return result, added_channels, added_programmes, completed, skipped

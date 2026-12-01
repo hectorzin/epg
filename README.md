@@ -224,8 +224,21 @@ El catálogo Xtream opcional (`--xtream-catalog`) debe ser JSON con `xtream_id`,
 El descubrimiento web de canales Movistar es optativo y se activa con `--discover-channels`.
 Los canales nuevos usan el ID XMLTV estable `MovistarPlus.<site_id>` (por ejemplo,
 `MovistarPlus.mbalct`); los IDs y metadatos de los canales definidos en XML se conservan.
-Para canales descubiertos se descartan los bloques genéricos con el nombre del canal, mientras
-que los programas concretos de parrillas mixtas se mantienen.
+Se conservan los bloques con horario válido aunque el título coincida con el nombre del canal,
+también en canales descubiertos dinámicamente. Solo se descartan títulos explícitamente inválidos
+como «Sin programación», «Programación no disponible» y «Sin título». Los bloques cuyo título
+coincide con el canal se consideran programación genérica: una parrilla concreta de una fuente
+secundaria fiable puede sustituir o completar sus intervalos, pero no desplaza programas
+específicos de Movistar.
+
+El merge español usa Orange para completar únicamente DAZN Baloncesto 2 y 3 (`Orange.11232` →
+`MovistarPlus.dazb2`; `Orange.11270` → `MovistarPlus.dazb3`). La guía recorta los bloques genéricos
+solapados y conserva los fragmentos restantes; Orange no se usa para inferir la programación de
+DAZN Baloncesto principal ni de M+ Baloncesto. Los horarios de Movistar se interpretan en
+`Europe/Madrid` y se convierten a UTC. En una página fechada, el bloque nocturno inicial puede
+pertenecer a la víspera; las páginas consecutivas también pueden repetir un bloque, que se
+deduplica conservando el intervalo más amplio. Los intervalos se limitan al siguiente inicio
+observado para evitar solapamientos.
 
 ```sh
 npm run grab -- --channels=sites/movistarplus.es/movistarplus.es.channels.xml --discover-channels --output=guide-discovery.xml

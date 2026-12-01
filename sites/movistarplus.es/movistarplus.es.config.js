@@ -3,7 +3,10 @@ const cheerio = require('cheerio')
 const dayjs = require('dayjs')
 const timezone = require('dayjs/plugin/timezone')
 const utc = require('dayjs/plugin/utc')
-const GENERIC_TITLES = new Set(['programación no disponible', 'sin programación'])
+const GENERIC_TITLES = new Set([
+  'programación no disponible', 'sin programación', 'sin título',
+  'programaciÃ³n no disponible', 'sin programaciÃ³n', 'sin tÃ­tulo'
+])
 
 dayjs.extend(utc)
 dayjs.extend(timezone)
@@ -14,7 +17,7 @@ module.exports = {
   url({ channel, date }) {
     return `https://www.movistarplus.es/programacion-tv/${channel.site_id}/${date.format('YYYY-MM-DD')}`
   },
-  async parser({ content, channel, date }) {
+  async parser({ content, date }) {
     let programs = []
     if (!content) return programs
     try {
@@ -25,74 +28,44 @@ module.exports = {
     
     if (programElements.length === 0) return programs
 
-    // Extraer información básica y URLs de todos los programas
-    const programsData = []
-    let dayOffset = 0
-    let prevHour = -1
+    // Keep every valid clock row as a boundary, even when its title is one of
+    // Movistar's explicit placeholders. This ensures the preceding programme
+    // still ends at the correct time.
+    const rawItems = []
     programElements.each((i, element) => {
       const programDiv = $(element)
-      
-      // Extraer el título directamente del HTML
       const title = programDiv.find('li.title').text().replace(/\s+/g, ' ').trim()
-      
-      // Extraer la URL del programa para obtener la descripción
       const programUrl = programDiv.find('a').attr('href')
-      
-      // Extraer la hora de inicio desde el HTML
       const timeElement = programDiv.find('li.time').text().trim()
-      
-      const discoveredChannelTitle =
-        channel &&
-        channel._movistarDiscovered &&
-        normalizeChannelName(title).toLocaleLowerCase('es') ===
-          normalizeChannelName(channel.name).toLocaleLowerCase('es')
-      if (
-        title &&
-        !isGenericTitle(title) &&
-        !discoveredChannelTitle &&
-        timeElement &&
-        timeElement.match(/^\d{2}:\d{2}$/)
-      ) {
-        const currentHour = parseInt(timeElement.split(':')[0], 10)
-        const currentMinute = parseInt(timeElement.split(':')[1], 10)
-        if (currentHour > 23 || currentMinute > 59) return
+      const match = timeElement.match(/^(\d{2}):(\d{2})$/)
+      if (!match || Number(match[1]) > 23 || Number(match[2]) > 59) return
+      rawItems.push({ title, timeElement, hour: Number(match[1]), programUrl })
+    })
 
-        // Detectar cruce de medianoche: si la hora actual es menor que la anterior
-        if (prevHour >= 0 && currentHour < prevHour && prevHour >= 12) {
-          dayOffset = 1
-        }
-        prevHour = currentHour
-
-        // Crear la fecha y hora de inicio en zona horaria de Madrid, luego convertir a UTC
-        const startTime = dayjs.tz(date.format('YYYY-MM-DD') + ' ' + timeElement, 'YYYY-MM-DD HH:mm', 'Europe/Madrid').add(dayOffset, 'day').utc()
-        
-        // Calcular la hora de fin basándose en el siguiente programa
-        let endTime = null
-        
-        if (i < programElements.length - 1) {
-          const nextProgramDiv = $(programElements[i + 1])
-          const nextTimeElement = nextProgramDiv.find('li.time').text().trim()
-          
-          if (nextTimeElement && nextTimeElement.match(/^\d{2}:\d{2}$/)) {
-            const nextHour = parseInt(nextTimeElement.split(':')[0], 10)
-            const nextMinute = parseInt(nextTimeElement.split(':')[1], 10)
-            if (nextHour < 24 && nextMinute < 60) {
-              const nextDayOffset = (currentHour >= 12 && nextHour < currentHour) ? dayOffset + 1 : dayOffset
-              endTime = dayjs.tz(date.format('YYYY-MM-DD') + ' ' + nextTimeElement, 'YYYY-MM-DD HH:mm', 'Europe/Madrid').add(nextDayOffset, 'day').utc()
-            }
-          }
-        }
-        
-        // Si no hay siguiente programa o no se pudo calcular, usar duración por defecto
-        if (!endTime) {
-          endTime = startTime.add(2, 'hours')
-        }
-
+    const programsData = []
+    const firstHour = rawItems[0]?.hour
+    const secondHour = rawItems[1]?.hour
+    // Movistar's date page can lead with the previous night's final block
+    // (for example 23:20), followed by that page's morning schedule (06:10).
+    let dayOffset = firstHour >= 18 && secondHour > 0 && secondHour < 12 ? -1 : 0
+    let previousHour = dayOffset === -1 ? firstHour : -1
+    rawItems.forEach((item, index) => {
+      if (previousHour >= 12 && item.hour < previousHour) dayOffset += 1
+      previousHour = item.hour
+      item.start = dayjs.tz(`${date.format('YYYY-MM-DD')} ${item.timeElement}`, 'YYYY-MM-DD HH:mm', 'Europe/Madrid').add(dayOffset, 'day').utc()
+      const next = rawItems[index + 1]
+      const stop = next
+        ? dayjs.tz(`${date.format('YYYY-MM-DD')} ${next.timeElement}`, 'YYYY-MM-DD HH:mm', 'Europe/Madrid')
+            .add(dayOffset + (item.hour >= 12 && next.hour < item.hour ? 1 : 0), 'day').utc()
+        : item.start.add(2, 'hours')
+      if (item.title && !isGenericTitle(item.title) && stop.isAfter(item.start)) {
         programsData.push({
-          title: title,
-          start: startTime,
-          stop: endTime,
-          programUrl: programUrl && programUrl.startsWith('http') ? programUrl : (programUrl ? `https://www.movistarplus.es${programUrl}` : null)
+          title: item.title,
+          start: item.start,
+          stop,
+          programUrl: item.programUrl && item.programUrl.startsWith('http')
+            ? item.programUrl
+            : (item.programUrl ? `https://www.movistarplus.es${item.programUrl}` : null)
         })
       }
     })

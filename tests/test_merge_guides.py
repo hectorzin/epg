@@ -24,6 +24,91 @@ def guide(channels, programmes):
 
 
 class MergeTests(unittest.TestCase):
+    def test_adjacent_date_duplicate_keeps_longest_same_start_record_once(self):
+        main = guide(
+            [("MovistarPlus.mbalct", "M+ Baloncesto")],
+            [
+                ("MovistarPlus.mbalct", "20261115230000 +0000", "20261116010000 +0000", "M+ Baloncesto"),
+                ("MovistarPlus.mbalct", "20261115230000 +0000", "20261116070000 +0000", "M+ Baloncesto"),
+            ],
+        )
+        out, *_ = mod.merge(main, None, None)
+        programmes = out.findall("programme[@channel='MovistarPlus.mbalct']")
+        self.assertEqual(len(programmes), 1)
+        self.assertEqual(programmes[0].get("stop"), "20261116070000 +0000")
+
+    def test_primary_fallback_interval_stops_at_next_page_programme(self):
+        main = guide(
+            [("MovistarPlus.dazba", "DAZN Baloncesto")],
+            [
+                ("MovistarPlus.dazba", "20261115043000 +0000", "20261115063000 +0000", "Programa anterior"),
+                ("MovistarPlus.dazba", "20261115050000 +0000", "20261115053000 +0000", "Programa siguiente"),
+            ],
+        )
+        out, *_ = mod.merge(main, None, None)
+        programmes = sorted(out.findall("programme[@channel='MovistarPlus.dazba']"), key=lambda p: p.get("start"))
+        self.assertEqual(programmes[0].get("stop"), "20261115050000 +0000")
+        self.assertEqual(programmes[1].get("start"), programmes[0].get("stop"))
+
+    def test_orange_replaces_only_overlapping_generic_dazn_schedule(self):
+        main = guide(
+            [("MovistarPlus.dazb2", "DAZN Baloncesto 2")],
+            [("MovistarPlus.dazb2", "20261115090000 +0000", "20261115120000 +0000", "DAZN Baloncesto 2")],
+        )
+        orange = guide(
+            [("Orange.11232", "DAZN Baloncesto 2")],
+            [("Orange.11232", "20261115100000 +0000", "20261115110000 +0000", "Liga Endesa: Equipo A - Equipo B")],
+        )
+        out, _, added, completed, skipped = mod.merge(main, orange, None)
+        programmes = sorted(out.findall("programme[@channel='MovistarPlus.dazb2']"), key=lambda p: p.get("start"))
+        self.assertEqual([(p.get("start"), p.get("stop"), p.findtext("title")) for p in programmes], [
+            ("20261115090000 +0000", "20261115100000 +0000", "DAZN Baloncesto 2"),
+            ("20261115100000 +0000", "20261115110000 +0000", "Liga Endesa: Equipo A - Equipo B"),
+            ("20261115110000 +0000", "20261115120000 +0000", "DAZN Baloncesto 2"),
+        ])
+        self.assertEqual(added["orange"], 1)
+        self.assertEqual(completed["orange"], {"MovistarPlus.dazb2"})
+        self.assertEqual(skipped["overlap"], 0)
+
+    def test_orange_does_not_replace_specific_movistar_programmes(self):
+        main = guide(
+            [("MovistarPlus.dazb2", "DAZN Baloncesto 2")],
+            [("MovistarPlus.dazb2", "20261115090000 +0000", "20261115110000 +0000", "Partido importante")],
+        )
+        orange = guide(
+            [("Orange.11232", "DAZN Baloncesto 2")],
+            [("Orange.11232", "20261115100000 +0000", "20261115120000 +0000", "Otro partido")],
+        )
+        out, _, added, _, skipped = mod.merge(main, orange, None)
+        programmes = sorted(out.findall("programme[@channel='MovistarPlus.dazb2']"), key=lambda p: p.get("start"))
+        self.assertEqual([p.findtext("title") for p in programmes], ["Partido importante", "Otro partido"])
+        self.assertEqual(programmes[1].get("start"), "20261115110000 +0000")
+        self.assertEqual(added["orange"], 1)
+        self.assertEqual(skipped["overlap"], 0)
+
+    def test_orange_keeps_uncovered_parts_around_specific_movistar_programme(self):
+        main = guide(
+            [("MovistarPlus.dazb2", "DAZN Baloncesto 2")],
+            [
+                ("MovistarPlus.dazb2", "20261115090000 +0000", "20261115100000 +0000", "DAZN Baloncesto 2"),
+                ("MovistarPlus.dazb2", "20261115100000 +0000", "20261115110000 +0000", "Partido Movistar"),
+                ("MovistarPlus.dazb2", "20261115110000 +0000", "20261115120000 +0000", "DAZN Baloncesto 2"),
+            ],
+        )
+        orange = guide(
+            [("Orange.11232", "DAZN Baloncesto 2")],
+            [("Orange.11232", "20261115090000 +0000", "20261115120000 +0000", "Partido Orange")],
+        )
+        out, _, added, _, skipped = mod.merge(main, orange, None)
+        programmes = sorted(out.findall("programme[@channel='MovistarPlus.dazb2']"), key=lambda p: p.get("start"))
+        self.assertEqual([(p.get("start"), p.get("stop"), p.findtext("title")) for p in programmes], [
+            ("20261115090000 +0000", "20261115100000 +0000", "Partido Orange"),
+            ("20261115100000 +0000", "20261115110000 +0000", "Partido Movistar"),
+            ("20261115110000 +0000", "20261115120000 +0000", "Partido Orange"),
+        ])
+        self.assertEqual(added["orange"], 2)
+        self.assertEqual(skipped["overlap"], 0)
+
     def test_priority_new_channels_overlap_and_dazn_completion(self):
         main = guide(
             [("MovistarPlus.playdc", "Disney Junior"), ("MovistarPlus.dazb2", "DAZN 2")],
@@ -45,7 +130,7 @@ class MergeTests(unittest.TestCase):
         self.assertEqual([p.findtext("title") for p in out.findall("programme[@channel='MovistarPlus.dazb2']")], ["Hoops", "Supplement"])
         self.assertIn("MovistarPlus.dazb2", completed["orange"])
         self.assertEqual(skipped["overlap"], 1)
-        self.assertEqual(channels, {"orange": 1, "elpais": 1, "epgshare": 0})
+        self.assertEqual(channels, {"orange": 1, "elpais": 1, "epgshare": 0, "fast": 0})
 
     def test_exact_duplicates_and_source_priority(self):
         primary = guide([("main", "Main")], [("main", "20261115090000 +0000", "20261115100000 +0000", "Primary")])
@@ -94,7 +179,7 @@ class MergeTests(unittest.TestCase):
         self.assertEqual(out.find("programme[@channel='MovistarPlus.chap5']/title").text, "M Liga de Campeones 6")
         self.assertEqual(out.find("programme[@channel='MovistarPlus.chap12']/title").text, "M Liga de Campeones 13")
         self.assertEqual(completed["orange"], {"MovistarPlus.chap5", "MovistarPlus.chap12"})
-        self.assertEqual(channels, {"orange": 1, "elpais": 0, "epgshare": 0})
+        self.assertEqual(channels, {"orange": 1, "elpais": 0, "epgshare": 0, "fast": 0})
         self.assertEqual(progs["orange"], 3)
         self.assertEqual(skipped["unknown"], 0)
 
