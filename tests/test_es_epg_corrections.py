@@ -44,7 +44,7 @@ class SpanishLoopEpgTests(unittest.TestCase):
             "mv1": ["M+ Estrenos 2", "M+ Cine", "M+ Cine Selecci\u00f3n"],
             "dcesp": ["M+ Cine Espa\u00f1ol 2", "M+ Cine Espa\u00f1ol 3"],
             "cpacci": ["M+ Acci\u00f3n 3"], "cpcome": ["M+ Comedia 2"],
-            "cpcole": ["M+ Drama 3"], "mclas": ["M+ Cl\u00e1sicos 2", "M+ Cl\u00e1sicos 3"],
+            "cpcole": ["M+ Drama 3"], "mclas": ["M+ Cl\u00e1sicos 2", "M+ Cl\u00e1sicos 3", "M+ CL.SICOS", "M+ CL.SICOS 4K"],
             "mindi": ["M+ Indie 2"],
             "mellav": ["M+ VAMOS 3 HD", "M+VAMOS 3 4K", "M+ VAMOS 3 FULL HD"],
             "tvg2": ["TVG 2 Internacional"],
@@ -60,7 +60,7 @@ class SpanishLoopEpgTests(unittest.TestCase):
         self.assertFalse(restored_names & invalid)
         self.assertFalse(restored_names & policy_mod.loop_panel_display_names())
         xtream = json.loads(XTREAM.read_text(encoding="utf-8"))
-        for clone_id in ("movistarestrenos.es", "movistaraccion.es", "cima.es.indie", "TVG2.es@SD"):
+        for clone_id in ("movistarestrenos.es", "movistaraccion.es", "TVG2.es@SD"):
             self.assertNotIn(clone_id, xtream)
         self.assertIn("Atrescine 2", aliases["cima.es.a3cine"])
 
@@ -134,10 +134,76 @@ class SpanishLoopEpgTests(unittest.TestCase):
         self.assertEqual(xtream.get("movistarplus.es"), "MovistarPlus.freeli")
         self.assertEqual(xtream.get("cima.es.bbchistory"), "MovistarPlus.bbhis")
         self.assertNotIn("cima.es.tvg", xtream)
-        self.assertNotIn("cima.es.indie", xtream)
+        self.assertEqual(xtream.get("cima.es.indie"), "mindi")
         self.assertNotIn("TVG2.es@SD", xtream)
         self.assertIn("TVG2.es@SD", policy_mod.denied_xtream_clone_ids())
         self.assertIn("cima.es.tvg", policy_mod.denied_xtream_clone_ids())
+
+    def test_confirmed_movistar_variant_aliases_and_clones(self):
+        aliases = json.loads(ALIASES.read_text(encoding="utf-8"))
+        xtream = json.loads(XTREAM.read_text(encoding="utf-8"))
+        self.assertIn("M+DEPORTES 2", aliases["arthur"])
+        self.assertEqual(xtream.get("mdeportes2.es"), "arthur")
+        self.assertNotIn("M+ DEPORTES", aliases["arthur"])
+        self.assertEqual(xtream.get("mlaliga2.es"), "mlig1")
+        self.assertIn("M+ LaLigaTV 2 4K", aliases["mlig1"])
+        self.assertIn("M+ LaLigaTV 2", aliases["mlig1"])
+        self.assertNotIn("Movistar Plus+2 HD", aliases.get("mplus2", []))
+        self.assertIn("Movistar Plus+2 HD", aliases["MovistarPlus.vam2sd"])
+        self.assertIn("Movistar Plus+2", aliases["MovistarPlus.vam2sd"])
+
+    def test_confirmed_movistar_catalog_names_resolve_to_configured_channels(self):
+        aliases = json.loads(ALIASES.read_text(encoding="utf-8"))
+        xtream = json.loads(XTREAM.read_text(encoding="utf-8"))
+        channels = "".join(
+            f'<channel id="{channel_id}"><display-name>{name}</display-name></channel>'
+            for channel_id, name in (
+                ("mindi", "M+ Indie"),
+                ("arthur", "M+ Deportes 2"),
+                ("mlig1", "M+ LaLigaTV 2"),
+                ("MovistarPlus.vam2sd", "M+ VAMOS 2"),
+                ("mplus2", "Movistar Plus+ 2"),
+            )
+        )
+        channels = channels.replace(
+            '<channel id="mplus2"><display-name>Movistar Plus+ 2</display-name></channel>',
+            '<channel id="mplus2"><display-name>Movistar Plus+ 2</display-name>'
+            '<display-name>Movistar Plus+2 HD</display-name></channel>',
+        )
+        root = epg.parse_xml(
+            (f"<?xml version='1.0'?><tv>{channels}</tv>").encode("utf-8"), "catalog fixture"
+        )
+        scoped_names = policy_mod.invalid_display_names_by_channel()
+        self.assertEqual(
+            scoped_names["mplus2"],
+            frozenset({"Movistar Plus+ 2", "Movistar Plus+2 HD", "Movistar Plus+2"}),
+        )
+        aliases["mplus2"] = ["Movistar Plus+2 HD", "Movistar Plus+2", "Movistar Plus+ 2"]
+        policy_mod.prune_invalid_display_names(
+            root, policy_mod.invalid_display_names(), scoped_names, aliases
+        )
+        self.assertEqual(aliases["mplus2"], [])
+        self.assertIn("Movistar Plus+2 HD", aliases["MovistarPlus.vam2sd"])
+        self.assertIn("Movistar Plus+2", aliases["MovistarPlus.vam2sd"])
+        mplus2 = root.find("channel[@id='mplus2']")
+        self.assertFalse(
+            {node.text for node in mplus2.findall("display-name")} & scoped_names["mplus2"]
+        )
+        catalog = [
+            {"epg_id": "cima.es.indie", "name": "M+ Indie 2", "category": "[ES] CINE"},
+            {"epg_id": "mdeportes2.es", "name": "M+DEPORTES 2", "category": "[ES] DEPORTES"},
+            {"epg_id": "mlaliga2.es", "name": "M+ LaLigaTV 2 4K", "category": "[ES] DEPORTES"},
+            {"epg_id": "301", "name": "Movistar Plus+2 HD", "category": "[ES] DEPORTES"},
+            {"epg_id": "302", "name": "Movistar Plus+2", "category": "[ES] DEPORTES"},
+        ]
+        configured = {
+            key: value for key, value in xtream.items()
+            if key in {"cima.es.indie", "mdeportes2.es", "mlaliga2.es"}
+        }
+        configured.update({"301": "MovistarPlus.vam2sd", "302": "MovistarPlus.vam2sd"})
+        resolved, summary = epg.resolve_xtream_catalog(root, catalog, aliases, configured)
+        self.assertEqual(resolved, configured)
+        self.assertEqual(summary["configured_alias_channels"], 5)
 
     def test_runtime_cine_pluto_id_is_curated(self):
         runtime_id = "6086d3f420fc8500075f8dbf"

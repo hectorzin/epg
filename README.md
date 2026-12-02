@@ -169,6 +169,12 @@ Esto genera el fichero `guide.xml` en el directorio raiz.
 Tras el grab, cada generador nacional ejecuta `scripts/process-epg.py` con un perfil (`es`, `fr`,
 `arabic`, `gb`, `pt`, `nl`, `it`, `de`, `tr`, `be`, `ca`, `af`). El script no vuelve a descargar parrillas: solo enriquece el XMLTV ya generado.
 
+La política española `epg/es-xtream-policy.json` permite sanear nombres incorrectos antes de resolver
+el catálogo Xtream. `invalid_display_names` elimina nombres globalmente; para limitar la eliminación
+a un canal XMLTV, usa `invalid_display_names_by_channel` como objeto de ID a lista de nombres. El filtro
+por canal se aplica tanto a los nombres originales como a los aliases de ese ID, antes de resolver el
+catálogo, y no afecta a otros canales con los mismos nombres.
+
 | Perfil | Guía de entrada | `display-name` | Clones Xtream |
 | --- | --- | --- | --- |
 | `es` | `guides/guide-es.xml` | `epg/aliases.json` | `epg/xtream-aliases.json` |

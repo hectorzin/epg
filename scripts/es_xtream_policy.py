@@ -81,6 +81,44 @@ def invalid_display_names() -> frozenset[str]:
     return frozenset(str(x) for x in raw)
 
 
+def validate_invalid_display_names_by_channel(raw: object) -> dict[str, frozenset[str]]:
+    """Validate configured invalid display names scoped to XMLTV channel IDs."""
+    if not isinstance(raw, dict):
+        raise ValueError("invalid_display_names_by_channel must be an object")
+    result: dict[str, frozenset[str]] = {}
+    for channel_id, names in raw.items():
+        if (
+            not isinstance(channel_id, str)
+            or channel_id != channel_id.strip()
+            or is_forbidden_channel_id(channel_id)
+        ):
+            raise ValueError("invalid_display_names_by_channel contains an invalid channel ID")
+        if not isinstance(names, list) or not names:
+            raise ValueError(
+                f"invalid_display_names_by_channel has invalid display names for {channel_id}"
+            )
+        cleaned: list[str] = []
+        for name in names:
+            if not isinstance(name, str) or is_forbidden_alias_token(name):
+                raise ValueError(
+                    f"invalid_display_names_by_channel has invalid display names for {channel_id}"
+                )
+            normalized = name.strip()
+            if normalized in cleaned:
+                raise ValueError(
+                    f"invalid_display_names_by_channel contains duplicate names for {channel_id}"
+                )
+            cleaned.append(normalized)
+        result[channel_id] = frozenset(cleaned)
+    return result
+
+
+def invalid_display_names_by_channel() -> dict[str, frozenset[str]]:
+    """Load optional channel-scoped invalid display names, validating their structure."""
+    raw = load_es_xtream_policy().get("invalid_display_names_by_channel", {})
+    return validate_invalid_display_names_by_channel(raw)
+
+
 def purge_denied_epg_resolve_channels(root, denied: frozenset[str]) -> int:
     if not denied:
         return 0
@@ -96,20 +134,37 @@ def purge_denied_epg_resolve_channels(root, denied: frozenset[str]) -> int:
 
 
 def prune_loop_panel_display_names(root, names: frozenset[str]) -> int:
-    if not names:
-        return 0
+    return prune_invalid_display_names(root, names)
+
+
+def _is_invalid_display_name(name: str | None, invalid_names: frozenset[str]) -> bool:
+    return (name or "").strip() in invalid_names
+
+
+def prune_invalid_display_names(
+    root,
+    names: frozenset[str],
+    names_by_channel: dict[str, frozenset[str]] | None = None,
+    display_aliases: dict[str, list[str]] | None = None,
+) -> int:
+    """Prune global names and optional per-channel names from XMLTV and alias inputs."""
+    scoped = names_by_channel or {}
     pruned = 0
     for channel in root.findall("channel"):
+        channel_id = channel.get("id") or ""
+        invalid = names | scoped.get(channel_id, frozenset())
         for node in list(channel.findall("display-name")):
-            text = (node.text or "").strip()
-            if text in names:
+            if _is_invalid_display_name(node.text, invalid):
                 channel.remove(node)
                 pruned += 1
+    if display_aliases is not None:
+        for channel_id, aliases in display_aliases.items():
+            invalid = scoped.get(channel_id)
+            if invalid:
+                display_aliases[channel_id] = [
+                    name for name in aliases if not _is_invalid_display_name(name, invalid)
+                ]
     return pruned
-
-
-def prune_invalid_display_names(root, names: frozenset[str]) -> int:
-    return prune_loop_panel_display_names(root, names)
 
 
 def purge_channel_programmes(root, channel_ids: frozenset[str]) -> int:

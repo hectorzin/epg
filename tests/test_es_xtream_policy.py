@@ -22,6 +22,58 @@ SIM = ROOT / "temp" / "simulate_es_mapping_fix.py"
 
 
 class EsXtreamPolicyTests(unittest.TestCase):
+    def test_scoped_invalid_display_names_are_limited_to_configured_channel(self):
+        root = ET.fromstring(
+            "<tv>"
+            '<channel id="target"><display-name>Shared Name</display-name></channel>'
+            '<channel id="other"><display-name>Shared Name</display-name></channel>'
+            "</tv>"
+        )
+        configured = policy.validate_invalid_display_names_by_channel(
+            {"target": ["Shared Name"]}
+        )
+        aliases = {"target": ["Shared Name"], "other": ["Shared Name"]}
+        removed = policy.prune_invalid_display_names(root, frozenset(), configured, aliases)
+        channels = {channel.get("id"): channel for channel in root.findall("channel")}
+        self.assertEqual(removed, 1)
+        self.assertEqual(channels["target"].findall("display-name"), [])
+        self.assertEqual(channels["other"].findtext("display-name"), "Shared Name")
+        self.assertEqual(aliases, {"target": [], "other": ["Shared Name"]})
+
+    def test_invalid_display_name_policy_validation_and_legacy_compatibility(self):
+        self.assertEqual(policy.validate_invalid_display_names_by_channel({}), {})
+        original_loader = policy.load_es_xtream_policy
+        try:
+            policy.load_es_xtream_policy = lambda: {"invalid_display_names": ["Legacy Name"]}
+            self.assertEqual(policy.invalid_display_names_by_channel(), {})
+            self.assertEqual(policy.invalid_display_names(), frozenset({"Legacy Name"}))
+        finally:
+            policy.load_es_xtream_policy = original_loader
+        for invalid in (
+            [],
+            {"bad id": ["Name"]},
+            {" channel ": ["Name"]},
+            {"channel": "Name"},
+            {"channel": []},
+            {"channel": [""]},
+            {"channel": ["Name", "Name"]},
+        ):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                policy.validate_invalid_display_names_by_channel(invalid)
+
+    def test_global_invalid_display_names_still_apply_to_every_channel(self):
+        root = ET.fromstring(
+            "<tv>"
+            '<channel id="one"><display-name>Global Bad Name</display-name></channel>'
+            '<channel id="two"><display-name>Global Bad Name</display-name></channel>'
+            "</tv>"
+        )
+        removed = policy.prune_invalid_display_names(
+            root, frozenset({"Global Bad Name"}), policy.validate_invalid_display_names_by_channel({})
+        )
+        self.assertEqual(removed, 2)
+        self.assertFalse(root.findall("channel/display-name"))
+
     def test_denied_clones_absent_from_xtream_json(self):
         xtream = json.loads((ROOT / "epg" / "xtream-aliases.json").read_text(encoding="utf-8"))
         denied = policy.denied_xtream_clone_ids()

@@ -27,9 +27,11 @@ from es_xtream_policy import (  # noqa: E402
     epg_empty_channel_ids,
     filter_denied_xtream_aliases,
     invalid_display_names,
+    invalid_display_names_by_channel,
     loop_panel_display_names,
     merge_curated_display_aliases,
     prune_loop_panel_display_names,
+    prune_invalid_display_names,
     purge_channel_programmes,
     purge_denied_clone_channels,
     purge_denied_epg_resolve_channels,
@@ -737,7 +739,12 @@ def main() -> int:
             if denied_resolve:
                 purge_denied_epg_resolve_channels(source_root, denied_resolve)
             prune_loop_panel_display_names(source_root, loop_panel_display_names())
-            prune_loop_panel_display_names(source_root, invalid_display_names())
+            prune_invalid_display_names(
+                source_root,
+                invalid_display_names(),
+                invalid_display_names_by_channel(),
+                aliases,
+            )
             empty_ids = epg_empty_channel_ids()
             if empty_ids:
                 purge_channel_programmes(source_root, empty_ids)
@@ -797,7 +804,7 @@ def main() -> int:
             f"({xtream_summary['pending_name_matches']} name matches retained pending)."
         )
         return 0
-    except (EpgError, OSError) as exc:
+    except (EpgError, OSError, ValueError) as exc:
         print(f"EPG update failed: {exc}", file=sys.stderr)
         return 1
 

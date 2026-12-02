@@ -200,7 +200,8 @@
   "arthur": [
     "M+ DEPORTES2HD (SOLO EVENTOS)",
     "M+DEPORTES 2 4K",
-    "M+ DEPORTES2 FULL HD"
+    "M+ DEPORTES2 FULL HD",
+    "M+DEPORTES 2"
   ],
   "usop2": [
     "M+ DEPORTES3 (SOLO EVENTOS)"
@@ -273,6 +274,8 @@
   "mlig1": [
     "M+ LaLigaTV 2 HD",
     "M+ LaLigaTV 2 FULL HD",
+    "M+ LaLigaTV 2 4K",
+    "M+ LaLigaTV 2",
     "M+ LALIGA 2 4K",
     "M+ LALIGA 2 HD",
     "M+ LALIGA 2 FULL HD"
@@ -292,7 +295,9 @@
     "M+ CLASICOS FULL HD",
     "M+ Clásicos",
     "M+ Clásicos 3",
-    "M+ Clásicos 2"
+    "M+ Clásicos 2",
+    "M+ CL.SICOS",
+    "M+ CL.SICOS 4K"
   ],
   "mhits": [
     "M+ Series",
@@ -536,7 +541,9 @@
     "M+ VAMOS 2 HD",
     "M+ VAMOS 2 4K",
     "M+ VAMOS 2 FULL HD",
-    "M+ VAMOS 2"
+    "M+ VAMOS 2",
+    "Movistar Plus+2 HD",
+    "Movistar Plus+2"
   ],
   "Dark.es": [
     "Dark"
@@ -608,9 +615,6 @@
   ],
   "656": [
     "Cazavisión"
-  ],
-  "mplus2": [
-    "Movistar Plus+2 HD"
   ],
   "nickjr": [
     "Nick Jr."

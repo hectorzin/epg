@@ -9,7 +9,6 @@
     "24horas.es",
     "aragontvint.es",
     "canalsur.es",
-    "cima.es.indie",
     "cima.es.tvg",
     "movistardcine.es",
     "movistarestrenos.es",
@@ -45,11 +44,6 @@
       "stream": "Cima thematic / saga channels",
       "provider_epg_id": "cima.es.*",
       "reason": "Virtual feeds without validated programming; no auto clone."
-    },
-    {
-      "stream": "M+ Indie 2",
-      "provider_epg_id": "cima.es.indie",
-      "reason": "The ID was cloned from mindi, so identical schedules are not independent evidence; panel matching marks it ambiguous. Do not use it as an equivalence."
     },
     {
       "stream": "TVG 2 Internacional",
@@ -179,5 +173,12 @@
     "Marvel Studios 1",
     "FOX FULL HD"
   ],
-  "invalid_display_names": []
+  "invalid_display_names": [],
+  "invalid_display_names_by_channel": {
+    "mplus2": [
+      "Movistar Plus+2 HD",
+      "Movistar Plus+2",
+      "Movistar Plus+ 2"
+    ]
+  }
 }
