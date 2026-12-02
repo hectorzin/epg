@@ -176,6 +176,8 @@ class XtreamDisplayAliasTests(unittest.TestCase):
             self.skipTest("guide-es.xml not present")
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "guide-es.aliased.xml"
+            empty_incorrect_channels = Path(directory) / "incorrect-channels.json"
+            empty_incorrect_channels.write_text("{}", encoding="utf-8")
             argv = [
                 str(SCRIPTS / "process-epg.py"),
                 "--input",
@@ -188,6 +190,8 @@ class XtreamDisplayAliasTests(unittest.TestCase):
                 str(ROOT / "epg" / "xtream-aliases.json"),
                 "--profile",
                 "es",
+                "--incorrect-channels",
+                str(empty_incorrect_channels),
             ]
             import sys
             from unittest.mock import patch

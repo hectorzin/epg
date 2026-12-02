@@ -38,6 +38,12 @@ from es_xtream_policy import (  # noqa: E402
     remap_alias_keys,
     sanitize_display_aliases,
 )
+from xtream_incorrect_channels import (  # noqa: E402
+    add_informational_channels,
+    DEFAULT_PATH as DEFAULT_INCORRECT_CHANNELS_PATH,
+    load_incorrect_channels,
+    prune_configured_display_name_conflicts,
+)
 from xtream_matching import channel_stem  # noqa: E402
 
 MIN_CHANNELS = 100
@@ -154,7 +160,9 @@ def normalize_xtream_clone_map(mapping: dict[str, str]) -> dict[str, str]:
     return normalized
 
 
-def load_xtream_aliases(path: Path) -> dict[str, str]:
+def load_xtream_aliases(
+    path: Path, *, denied_ids: frozenset[str] | set[str] = frozenset()
+) -> dict[str, str]:
     """Load Xtream ID -> original XMLTV ID pairs, rejecting ambiguous entries."""
     try:
         aliases = json.loads(
@@ -174,7 +182,13 @@ def load_xtream_aliases(path: Path) -> dict[str, str]:
             raise EpgError("Xtream aliases JSON contains an empty, NULL, or invalid alias ID")
         if not isinstance(original_id, str) or not original_id.strip() or not ID_RE.fullmatch(original_id):
             raise EpgError(f"Xtream aliases JSON has an invalid original ID for {alias_id}")
-    return normalize_xtream_clone_map(aliases)
+    # Filter before flattening so an alias chain cannot hide a configured bad identity.
+    filtered = {
+        alias_id: original_id
+        for alias_id, original_id in aliases.items()
+        if alias_id not in denied_ids and original_id not in denied_ids
+    }
+    return normalize_xtream_clone_map(filtered)
 
 
 def load_xtream_catalog(path: Path) -> list[dict[str, object]]:
@@ -326,7 +340,11 @@ def resolve_xtream_catalog(
     pending_channels: list[dict[str, object]] = []
     for channel in catalog:
         epg_id = channel["epg_id"]
-        if not isinstance(epg_id, str) or not epg_id.strip() or epg_id.strip().casefold() in XTREAM_NULLS:
+        if (
+            not isinstance(epg_id, str)
+            or not epg_id.strip()
+            or epg_id.strip().casefold() in XTREAM_NULLS | {"ext"}
+        ):
             pending_channels.append(channel)
             continue
         if epg_id != epg_id.strip() or not ID_RE.fullmatch(epg_id):
@@ -691,6 +709,10 @@ def main() -> int:
     parser.add_argument("--aliases", type=Path, default=root / "epg" / "aliases.json")
     parser.add_argument("--xtream-aliases", type=Path, default=root / "epg" / "xtream-aliases.json")
     parser.add_argument(
+        "--incorrect-channels", type=Path, default=DEFAULT_INCORRECT_CHANNELS_PATH,
+        help="Provider-misidentified Xtream channel inventory (Spanish profile)",
+    )
+    parser.add_argument(
         "--profile",
         choices=("es", "fr", "arabic", "gb", "pt", "nl", "it", "de", "tr", "be", "ca", "af"),
         default="es",
@@ -705,7 +727,7 @@ def main() -> int:
     )
     args = parser.parse_args()
     try:
-        protected_paths = [args.input, args.aliases, args.xtream_aliases]
+        protected_paths = [args.input, args.aliases, args.xtream_aliases, args.incorrect_channels]
         if args.baseline:
             protected_paths.append(args.baseline)
         if args.xtream_catalog:
@@ -716,26 +738,44 @@ def main() -> int:
         alias_profile = "es" if profile == "es" else "regional"
         alias_mode = "tolerant" if profile == "es" else "regional"
         aliases = load_aliases(args.aliases, profile=alias_profile)
+        incorrect_channels = load_incorrect_channels(args.incorrect_channels) if profile == "es" else {}
+        incorrect_ids = frozenset(incorrect_channels)
+        source = args.input.read_bytes()
+        source_root = parse_xml(source, "input XMLTV")
+        configured_xtream_aliases = (
+            load_xtream_aliases(args.xtream_aliases, denied_ids=incorrect_ids)
+            if args.xtream_aliases.is_file()
+            else {}
+        )
+        if incorrect_ids:
+            aliases = {channel_id: names for channel_id, names in aliases.items() if channel_id not in incorrect_ids}
         id_renames = channel_renames() if profile == "es" else {}
         denied_clones = denied_xtream_clone_ids()
         if id_renames:
             aliases = remap_alias_keys(aliases, id_renames)
         aliases = merge_curated_display_aliases(aliases, profile)
+        if incorrect_ids:
+            prune_configured_display_name_conflicts(
+                source_root, aliases, incorrect_channels, configured_xtream_aliases
+            )
         aliases = sanitize_display_aliases(aliases)
-        configured_xtream_aliases = (
-            load_xtream_aliases(args.xtream_aliases) if args.xtream_aliases.is_file() else {}
+        configured_xtream_aliases = filter_denied_xtream_aliases(
+            configured_xtream_aliases, denied_clones | incorrect_ids
         )
-        configured_xtream_aliases = filter_denied_xtream_aliases(configured_xtream_aliases, denied_clones)
+        if incorrect_ids:
+            configured_xtream_aliases = {
+                alias_id: original_id
+                for alias_id, original_id in configured_xtream_aliases.items()
+                if original_id not in incorrect_ids
+            }
         xtream_catalog = load_xtream_catalog(args.xtream_catalog) if args.xtream_catalog else []
-        source = args.input.read_bytes()
         baseline = args.baseline.read_bytes() if args.baseline else None
-        source_root = parse_xml(source, "input XMLTV")
         if id_renames:
             apply_channel_id_renames(source_root, id_renames)
         if denied_clones:
             purge_denied_clone_channels(source_root, denied_clones)
         if profile == "es":
-            denied_resolve = denied_xtream_epg_resolve_ids()
+            denied_resolve = denied_xtream_epg_resolve_ids() | incorrect_ids
             if denied_resolve:
                 purge_denied_epg_resolve_channels(source_root, denied_resolve)
             prune_loop_panel_display_names(source_root, loop_panel_display_names())
@@ -748,6 +788,7 @@ def main() -> int:
             empty_ids = epg_empty_channel_ids()
             if empty_ids:
                 purge_channel_programmes(source_root, empty_ids)
+            add_informational_channels(source_root, incorrect_channels)
         source = ET.tostring(source_root, encoding="utf-8", xml_declaration=True) + b"\n"
         auto_region = {
             "es": "ES",
@@ -764,7 +805,7 @@ def main() -> int:
             "af": "AF",
         }[profile]
         tolerate_configured = profile != "es"
-        denied_resolve = denied_xtream_epg_resolve_ids() if profile == "es" else None
+        denied_resolve = (denied_xtream_epg_resolve_ids() | incorrect_ids) if profile == "es" else None
         xtream_aliases, xtream_summary = resolve_xtream_catalog(
             source_root,
             xtream_catalog,

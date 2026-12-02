@@ -17,6 +17,7 @@ epg = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(epg)
 policy = importlib.import_module("es_xtream_policy")
 xmltv_gzip = importlib.import_module("xmltv_gzip")
+incorrect_channels = importlib.import_module("xtream_incorrect_channels")
 
 SIM = ROOT / "temp" / "simulate_es_mapping_fix.py"
 
@@ -87,8 +88,10 @@ class EsXtreamPolicyTests(unittest.TestCase):
         denied_resolve = policy.denied_xtream_epg_resolve_ids()
         invalid_id = "cima.es.genre.documentaires"
 
-        self.assertIn(invalid_id, denied_clones)
-        self.assertIn(invalid_id, denied_resolve)
+        configured_incorrect = incorrect_channels.load_incorrect_channels()
+        self.assertIn(invalid_id, configured_incorrect)
+        self.assertNotIn(invalid_id, denied_clones)
+        self.assertNotIn(invalid_id, denied_resolve)
         self.assertNotIn(invalid_id, configured)
         self.assertEqual(configured["cima.es.mdocumentales"], "mdoc")
         self.assertEqual(configured["cazapesca.es"], "cazpes")
@@ -113,8 +116,10 @@ class EsXtreamPolicyTests(unittest.TestCase):
             b'</tv>'
         )
         root = epg.parse_xml(source, "Spanish alias policy fixture")
-        epg.purge_denied_clone_channels(root, denied_clones)
-        epg.purge_denied_epg_resolve_channels(root, denied_resolve)
+        derived_denied = denied_clones | frozenset(configured_incorrect)
+        epg.purge_denied_clone_channels(root, derived_denied)
+        epg.purge_denied_epg_resolve_channels(root, denied_resolve | frozenset(configured_incorrect))
+        incorrect_channels.add_informational_channels(root, {invalid_id: configured_incorrect[invalid_id]})
         catalog = [
             {
                 "xtream_id": "100", "name": "M+ Documentales", "epg_id": invalid_id,
@@ -137,19 +142,16 @@ class EsXtreamPolicyTests(unittest.TestCase):
                 "category": "[ES] 4K",
             },
         ]
-        unblocked, _ = epg.resolve_xtream_catalog(
-            root, catalog, aliases, configured, denied_epg_resolve=frozenset()
-        )
-        self.assertEqual(unblocked.get(invalid_id), "mdoc")
         resolved, _ = epg.resolve_xtream_catalog(
-            root, catalog, aliases, configured, denied_epg_resolve=denied_resolve
+            root, catalog, aliases, configured,
+            denied_epg_resolve=denied_resolve | frozenset(configured_incorrect),
         )
         self.assertNotIn(invalid_id, resolved)
         self.assertEqual(resolved["cima.es.mdocumentales"], "mdoc")
         self.assertEqual(resolved["cazapesca.es"], "cazpes")
 
         merged, _, _ = epg.merge(
-            source,
+            ET.tostring(root, encoding="utf-8"),
             aliases,
             xtream_aliases=resolved,
             min_channels=0,
@@ -159,7 +161,8 @@ class EsXtreamPolicyTests(unittest.TestCase):
         )
         published = epg.parse_xml(merged, "Spanish alias policy output")
         channel_ids = {channel.get("id") for channel in published.findall("channel")}
-        self.assertNotIn(invalid_id, channel_ids)
+        self.assertIn(invalid_id, channel_ids)
+        self.assertEqual(len(published.findall(f"programme[@channel='{invalid_id}']")), 2)
         valid_clones = (("cima.es.mdocumentales", "mdoc"), ("cazapesca.es", "cazpes"))
         for clone_id, original_id in valid_clones:
             self.assertIn(clone_id, channel_ids)

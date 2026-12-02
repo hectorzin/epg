@@ -26,6 +26,10 @@ from es_xtream_policy import (  # noqa: E402
     prune_invalid_display_names,
     purge_denied_clone_channels,
 )
+from xtream_incorrect_channels import (  # noqa: E402
+    add_informational_channels,
+    load_incorrect_channels,
+)
 from xmltv_channel import normalize_channel_children  # noqa: E402
 
 NATIONAL_GUIDE_PATTERN = re.compile(r'^(?:guide-[a-z]{2}|guide-arabic)\.xml$', re.IGNORECASE)
@@ -247,11 +251,26 @@ def parse_reference_date(value: str) -> datetime:
     return when.replace(tzinfo=MADRID)
 
 
-def apply_global_channel_policy(root: ET.Element) -> None:
+def apply_global_channel_policy(root: ET.Element, *, today=None) -> None:
     """Apply stable ID corrections and remove aliases without proven identity."""
     apply_channel_id_renames(root, channel_renames())
     purge_denied_clone_channels(root, denied_xtream_clone_ids())
     prune_invalid_display_names(root, invalid_display_names())
+    # A national input may contain a colliding provider ID; restore the configured
+    # informational identity after all guides have been merged so no real schedule leaks in.
+    incorrect_channels = load_incorrect_channels()
+    present_incorrect_ids = {
+        channel.get('id') for channel in root.findall('channel')
+    } & set(incorrect_channels)
+    if present_incorrect_ids:
+        add_informational_channels(
+            root,
+            {channel_id: incorrect_channels[channel_id] for channel_id in present_incorrect_ids},
+            today=today,
+        )
+        anchor_day = today or datetime.now(MADRID).date()
+        window_start = datetime.combine(anchor_day, datetime.min.time(), tzinfo=MADRID)
+        trim_tomorrow_programme_metadata(root, window_start)
 
 
 def main():
@@ -282,7 +301,8 @@ def main():
         reference=args.reference_date,
         trim_tomorrow_metadata=not args.no_trim_tomorrow_metadata,
     )
-    apply_global_channel_policy(merged)
+    reference_day = args.reference_date.date() if args.reference_date else None
+    apply_global_channel_policy(merged, today=reference_day)
     window_start, window_end = madrid_two_day_window(args.reference_date)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     ET.indent(merged, space='  ')

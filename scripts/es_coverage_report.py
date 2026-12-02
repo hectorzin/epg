@@ -37,6 +37,11 @@ SPEC.loader.exec_module(FAST_CHANNELS)
 POLICY_SPEC = importlib.util.spec_from_file_location("es_xtream_policy", SCRIPTS / "es_xtream_policy.py")
 policy_mod = importlib.util.module_from_spec(POLICY_SPEC)
 POLICY_SPEC.loader.exec_module(policy_mod)
+INCORRECT_SPEC = importlib.util.spec_from_file_location(
+    "xtream_incorrect_channels", SCRIPTS / "xtream_incorrect_channels.py"
+)
+incorrect_mod = importlib.util.module_from_spec(INCORRECT_SPEC)
+INCORRECT_SPEC.loader.exec_module(incorrect_mod)
 
 
 def programmed_stats(guide: Path) -> tuple[set[str], dict[str, int]]:
@@ -219,6 +224,8 @@ def main() -> int:
     pending = json.loads(args.pending.read_text(encoding="utf-8"))
     catalog = load_catalog_rows(pending)
     catalog_summary, still_pending = xtream_catalog_coverage(args.guide, programmed, counts, catalog)
+    incorrect_channels = incorrect_mod.load_incorrect_channels()
+    incorrect_report = incorrect_mod.catalog_presence_report(incorrect_channels, pending)
 
     fast_table = fast_provider_table(counts, baseline_counts or None)
     user_rows = verify_user_channels(args.guide, programmed, counts)
@@ -238,6 +245,7 @@ def main() -> int:
         "baseline_programmed_ids": len(baseline_programmed) if args.baseline_guide else None,
         "baseline_programme_total": sum(baseline_counts.values()) if args.baseline_guide else None,
         "xtream_catalog": catalog_summary,
+        "incorrect_xtream_channels": incorrect_report,
         "fast_providers": fast_table,
         "fast_ids_blocked_by_policy": blocked_fast,
         "user_channel_checks": user_rows,
@@ -266,6 +274,16 @@ def main() -> int:
         f"(id={catalog_summary['covered_by_id_only']}, name={catalog_summary['covered_by_name_only']}, "
         f"both={catalog_summary['covered_both_id_and_name']})"
     )
+
+    print("\nCanales Xtream incorrectamente identificados (presencia en catalogo, no estado del error):")
+    print("| TVG-ID | Nombre anunciado | Contenido observado | Motivo | Ultima comprobacion manual | Catalogo |")
+    print("|---|---|---|---|---|---|")
+    for row in incorrect_report:
+        presence = "presente" if row["catalog_present"] else "ausente"
+        print(
+            f"| {row['epg_id']} | {row['provider_name']} | {row['observed_content']} | "
+            f"{row['reason']} | {row['verified_at']} | {presence} |"
+        )
 
     print("\n| Proveedor | Catálogo | Con EPG (antes) | Con EPG (después) | Programas |")
     print("|---|---:|---:|---:|---:|")

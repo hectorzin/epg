@@ -8,7 +8,7 @@ from collections import defaultdict
 from typing import Any
 
 ID_RE = re.compile(r"^[^\s<>\"']+$")
-NULLS = {"null", "none", "undefined", ""}
+NULLS = {"null", "none", "undefined", "ext", ""}
 QUALITY_4K = re.compile(r"\b(4k|uhd)\b", re.IGNORECASE)
 QUALITY_HD = re.compile(r"(?:\bhd\b|ʜᴅ|full\s*hd|fhd)", re.IGNORECASE)
 QUALITY_SD = re.compile(r"\bsd\b", re.IGNORECASE)

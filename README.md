@@ -88,7 +88,8 @@ epg/
 │   ├── aliases-fr.json / xtream-aliases-fr.json
 │   ├── aliases-arabic.json / xtream-aliases-arabic.json
 │   ├── aliases-gb.json / xtream-aliases-gb.json / xtream-pending-gb.json
-│   └── xtream-pending-es.json  # asociaciones ES pendientes de fuente EPG
+│   ├── xtream-pending-es.json  # asociaciones ES pendientes de fuente EPG
+│   └── xtream-incorrect-channels.json # errores de identificación confirmados manualmente
 ├── frontend/
 │   ├── src/
 │   │   ├── components/         # Layout, Sidebar, MobileNav, Footer, ChannelGrid
@@ -175,7 +176,29 @@ a un canal XMLTV, usa `invalid_display_names_by_channel` como objeto de ID a lis
 por canal se aplica tanto a los nombres originales como a los aliases de ese ID, antes de resolver el
 catálogo, y no afecta a otros canales con los mismos nombres.
 
-| Perfil | Guía de entrada | `display-name` | Clones Xtream |
+Los TVG-ID del proveedor confirmados como incorrectos se mantienen en el inventario independiente
+`epg/xtream-incorrect-channels.json`. Cada clave es el TVG-ID original; cada entrada requiere
+`provider_name`, `observed_content`, `reason` y `verified_at` (`YYYY-MM-DD`). Opcionalmente,
+`exclude_display_names` permite indicar, por ID XMLTV, nombres de alias concretos contaminados por ese
+caso. La exclusion se aplica al XMLTV y a `aliases.json` antes del matching. El inventario es la unica
+fuente de exclusion: sus claves derivan protecciones contra clones y resolucion automatica; se retira
+cualquier canal/programa de origen con esos IDs y se crea una identidad XMLTV propia con el mismo ID y
+dos bloques diarios informativos. Cada titulo incluye su ID para evitar equivalencias entre avisos.
+Los textos aclaran el contenido observado y que no representan emisiones reales. Al retirar una entrada,
+el siguiente proceso deja de aplicar estas medidas y el ID vuelve al flujo normal.
+
+El informe `scripts/es_coverage_report.py` muestra esos campos y si el ID aparece en la exportacion de
+`epg/xtream-pending-es.json`. La presencia describe solo esa captura; no demuestra que el proveedor haya
+corregido o mantenga el error. `verified_at` solo se cambia mediante revision manual. Para revisar o
+retirar un caso, reproduce el stream, edita/elimina unicamente su entrada JSON, regenera la guia espanola
+y revisa el apartado del informe.
+
+Los nombres sin TVG-ID valido (vacio, `ext`, `NULL`, `none` o `undefined`) quedan fuera de la resolucion por ID
+y se mantienen pendientes. Si un nombre es identico tras normalizarlo a un alias legitimo, XMLTV por si
+solo no permite distinguir el stream correcto del incorrecto. No se asigna programacion verificada sin
+evidencia; esta configuracion no cambia el comportamiento universal de `epg_identity_name`.
+
+| Perfil | Guia de entrada | `display-name` | Clones Xtream |
 | --- | --- | --- | --- |
 | `es` | `guides/guide-es.xml` | `epg/aliases.json` | `epg/xtream-aliases.json` |
 | `fr` | `guides/guide-fr.xml` | `epg/aliases-fr.json` | `epg/xtream-aliases-fr.json` |

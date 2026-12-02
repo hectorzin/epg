@@ -53,16 +53,23 @@ class NationalGuideMergeTests(unittest.TestCase):
         module.apply_global_channel_policy(root)
 
         channels = {node.get('id'): node for node in root.findall('channel')}
-        self.assertEqual(set(channels), {'mindi', 'tvg2'})
+        self.assertEqual(set(channels), {'mindi', 'cima.es.indie', 'tvg2'})
         self.assertEqual(
             [node.text for node in channels['mindi'].findall('display-name')],
-            ['M+ Indie'],
+            ['M+ Indie', 'M+ Indie 2'],
+        )
+        self.assertEqual(
+            [node.text for node in channels['cima.es.indie'].findall('display-name')],
+            ['M+ Indie 2'],
         )
         self.assertEqual(
             [node.text for node in channels['tvg2'].findall('display-name')],
-            [],
+            ['TVG 2 Internacional'],
         )
-        self.assertEqual({p.get('channel') for p in root.findall('programme')}, {'mindi', 'tvg2'})
+        self.assertEqual(
+            {p.get('channel') for p in root.findall('programme')},
+            {'mindi', 'cima.es.indie', 'tvg2'},
+        )
 
     def test_discover_national_guides_ignores_global_and_empty_files(self):
         with tempfile.TemporaryDirectory() as d:

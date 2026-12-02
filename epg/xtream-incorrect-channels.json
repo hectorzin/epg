@@ -1,0 +1,17 @@
+{
+  "cima.es.genre.sport": {
+    "provider_name": "M+ Deporte",
+    "observed_content": "Cine",
+    "reason": "No corresponde a M+ Deportes",
+    "verified_at": "2026-12-02",
+    "exclude_display_names": {
+      "cpdep": ["M+ Deporte"]
+    }
+  },
+  "cima.es.genre.documentaires": {
+    "provider_name": "M+ Documentales",
+    "observed_content": "RTVE",
+    "reason": "No corresponde a M+ Documentales",
+    "verified_at": "2026-12-02"
+  }
+}
