@@ -216,6 +216,18 @@ class SpanishLoopEpgTests(unittest.TestCase):
         self.assertNotIn("Runtime Acción", aliases[runtime_id])
         self.assertEqual(xtream.get(runtime_id), runtime_id)
 
+    def test_documentales_and_caza_pesca_display_aliases_are_configured(self):
+        aliases = json.loads(ALIASES.read_text(encoding="utf-8"))
+        xtream = json.loads(XTREAM.read_text(encoding="utf-8"))
+        self.assertIn("M+Documentales", aliases["mdoc"])
+        self.assertIn("M+Documentales 4K", aliases["mdoc"])
+        self.assertIn("M+ Documentales", aliases["mdoc"])
+        self.assertEqual(xtream.get("cima.es.mdocumentales"), "mdoc")
+        self.assertIn("CAZAyPESCA", aliases["cazpes"])
+        self.assertIn("CAZAyPESCA 4K", aliases["cazpes"])
+        self.assertIn("Caza y Pesca", aliases["cazpes"])
+        self.assertEqual(xtream.get("cazapesca.es"), "cazpes")
+
     def test_moviestardrama_no_longer_cloned_to_drama2(self):
         xtream = json.loads(XTREAM.read_text(encoding="utf-8"))
         self.assertNotIn("moviestardrama.es", xtream)

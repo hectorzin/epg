@@ -80,6 +80,99 @@ class EsXtreamPolicyTests(unittest.TestCase):
         overlap = denied & set(xtream)
         self.assertEqual(overlap, set(), f"denied ids still mapped: {sorted(overlap)}")
 
+    def test_documentales_and_caza_pesca_catalog_policy_and_clone_schedules(self):
+        aliases = json.loads((ROOT / "epg" / "aliases.json").read_text(encoding="utf-8"))
+        configured = epg.load_xtream_aliases(ROOT / "epg" / "xtream-aliases.json")
+        denied_clones = policy.denied_xtream_clone_ids()
+        denied_resolve = policy.denied_xtream_epg_resolve_ids()
+        invalid_id = "cima.es.genre.documentaires"
+
+        self.assertIn(invalid_id, denied_clones)
+        self.assertIn(invalid_id, denied_resolve)
+        self.assertNotIn(invalid_id, configured)
+        self.assertEqual(configured["cima.es.mdocumentales"], "mdoc")
+        self.assertEqual(configured["cazapesca.es"], "cazpes")
+        configured = policy.filter_denied_xtream_aliases(configured, denied_clones)
+        configured = {
+            key: value for key, value in configured.items()
+            if key in {"cima.es.mdocumentales", "cazapesca.es"}
+        }
+
+        source = (
+            b'<?xml version="1.0"?><tv>'
+            b'<channel id="mdoc"><display-name>M+ Documentales</display-name></channel>'
+            b'<channel id="cazpes"><display-name>Caza y Pesca</display-name></channel>'
+            b'<channel id="cima.es.genre.documentaires">'
+            b'<display-name>M+ Documentales</display-name></channel>'
+            b'<programme start="20261201000000 +0100" stop="20261201010000 +0100" '
+            b'channel="mdoc"><title>Documentales</title></programme>'
+            b'<programme start="20261201000000 +0100" stop="20261201010000 +0100" '
+            b'channel="cazpes"><title>Caza y Pesca</title></programme>'
+            b'<programme start="20261201000000 +0100" stop="20261201010000 +0100" '
+            b'channel="cima.es.genre.documentaires"><title>RTVE</title></programme>'
+            b'</tv>'
+        )
+        root = epg.parse_xml(source, "Spanish alias policy fixture")
+        epg.purge_denied_clone_channels(root, denied_clones)
+        epg.purge_denied_epg_resolve_channels(root, denied_resolve)
+        catalog = [
+            {
+                "xtream_id": "100", "name": "M+ Documentales", "epg_id": invalid_id,
+                "category": "[ES] CINE",
+            },
+            {
+                "xtream_id": "101", "name": "M+Documentales",
+                "epg_id": "cima.es.mdocumentales", "category": "[ES] CULTURA",
+            },
+            {
+                "xtream_id": "102", "name": "M+Documentales 4K",
+                "epg_id": "cima.es.mdocumentales", "category": "[ES] 4K",
+            },
+            {
+                "xtream_id": "103", "name": "CAZAyPESCA", "epg_id": "cazapesca.es",
+                "category": "[ES] NATURALEZA",
+            },
+            {
+                "xtream_id": "104", "name": "CAZAyPESCA 4K", "epg_id": "cazapesca.es",
+                "category": "[ES] 4K",
+            },
+        ]
+        unblocked, _ = epg.resolve_xtream_catalog(
+            root, catalog, aliases, configured, denied_epg_resolve=frozenset()
+        )
+        self.assertEqual(unblocked.get(invalid_id), "mdoc")
+        resolved, _ = epg.resolve_xtream_catalog(
+            root, catalog, aliases, configured, denied_epg_resolve=denied_resolve
+        )
+        self.assertNotIn(invalid_id, resolved)
+        self.assertEqual(resolved["cima.es.mdocumentales"], "mdoc")
+        self.assertEqual(resolved["cazapesca.es"], "cazpes")
+
+        merged, _, _ = epg.merge(
+            source,
+            aliases,
+            xtream_aliases=resolved,
+            min_channels=0,
+            min_programmes=0,
+            alias_mode="tolerant",
+            denied_xtream_clones=denied_clones,
+        )
+        published = epg.parse_xml(merged, "Spanish alias policy output")
+        channel_ids = {channel.get("id") for channel in published.findall("channel")}
+        self.assertNotIn(invalid_id, channel_ids)
+        valid_clones = (("cima.es.mdocumentales", "mdoc"), ("cazapesca.es", "cazpes"))
+        for clone_id, original_id in valid_clones:
+            self.assertIn(clone_id, channel_ids)
+            original_schedule = [
+                (node.get("start"), node.get("stop"), node.findtext("title"))
+                for node in published.findall(f"programme[@channel='{original_id}']")
+            ]
+            clone_schedule = [
+                (node.get("start"), node.get("stop"), node.findtext("title"))
+                for node in published.findall(f"programme[@channel='{clone_id}']")
+            ]
+            self.assertEqual(clone_schedule, original_schedule)
+
     def test_aliases_use_stable_canal_sur_id(self):
         aliases = json.loads((ROOT / "epg" / "aliases.json").read_text(encoding="utf-8"))
         self.assertIn("csurOrange", aliases)

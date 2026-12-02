@@ -209,15 +209,19 @@ class XtreamDisplayAliasTests(unittest.TestCase):
                 self.assertLess(tags.index("display-name"), tags.index("icon"))
             source_ids = {ch.get("id") for ch in source.findall("channel")}
             result_ids = {ch.get("id") for ch in result.findall("channel")}
-            self.assertTrue(source_ids <= result_ids)
+            denied_ids = epg.denied_xtream_clone_ids()
+            retained_source_ids = source_ids - denied_ids
+            self.assertTrue(retained_source_ids <= result_ids)
+            self.assertFalse((source_ids & denied_ids) & result_ids)
             src_prog = {
                 (p.get("channel"), p.get("start"), p.findtext("title"))
                 for p in source.findall("programme")
+                if p.get("channel") in retained_source_ids
             }
             out_prog = {
                 (p.get("channel"), p.get("start"), p.findtext("title"))
                 for p in result.findall("programme")
-                if p.get("channel") in source_ids
+                if p.get("channel") in retained_source_ids
             }
             self.assertEqual(src_prog, out_prog)
 

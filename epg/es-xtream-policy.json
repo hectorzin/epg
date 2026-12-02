@@ -9,6 +9,7 @@
     "24horas.es",
     "aragontvint.es",
     "canalsur.es",
+    "cima.es.genre.documentaires",
     "cima.es.tvg",
     "movistardcine.es",
     "movistarestrenos.es",
@@ -76,6 +77,7 @@
   },
   "denied_xtream_epg_resolve_ids": [
     "cima.es.cine.terror",
+    "cima.es.genre.documentaires",
     "cima.es.genre.estrenos-2025",
     "cima.es.genre.estrenos-2026",
     "cima.es.genre.noel",
