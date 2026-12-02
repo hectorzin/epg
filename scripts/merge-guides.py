@@ -14,6 +14,21 @@ from pathlib import Path
 TIME_RE = re.compile(r"^(\d{14})(?:\s*([+-]\d{4}|Z))?")
 SPECIAL_NAMES = {"Disney Channel": "Disney Junior"}
 ORANGE_PROGRAMME_REMAP = {
+    "Orange.11011": ("AMC.es",),
+    "Orange.11009": ("492",),
+    "Orange.11042": ("691",),
+    "Orange.11010": ("CanalHollywood.es",),
+    "Orange.11020": ("CanalCocina.es",),
+    "Orange.11053": ("Dark.es",),
+    "Orange.11063": ("CanalPanda.es",),
+    "Orange.11019": ("Historia.es",),
+    "Orange.11018": ("Odisea.es",),
+    "Orange.11029": ("Somos.es",),
+    "Orange.11052": ("SundanceTV.es",),
+    "Orange.12057": ("XTRM.es",),
+    "Orange.1033": ("656",),
+    "Orange.1035": ("CanalSurAndalucia.es",),
+    "Orange.1038": ("tvg",),
     "Orange.11232": ("dazb2",),
     "Orange.11270": ("dazb3",),
     "Orange.11015": ("playdc",),
@@ -27,6 +42,21 @@ ORANGE_PROGRAMME_REMAP = {
     "Orange.1099": ("chap12",),
 }
 ORANGE_SKIP_CHANNEL_IDS = frozenset({
+    "Orange.11011",
+    "Orange.11009",
+    "Orange.11042",
+    "Orange.11010",
+    "Orange.11020",
+    "Orange.11053",
+    "Orange.11063",
+    "Orange.11019",
+    "Orange.11018",
+    "Orange.11029",
+    "Orange.11052",
+    "Orange.12057",
+    "Orange.1033",
+    "Orange.1035",
+    "Orange.1038",
     "Orange.11232",
     "Orange.11270",
     "Orange.1054",
@@ -39,6 +69,21 @@ ORANGE_SKIP_CHANNEL_IDS = frozenset({
     "Orange.1099",
 })
 ORANGE_SUPPLEMENT_STEMS = frozenset({
+    "AMC.es",
+    "492",
+    "691",
+    "CanalHollywood.es",
+    "CanalCocina.es",
+    "Dark.es",
+    "CanalPanda.es",
+    "Historia.es",
+    "Odisea.es",
+    "Somos.es",
+    "SundanceTV.es",
+    "XTRM.es",
+    "656",
+    "CanalSurAndalucia.es",
+    "tvg",
     "dazb2",
     "dazb3",
     "chap5",
@@ -72,7 +117,7 @@ def is_orange_supplement(channel_id: str, label: str) -> bool:
     if label != "orange" or not channel_id:
         return False
     stem = channel_id.split(".", 1)[-1]
-    return stem in ORANGE_SUPPLEMENT_STEMS
+    return channel_id in ORANGE_SUPPLEMENT_STEMS or stem in ORANGE_SUPPLEMENT_STEMS
 
 
 def load(path: Path) -> ET.Element:

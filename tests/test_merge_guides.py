@@ -183,6 +183,80 @@ class MergeTests(unittest.TestCase):
         self.assertEqual(progs["orange"], 3)
         self.assertEqual(skipped["unknown"], 0)
 
+    def test_orange_amc_channels_fill_existing_public_ids(self):
+        main = guide(
+            [("AMC.es", "AMC"), ("492", "AMC Break"), ("691", "AMC Crime")],
+            [
+                ("AMC.es", "20261202000000 +0000", "20261202060000 +0000", "AMC"),
+                ("492", "20261202000000 +0000", "20261202060000 +0000", "AMC Break"),
+                ("691", "20261202000000 +0000", "20261202060000 +0000", "AMC Crime"),
+            ],
+        )
+        orange = guide(
+            [
+                ("Orange.11011", "AMC"),
+                ("Orange.11009", "AMC Break"),
+                ("Orange.11042", "AMC Crime"),
+            ],
+            [
+                ("Orange.11011", "20261202000000 +0000", "20261202060000 +0000", "28 días después"),
+                ("Orange.11009", "20261202000000 +0000", "20261202060000 +0000", "Trato hecho"),
+                ("Orange.11042", "20261202000000 +0000", "20261202060000 +0000", "Casos sin resolver"),
+            ],
+        )
+
+        out, channels, programmes, completed, skipped = mod.merge(main, orange, None)
+
+        ids = {channel.get("id") for channel in out.findall("channel")}
+        self.assertEqual(ids, {"AMC.es", "492", "691"})
+        self.assertEqual(
+            {programme.get("channel"): programme.findtext("title") for programme in out.findall("programme")},
+            {"AMC.es": "28 días después", "492": "Trato hecho", "691": "Casos sin resolver"},
+        )
+        self.assertEqual(channels["orange"], 0)
+        self.assertEqual(programmes["orange"], 3)
+        self.assertEqual(completed["orange"], {"AMC.es", "492", "691"})
+        self.assertEqual(skipped["unknown"], 0)
+
+    def test_orange_verified_channels_fill_existing_public_ids(self):
+        mappings = [
+            ("Orange.11010", "CanalHollywood.es", "Hollywood", "Armageddon"),
+            ("Orange.11020", "CanalCocina.es", "Canal Cocina", "Jamie Oliver"),
+            ("Orange.11053", "Dark.es", "Dark", "Barbarian"),
+            ("Orange.11063", "CanalPanda.es", "En familia", "Expediente X"),
+            ("Orange.11019", "Historia.es", "Historia", "Egipto"),
+            ("Orange.11018", "Odisea.es", "Odisea", "El fin del mundo"),
+            ("Orange.11029", "Somos.es", "Somos", "Esa pareja feliz"),
+            ("Orange.11052", "SundanceTV.es", "Sundance Channel", "Secretos de un matrimonio"),
+            ("Orange.12057", "XTRM.es", "XTRM", "Furia"),
+            ("Orange.1033", "656", "Cazavisión", "Caza mayor"),
+            ("Orange.1035", "CanalSurAndalucia.es", "Canal Sur Andalucía", "Los repobladores"),
+            ("Orange.1038", "tvg", "TVG Europa", "Casa de cor"),
+        ]
+        start = "20261202000000 +0000"
+        stop = "20261202030000 +0000"
+        main = guide(
+            [(target_id, public_name) for _, target_id, public_name, _ in mappings],
+            [(target_id, start, stop, public_name) for _, target_id, public_name, _ in mappings],
+        )
+        orange = guide(
+            [(source_id, public_name) for source_id, _, public_name, _ in mappings],
+            [(source_id, start, stop, title) for source_id, _, _, title in mappings],
+        )
+
+        out, channels, programmes, completed, skipped = mod.merge(main, orange, None)
+
+        public_ids = {target_id for _, target_id, _, _ in mappings}
+        self.assertEqual({channel.get("id") for channel in out.findall("channel")}, public_ids)
+        self.assertEqual(
+            {programme.get("channel"): programme.findtext("title") for programme in out.findall("programme")},
+            {target_id: title for _, target_id, _, title in mappings},
+        )
+        self.assertEqual(channels["orange"], 0)
+        self.assertEqual(programmes["orange"], len(mappings))
+        self.assertEqual(completed["orange"], public_ids)
+        self.assertEqual(skipped["unknown"], 0)
+
     def test_orange_top_barca_is_added_as_new_channel(self):
         main = guide([("MovistarPlus.playdc", "Disney Junior")], [])
         orange = guide(

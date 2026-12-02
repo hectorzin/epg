@@ -1,5 +1,20 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <channels>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11011" site_id="11011">AMC</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11009" site_id="11009">AMC Break</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11042" site_id="11042">AMC Crime</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11010" site_id="11010">Canal Hollywood</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11020" site_id="11020">CanalCocina</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11053" site_id="11053">Dark</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11063" site_id="11063">Enfamilia</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11019" site_id="11019">Canal Historia</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11018" site_id="11018">Odisea</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11029" site_id="11029">Somos</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11052" site_id="11052">Sundance TV</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.12057" site_id="12057">XTRM</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.1033" site_id="1033">Cazavisión</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.1035" site_id="1035">Canal Sur</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.1038" site_id="1038">Galicia TV</channel>
     <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11093" site_id="11093">Runtime Series</channel>
     <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.11281" site_id="11281">AMC Western</channel>
     <channel site="orangetv.orange.es" lang="es" xmltv_id="Orange.1089" site_id="1089">Runtime Cine y Series</channel>
