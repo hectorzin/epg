@@ -213,7 +213,7 @@ function validateScheduleIdentity({ $, channel, request }) {
   const canonicalHref = $('link[rel="canonical"]').attr('href')
   if (!canonicalHref) return { valid: false, reason: 'canonical link is missing' }
 
-  const canonical = readMovistarChannelId(canonicalHref)
+  const canonical = readMovistarChannelId(canonicalHref, { allowDate: true })
   if (!canonical) return { valid: false, reason: `canonical link is invalid (${canonicalHref})` }
   if (canonical !== requestedId) {
     return { valid: false, reason: `canonical identifies ${canonical}, not ${requestedId}` }

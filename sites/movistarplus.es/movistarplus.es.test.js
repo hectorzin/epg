@@ -134,6 +134,21 @@ it('accepts a channel page when its canonical and final URL identify the request
   expect(results.map(program => program.title)).toEqual(['Noticias'])
 })
 
+it('accepts a dated canonical when it identifies the requested channel', async () => {
+  axios.get.mockResolvedValue({ data: '' })
+  const content = page(
+    'sexta',
+    '<div id="ele-1"><li class="title">Noticias</li><li class="time">20:00</li></div>'
+  ).replace('/programacion-tv/sexta', '/programacion-tv/sexta/2025-05-31')
+  const results = await parser({
+    content,
+    channel,
+    date: date.add(1, 'day'),
+    request: responseRequest('sexta', '2025-05-31')
+  })
+  expect(results.map(program => program.title)).toEqual(['Noticias'])
+})
+
 it('rejects a stale channel redirected to the generic La 1 schedule before description requests', async () => {
   const warn = jest.spyOn(console, 'warn').mockImplementation(() => undefined)
   const content = '<html><head><link rel="canonical" href="https://www.movistarplus.es/programacion-tv"></head><body><div id="ele-1"><a href="/programa/la-1"><li class="title">Telediario</li><li class="time">20:00</li></a></div></body></html>'
@@ -151,6 +166,23 @@ it('rejects a stale channel redirected to the generic La 1 schedule before descr
 it('rejects a canonical for another channel and does not request descriptions', async () => {
   jest.spyOn(console, 'warn').mockImplementation(() => undefined)
   const content = page('parch', '<div id="ele-1"><a href="/programa/1"><li class="title">Show</li><li class="time">20:00</li></a></div>', 'tve')
+  const results = await parser({
+    content,
+    channel: { site_id: 'parch' },
+    date,
+    request: responseRequest('parch')
+  })
+  expect(results).toEqual([])
+  expect(axios.get).not.toHaveBeenCalled()
+})
+
+it('rejects a dated canonical for another channel', async () => {
+  jest.spyOn(console, 'warn').mockImplementation(() => undefined)
+  const content = page(
+    'parch',
+    '<div id="ele-1"><li class="title">Show</li><li class="time">20:00</li></div>',
+    'tve/2025-05-31'
+  )
   const results = await parser({
     content,
     channel: { site_id: 'parch' },
