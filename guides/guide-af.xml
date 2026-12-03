@@ -139,25 +139,6 @@
     <display-name>AF TVC News Live -Nigeria</display-name>
     <icon src="https://i.imgur.com/jaSq18B.png" />
   </channel>
-  <programme start="20261202040000 +0000" stop="20261202070000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">PLAY LIST</title>
-    <title lang="en">PLAY LIST</title>
-    <title lang="es">PLAY LIST</title>
-    <title lang="pt">PLAY LIST</title>
-    <desc lang="fr">Sélection des meilleurs clips africains et caribéens.</desc>
-    <desc lang="en">Selection of the best African and Caribbean music videos.</desc>
-    <desc lang="es">Selección de los mejores videoclips africanos y caribeños.</desc>
-    <desc lang="pt">Seleção dos melhores videoclipes africanos e caribenhos.</desc>
-    <category>music</category>
-    <length units="minutes">180</length>
-    <icon src="http://www.tmacaraibes.com/images/playlist/playlist-005.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme channel="AsfiyahiTV.sn@SD" start="20261202060000 +0000" stop="20261202063000 +0000">
     <title lang="fr">Tafsir du Coran</title>
   </programme>
@@ -242,42 +223,6 @@
   <programme channel="RwandaTV.rw@SD" start="20261202070000 +0000" stop="20261202080000 +0000">
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
-  <programme start="20261202070000 +0000" stop="20261202072000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 1</title>
-    <title lang="en">Tematik 1</title>
-    <title lang="es">Tematik 1</title>
-    <title lang="pt">Tematik 1</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 1</desc>
-    <desc lang="en">Selection of music videos from Tématik 1</desc>
-    <desc lang="es">Selección de videoclips de Tématik 1</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 1</desc>
-    <category>music</category>
-    <length units="minutes">20</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261202072000 +0000" stop="20261202074000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 2</title>
-    <title lang="en">Tematik 2</title>
-    <title lang="es">Tematik 2</title>
-    <title lang="pt">Tematik 2</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 2</desc>
-    <desc lang="en">Selection of music videos from Tématik 2</desc>
-    <desc lang="es">Selección de videoclips de Tématik 2</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 2</desc>
-    <category>music</category>
-    <length units="minutes">20</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme channel="AsfiyahiTV.sn@SD" start="20261202073000 +0000" stop="20261202093000 +0000">
     <title lang="fr">Marhaban Sénégal</title>
   </programme>
@@ -289,24 +234,6 @@
   </programme>
   <programme channel="VoxTV.cg@SD" start="20261202073500 +0000" stop="20261202080000 +0000">
     <title lang="fr">Informations</title>
-  </programme>
-  <programme start="20261202074000 +0000" stop="20261202080000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 3</title>
-    <title lang="en">Tematik 3</title>
-    <title lang="es">Tematik 3</title>
-    <title lang="pt">Tematik 3</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 3</desc>
-    <desc lang="en">Selection of music videos from Tématik 3</desc>
-    <desc lang="es">Selección de videoclips de Tématik 3</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 3</desc>
-    <category>music</category>
-    <length units="minutes">20</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
   </programme>
   <programme channel="KC2.rw@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
     <title lang="fr">KC2 TV</title>
@@ -326,45 +253,8 @@
   <programme channel="RwandaTV.rw@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202080900 +0000" channel="TMA.gp@SD">
-    <title lang="fr">COEUR D’ARTISTE</title>
-    <title lang="en">ARTIST SPOTLIGHT</title>
-    <title lang="es">CORAZÓN DE ARTISTA</title>
-    <title lang="pt">CORAÇÃO DE ARTISTA</title>
-    <desc lang="fr">Focus artiste : sélection automatique de clips autour d’un artiste.</desc>
-    <desc lang="en">Artist focus: automatic selection of clips around one artist.</desc>
-    <desc lang="es">Enfoque artista: selección automática de videoclips alrededor de un artista.</desc>
-    <desc lang="pt">Foco no artista: seleção automática de videoclipes em torno de um artista.</desc>
-    <category>music</category>
-    <length units="minutes">9</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme channel="VoxTV.cg@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
     <title lang="fr">Le talk</title>
-  </programme>
-  <programme start="20261202080900 +0000" stop="20261202110000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">GLOBAL</title>
-    <title lang="en">GLOBAL</title>
-    <title lang="es">GLOBAL</title>
-    <title lang="pt">GLOBAL</title>
-    <desc lang="fr">Toutes les musiques africaines et caribéennes.</desc>
-    <desc lang="en">All African and Caribbean music.</desc>
-    <desc lang="es">Toda la música africana y caribeña.</desc>
-    <desc lang="pt">Todas as músicas africanas e caribenhas.</desc>
-    <category>music</category>
-    <length units="minutes">171</length>
-    <icon src="http://www.tmacaraibes.com/images/global/global-001.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
   </programme>
   <programme channel="BenieTV.sn@SD" start="20261202090000 +0000" stop="20261202120000 +0000">
     <title lang="fr">The Blessings Channel</title>
@@ -482,25 +372,6 @@
   </programme>
   <programme channel="RwandaTV.rw@SD" start="20261202110000 +0000" stop="20261202120000 +0000">
     <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme start="20261202110000 +0000" stop="20261202140000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">PLAY LIST</title>
-    <title lang="en">PLAY LIST</title>
-    <title lang="es">PLAY LIST</title>
-    <title lang="pt">PLAY LIST</title>
-    <desc lang="fr">Sélection des meilleurs clips africains et caribéens.</desc>
-    <desc lang="en">Selection of the best African and Caribbean music videos.</desc>
-    <desc lang="es">Selección de los mejores videoclips africanos y caribeños.</desc>
-    <desc lang="pt">Seleção dos melhores videoclipes africanos e caribenhos.</desc>
-    <category>music</category>
-    <length units="minutes">180</length>
-    <icon src="http://www.tmacaraibes.com/images/playlist/playlist-006.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
   </programme>
   <programme channel="VoxTV.cg@SD" start="20261202110000 +0000" stop="20261202114000 +0000">
     <title lang="fr">Newsroom</title>
@@ -643,42 +514,6 @@
   <programme channel="RwandaTV.rw@SD" start="20261202140000 +0000" stop="20261202150000 +0000">
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202142000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 4</title>
-    <title lang="en">Tematik 4</title>
-    <title lang="es">Tematik 4</title>
-    <title lang="pt">Tematik 4</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 4</desc>
-    <desc lang="en">Selection of music videos from Tématik 4</desc>
-    <desc lang="es">Selección de videoclips de Tématik 4</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 4</desc>
-    <category>music</category>
-    <length units="minutes">20</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
-  <programme start="20261202142000 +0000" stop="20261202144000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 5</title>
-    <title lang="en">Tematik 5</title>
-    <title lang="es">Tematik 5</title>
-    <title lang="pt">Tematik 5</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 5</desc>
-    <desc lang="en">Selection of music videos from Tématik 5</desc>
-    <desc lang="es">Selección de videoclips de Tématik 5</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 5</desc>
-    <category>music</category>
-    <length units="minutes">20</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme channel="VoxTV.cg@SD" start="20261202142500 +0000" stop="20261202143000 +0000">
     <title lang="fr">Break : marché / météo / communiqué / sur</title>
   </programme>
@@ -687,24 +522,6 @@
   </programme>
   <programme channel="VoxTV.cg@SD" start="20261202143000 +0000" stop="20261202153000 +0000">
     <title lang="fr">Le talk</title>
-  </programme>
-  <programme start="20261202144000 +0000" stop="20261202150000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 6</title>
-    <title lang="en">Tematik 6</title>
-    <title lang="es">Tematik 6</title>
-    <title lang="pt">Tematik 6</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 6</desc>
-    <desc lang="en">Selection of music videos from Tématik 6</desc>
-    <desc lang="es">Selección de videoclips de Tématik 6</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 6</desc>
-    <category>music</category>
-    <length units="minutes">20</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
   </programme>
   <programme channel="RTI2.ci@SD" start="20261202144500 +0000" stop="20261202150000 +0000">
     <title lang="fr">Sur le net</title>
@@ -754,45 +571,8 @@
   <programme channel="TM1.ml@SD" start="20261202150000 +0000" stop="20261202180000 +0000">
     <title lang="fr">Infos, culture et divertissement au Mali</title>
   </programme>
-  <programme start="20261202150000 +0000" stop="20261202150900 +0000" channel="TMA.gp@SD">
-    <title lang="fr">COEUR D’ARTISTE</title>
-    <title lang="en">ARTIST SPOTLIGHT</title>
-    <title lang="es">CORAZÓN DE ARTISTA</title>
-    <title lang="pt">CORAÇÃO DE ARTISTA</title>
-    <desc lang="fr">Focus artiste : sélection automatique de clips autour d’un artiste.</desc>
-    <desc lang="en">Artist focus: automatic selection of clips around one artist.</desc>
-    <desc lang="es">Enfoque artista: selección automática de videoclips alrededor de un artista.</desc>
-    <desc lang="pt">Foco no artista: seleção automática de videoclipes em torno de um artista.</desc>
-    <category>music</category>
-    <length units="minutes">9</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme channel="WalfTV.sn@SD" start="20261202150000 +0000" stop="20261202180000 +0000">
     <title lang="fr">Chaîne d'informations générales et de divertissement</title>
-  </programme>
-  <programme start="20261202150900 +0000" stop="20261202190000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">GLOBAL</title>
-    <title lang="en">GLOBAL</title>
-    <title lang="es">GLOBAL</title>
-    <title lang="pt">GLOBAL</title>
-    <desc lang="fr">Toutes les musiques africaines et caribéennes.</desc>
-    <desc lang="en">All African and Caribbean music.</desc>
-    <desc lang="es">Toda la música africana y caribeña.</desc>
-    <desc lang="pt">Todas as músicas africanas e caribenhas.</desc>
-    <category>music</category>
-    <length units="minutes">231</length>
-    <icon src="http://www.tmacaraibes.com/images/global/global-002.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
   </programme>
   <programme channel="RTI2.ci@SD" start="20261202152500 +0000" stop="20261202161500 +0000">
     <title lang="fr">Mood d'Ados</title>
@@ -968,25 +748,6 @@
   <programme channel="RwandaTV.rw@SD" start="20261202190000 +0000" stop="20261202200000 +0000">
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
-  <programme start="20261202190000 +0000" stop="20261202220000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">PLAY LIST</title>
-    <title lang="en">PLAY LIST</title>
-    <title lang="es">PLAY LIST</title>
-    <title lang="pt">PLAY LIST</title>
-    <desc lang="fr">Sélection des meilleurs clips africains et caribéens.</desc>
-    <desc lang="en">Selection of the best African and Caribbean music videos.</desc>
-    <desc lang="es">Selección de los mejores videoclips africanos y caribeños.</desc>
-    <desc lang="pt">Seleção dos melhores videoclipes africanos e caribenhos.</desc>
-    <category>music</category>
-    <length units="minutes">180</length>
-    <icon src="http://www.tmacaraibes.com/images/playlist/playlist-007.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme channel="VoxTV.cg@SD" start="20261202190000 +0000" stop="20261202193100 +0000">
     <title lang="fr">Informations</title>
   </programme>
@@ -1137,65 +898,11 @@
   <programme channel="RwandaTV.rw@SD" start="20261202220000 +0000" stop="20261202230000 +0000">
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
-  <programme start="20261202220000 +0000" stop="20261202222000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 7</title>
-    <title lang="en">Tematik 7</title>
-    <title lang="es">Tematik 7</title>
-    <title lang="pt">Tematik 7</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 7</desc>
-    <desc lang="en">Selection of music videos from Tématik 7</desc>
-    <desc lang="es">Selección de videoclips de Tématik 7</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 7</desc>
-    <category>music</category>
-    <length units="minutes">20</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme channel="VoxTV.cg@SD" start="20261202220500 +0000" stop="20261202230500 +0000">
     <title lang="fr">Le talk</title>
   </programme>
-  <programme start="20261202222000 +0000" stop="20261202224000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 8</title>
-    <title lang="en">Tematik 8</title>
-    <title lang="es">Tematik 8</title>
-    <title lang="pt">Tematik 8</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 8</desc>
-    <desc lang="en">Selection of music videos from Tématik 8</desc>
-    <desc lang="es">Selección de videoclips de Tématik 8</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 8</desc>
-    <category>music</category>
-    <length units="minutes">20</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme channel="Canal3.bj@SD" start="20261202223000 +0000" stop="20261203000000 +0000">
     <title lang="fr">Actu Matin</title>
-  </programme>
-  <programme start="20261202224000 +0000" stop="20261202230000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 9</title>
-    <title lang="en">Tematik 9</title>
-    <title lang="es">Tematik 9</title>
-    <title lang="pt">Tematik 9</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 9</desc>
-    <desc lang="en">Selection of music videos from Tématik 9</desc>
-    <desc lang="es">Selección de videoclips de Tématik 9</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 9</desc>
-    <category>music</category>
-    <length units="minutes">20</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
   </programme>
   <programme channel="AsfiyahiTV.sn@SD" start="20261202230000 +0000" stop="20261203000000 +0000">
     <title lang="fr">Ach chifa</title>
@@ -1221,45 +928,8 @@
   <programme channel="RwandaTV.rw@SD" start="20261202230000 +0000" stop="20261203000000 +0000">
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
-  <programme start="20261202230000 +0000" stop="20261202230900 +0000" channel="TMA.gp@SD">
-    <title lang="fr">COEUR D’ARTISTE</title>
-    <title lang="en">ARTIST SPOTLIGHT</title>
-    <title lang="es">CORAZÓN DE ARTISTA</title>
-    <title lang="pt">CORAÇÃO DE ARTISTA</title>
-    <desc lang="fr">Focus artiste : sélection automatique de clips autour d’un artiste.</desc>
-    <desc lang="en">Artist focus: automatic selection of clips around one artist.</desc>
-    <desc lang="es">Enfoque artista: selección automática de videoclips alrededor de un artista.</desc>
-    <desc lang="pt">Foco no artista: seleção automática de videoclipes em torno de um artista.</desc>
-    <category>music</category>
-    <length units="minutes">9</length>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
-  </programme>
   <programme channel="VoxTV.cg@SD" start="20261202230500 +0000" stop="20261203050000 +0000">
     <title lang="fr">Informations</title>
-  </programme>
-  <programme start="20261202230900 +0000" stop="20261203040000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">GLOBAL</title>
-    <title lang="en">GLOBAL</title>
-    <title lang="es">GLOBAL</title>
-    <title lang="pt">GLOBAL</title>
-    <desc lang="fr">Toutes les musiques africaines et caribéennes.</desc>
-    <desc lang="en">All African and Caribbean music.</desc>
-    <desc lang="es">Toda la música africana y caribeña.</desc>
-    <desc lang="pt">Todas as músicas africanas e caribenhas.</desc>
-    <category>music</category>
-    <length units="minutes">291</length>
-    <icon src="http://www.tmacaraibes.com/images/global/global-003.jpg" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-    <rating system="VCHIP">
-      <value>TV-G</value>
-    </rating>
   </programme>
   <programme channel="RTI2.ci@SD" start="20261202233000 +0000" stop="20261202235000 +0000">
     <title lang="fr">JT 19H30</title>
@@ -1545,16 +1215,17 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261203070000 +0000" stop="20261203072000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 1</title>
-    <title lang="en">Tematik 1</title>
-    <title lang="es">Tematik 1</title>
-    <title lang="pt">Tematik 1</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 1</desc>
-    <desc lang="en">Selection of music videos from Tématik 1</desc>
-    <desc lang="es">Selección de videoclips de Tématik 1</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 1</desc>
+    <title lang="fr">Tématik Afrobeat</title>
+    <title lang="en">Tematik Afrobeat</title>
+    <title lang="es">Tematik Afrobeat</title>
+    <title lang="pt">Tematik Afrobeat</title>
+    <desc lang="fr">Sélection de vidéo clips de Afrobeat</desc>
+    <desc lang="en">Selection of music videos from Afrobeat</desc>
+    <desc lang="es">Selección de videoclips de Afrobeat</desc>
+    <desc lang="pt">Seleção de videoclipes de Afrobeat</desc>
     <category>music</category>
     <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Afrobeat/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1566,16 +1237,17 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261203072000 +0000" stop="20261203074000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 2</title>
-    <title lang="en">Tematik 2</title>
-    <title lang="es">Tematik 2</title>
-    <title lang="pt">Tematik 2</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 2</desc>
-    <desc lang="en">Selection of music videos from Tématik 2</desc>
-    <desc lang="es">Selección de videoclips de Tématik 2</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 2</desc>
+    <title lang="fr">Tématik Salsa</title>
+    <title lang="en">Tematik Salsa</title>
+    <title lang="es">Tematik Salsa</title>
+    <title lang="pt">Tematik Salsa</title>
+    <desc lang="fr">Sélection de vidéo clips de Salsa</desc>
+    <desc lang="en">Selection of music videos from Salsa</desc>
+    <desc lang="es">Selección de videoclips de Salsa</desc>
+    <desc lang="pt">Seleção de videoclipes de Salsa</desc>
     <category>music</category>
     <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Salsa/tematik-003.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1596,14 +1268,14 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261203074000 +0000" stop="20261203080000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 3</title>
-    <title lang="en">Tematik 3</title>
-    <title lang="es">Tematik 3</title>
-    <title lang="pt">Tematik 3</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 3</desc>
-    <desc lang="en">Selection of music videos from Tématik 3</desc>
-    <desc lang="es">Selección de videoclips de Tématik 3</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 3</desc>
+    <title lang="fr">Tématik Bouyon</title>
+    <title lang="en">Tematik Bouyon</title>
+    <title lang="es">Tematik Bouyon</title>
+    <title lang="pt">Tematik Bouyon</title>
+    <desc lang="fr">Sélection de vidéo clips de Bouyon</desc>
+    <desc lang="en">Selection of music videos from Bouyon</desc>
+    <desc lang="es">Selección de videoclips de Bouyon</desc>
+    <desc lang="pt">Seleção de videoclipes de Bouyon</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -1952,16 +1624,17 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261203140000 +0000" stop="20261203142000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 4</title>
-    <title lang="en">Tematik 4</title>
-    <title lang="es">Tematik 4</title>
-    <title lang="pt">Tematik 4</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 4</desc>
-    <desc lang="en">Selection of music videos from Tématik 4</desc>
-    <desc lang="es">Selección de videoclips de Tématik 4</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 4</desc>
+    <title lang="fr">Tématik DanceHall</title>
+    <title lang="en">Tematik DanceHall</title>
+    <title lang="es">Tematik DanceHall</title>
+    <title lang="pt">Tematik DanceHall</title>
+    <desc lang="fr">Sélection de vidéo clips de DanceHall</desc>
+    <desc lang="en">Selection of music videos from DanceHall</desc>
+    <desc lang="es">Selección de videoclips de DanceHall</desc>
+    <desc lang="pt">Seleção de videoclipes de DanceHall</desc>
     <category>music</category>
     <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/DanceHall/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1970,16 +1643,17 @@
     </rating>
   </programme>
   <programme start="20261203142000 +0000" stop="20261203144000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 5</title>
-    <title lang="en">Tematik 5</title>
-    <title lang="es">Tematik 5</title>
-    <title lang="pt">Tematik 5</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 5</desc>
-    <desc lang="en">Selection of music videos from Tématik 5</desc>
-    <desc lang="es">Selección de videoclips de Tématik 5</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 5</desc>
+    <title lang="fr">Tématik Bachata</title>
+    <title lang="en">Tematik Bachata</title>
+    <title lang="es">Tematik Bachata</title>
+    <title lang="pt">Tematik Bachata</title>
+    <desc lang="fr">Sélection de vidéo clips de Bachata</desc>
+    <desc lang="en">Selection of music videos from Bachata</desc>
+    <desc lang="es">Selección de videoclips de Bachata</desc>
+    <desc lang="pt">Seleção de videoclipes de Bachata</desc>
     <category>music</category>
     <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Bachata/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1994,16 +1668,17 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261203144000 +0000" stop="20261203150000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 6</title>
-    <title lang="en">Tematik 6</title>
-    <title lang="es">Tematik 6</title>
-    <title lang="pt">Tematik 6</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 6</desc>
-    <desc lang="en">Selection of music videos from Tématik 6</desc>
-    <desc lang="es">Selección de videoclips de Tématik 6</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 6</desc>
+    <title lang="fr">Tématik Soca</title>
+    <title lang="en">Tematik Soca</title>
+    <title lang="es">Tematik Soca</title>
+    <title lang="pt">Tematik Soca</title>
+    <desc lang="fr">Sélection de vidéo clips de Soca</desc>
+    <desc lang="en">Selection of music videos from Soca</desc>
+    <desc lang="es">Selección de videoclips de Soca</desc>
+    <desc lang="pt">Seleção de videoclipes de Soca</desc>
     <category>music</category>
     <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Soca/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -2425,16 +2100,17 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261203220000 +0000" stop="20261203222000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 7</title>
-    <title lang="en">Tematik 7</title>
-    <title lang="es">Tematik 7</title>
-    <title lang="pt">Tematik 7</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 7</desc>
-    <desc lang="en">Selection of music videos from Tématik 7</desc>
-    <desc lang="es">Selección de videoclips de Tématik 7</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 7</desc>
+    <title lang="fr">Tématik Reggae</title>
+    <title lang="en">Tematik Reggae</title>
+    <title lang="es">Tematik Reggae</title>
+    <title lang="pt">Tematik Reggae</title>
+    <desc lang="fr">Sélection de vidéo clips de Reggae</desc>
+    <desc lang="en">Selection of music videos from Reggae</desc>
+    <desc lang="es">Selección de videoclips de Reggae</desc>
+    <desc lang="pt">Seleção de videoclipes de Reggae</desc>
     <category>music</category>
     <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Reggae/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -2446,16 +2122,17 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261203222000 +0000" stop="20261203224000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 8</title>
-    <title lang="en">Tematik 8</title>
-    <title lang="es">Tematik 8</title>
-    <title lang="pt">Tematik 8</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 8</desc>
-    <desc lang="en">Selection of music videos from Tématik 8</desc>
-    <desc lang="es">Selección de videoclips de Tématik 8</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 8</desc>
+    <title lang="fr">Tématik Zouk</title>
+    <title lang="en">Tematik Zouk</title>
+    <title lang="es">Tematik Zouk</title>
+    <title lang="pt">Tematik Zouk</title>
+    <desc lang="fr">Sélection de vidéo clips de Zouk</desc>
+    <desc lang="en">Selection of music videos from Zouk</desc>
+    <desc lang="es">Selección de videoclips de Zouk</desc>
+    <desc lang="pt">Seleção de videoclipes de Zouk</desc>
     <category>music</category>
     <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Zouk/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -2467,14 +2144,14 @@
     <title lang="fr">Actu Matin</title>
   </programme>
   <programme start="20261203224000 +0000" stop="20261203230000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik 9</title>
-    <title lang="en">Tematik 9</title>
-    <title lang="es">Tematik 9</title>
-    <title lang="pt">Tematik 9</title>
-    <desc lang="fr">Sélection de vidéo clips de Tématik 9</desc>
-    <desc lang="en">Selection of music videos from Tématik 9</desc>
-    <desc lang="es">Selección de videoclips de Tématik 9</desc>
-    <desc lang="pt">Seleção de videoclipes de Tématik 9</desc>
+    <title lang="fr">Tématik Urban</title>
+    <title lang="en">Tematik Urban</title>
+    <title lang="es">Tematik Urban</title>
+    <title lang="pt">Tematik Urban</title>
+    <desc lang="fr">Sélection de vidéo clips de Urban</desc>
+    <desc lang="en">Selection of music videos from Urban</desc>
+    <desc lang="es">Selección de videoclips de Urban</desc>
+    <desc lang="pt">Seleção de videoclipes de Urban</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -2686,6 +2363,25 @@
   <programme channel="RwandaTV.rw@SD" start="20261204040000 +0000" stop="20261204050000 +0000">
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
+  <programme start="20261204040000 +0000" stop="20261204070000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">PLAY LIST</title>
+    <title lang="en">PLAY LIST</title>
+    <title lang="es">PLAY LIST</title>
+    <title lang="pt">PLAY LIST</title>
+    <desc lang="fr">Sélection des meilleurs clips africains et caribéens.</desc>
+    <desc lang="en">Selection of the best African and Caribbean music videos.</desc>
+    <desc lang="es">Selección de los mejores videoclips africanos y caribeños.</desc>
+    <desc lang="pt">Seleção dos melhores videoclipes africanos e caribenhos.</desc>
+    <category>music</category>
+    <length units="minutes">180</length>
+    <icon src="http://www.tmacaraibes.com/images/playlist/playlist-003.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
   <programme channel="Canal3.bj@SD" start="20261204050000 +0000" stop="20261204060000 +0000">
     <title lang="fr">Singbassa</title>
   </programme>
@@ -2718,5 +2414,323 @@
   </programme>
   <programme channel="VoxTV.cg@SD" start="20261204055000 +0000" stop="20261204060000 +0000">
     <title lang="fr">Actualités</title>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204072000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">Tématik Afrobeat</title>
+    <title lang="en">Tematik Afrobeat</title>
+    <title lang="es">Tematik Afrobeat</title>
+    <title lang="pt">Tematik Afrobeat</title>
+    <desc lang="fr">Sélection de vidéo clips de Afrobeat</desc>
+    <desc lang="en">Selection of music videos from Afrobeat</desc>
+    <desc lang="es">Selección de videoclips de Afrobeat</desc>
+    <desc lang="pt">Seleção de videoclipes de Afrobeat</desc>
+    <category>music</category>
+    <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Afrobeat/tematik-007.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204072000 +0000" stop="20261204074000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">Tématik Salsa</title>
+    <title lang="en">Tematik Salsa</title>
+    <title lang="es">Tematik Salsa</title>
+    <title lang="pt">Tematik Salsa</title>
+    <desc lang="fr">Sélection de vidéo clips de Salsa</desc>
+    <desc lang="en">Selection of music videos from Salsa</desc>
+    <desc lang="es">Selección de videoclips de Salsa</desc>
+    <desc lang="pt">Seleção de videoclipes de Salsa</desc>
+    <category>music</category>
+    <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Salsa/tematik-004.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204074000 +0000" stop="20261204080000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">Tématik Bouyon</title>
+    <title lang="en">Tematik Bouyon</title>
+    <title lang="es">Tematik Bouyon</title>
+    <title lang="pt">Tematik Bouyon</title>
+    <desc lang="fr">Sélection de vidéo clips de Bouyon</desc>
+    <desc lang="en">Selection of music videos from Bouyon</desc>
+    <desc lang="es">Selección de videoclips de Bouyon</desc>
+    <desc lang="pt">Seleção de videoclipes de Bouyon</desc>
+    <category>music</category>
+    <length units="minutes">20</length>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204080000 +0000" stop="20261204080900 +0000" channel="TMA.gp@SD">
+    <title lang="fr">COEUR D’ARTISTE</title>
+    <title lang="en">ARTIST SPOTLIGHT</title>
+    <title lang="es">CORAZÓN DE ARTISTA</title>
+    <title lang="pt">CORAÇÃO DE ARTISTA</title>
+    <desc lang="fr">Focus artiste : sélection automatique de clips autour d’un artiste.</desc>
+    <desc lang="en">Artist focus: automatic selection of clips around one artist.</desc>
+    <desc lang="es">Enfoque artista: selección automática de videoclips alrededor de un artista.</desc>
+    <desc lang="pt">Foco no artista: seleção automática de videoclipes em torno de um artista.</desc>
+    <category>music</category>
+    <length units="minutes">9</length>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204080900 +0000" stop="20261204110000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">GLOBAL</title>
+    <title lang="en">GLOBAL</title>
+    <title lang="es">GLOBAL</title>
+    <title lang="pt">GLOBAL</title>
+    <desc lang="fr">Toutes les musiques africaines et caribéennes.</desc>
+    <desc lang="en">All African and Caribbean music.</desc>
+    <desc lang="es">Toda la música africana y caribeña.</desc>
+    <desc lang="pt">Todas as músicas africanas e caribenhas.</desc>
+    <category>music</category>
+    <length units="minutes">171</length>
+    <icon src="http://www.tmacaraibes.com/images/global/global-008.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">PLAY LIST</title>
+    <title lang="en">PLAY LIST</title>
+    <title lang="es">PLAY LIST</title>
+    <title lang="pt">PLAY LIST</title>
+    <desc lang="fr">Sélection des meilleurs clips africains et caribéens.</desc>
+    <desc lang="en">Selection of the best African and Caribbean music videos.</desc>
+    <desc lang="es">Selección de los mejores videoclips africanos y caribeños.</desc>
+    <desc lang="pt">Seleção dos melhores videoclipes africanos e caribenhos.</desc>
+    <category>music</category>
+    <length units="minutes">180</length>
+    <icon src="http://www.tmacaraibes.com/images/playlist/playlist-004.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204140000 +0000" stop="20261204142000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">Tématik DanceHall</title>
+    <title lang="en">Tematik DanceHall</title>
+    <title lang="es">Tematik DanceHall</title>
+    <title lang="pt">Tematik DanceHall</title>
+    <desc lang="fr">Sélection de vidéo clips de DanceHall</desc>
+    <desc lang="en">Selection of music videos from DanceHall</desc>
+    <desc lang="es">Selección de videoclips de DanceHall</desc>
+    <desc lang="pt">Seleção de videoclipes de DanceHall</desc>
+    <category>music</category>
+    <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/DanceHall/tematik-007.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204142000 +0000" stop="20261204144000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">Tématik Bachata</title>
+    <title lang="en">Tematik Bachata</title>
+    <title lang="es">Tematik Bachata</title>
+    <title lang="pt">Tematik Bachata</title>
+    <desc lang="fr">Sélection de vidéo clips de Bachata</desc>
+    <desc lang="en">Selection of music videos from Bachata</desc>
+    <desc lang="es">Selección de videoclips de Bachata</desc>
+    <desc lang="pt">Seleção de videoclipes de Bachata</desc>
+    <category>music</category>
+    <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Bachata/tematik-007.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204144000 +0000" stop="20261204150000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">Tématik Soca</title>
+    <title lang="en">Tematik Soca</title>
+    <title lang="es">Tematik Soca</title>
+    <title lang="pt">Tematik Soca</title>
+    <desc lang="fr">Sélection de vidéo clips de Soca</desc>
+    <desc lang="en">Selection of music videos from Soca</desc>
+    <desc lang="es">Selección de videoclips de Soca</desc>
+    <desc lang="pt">Seleção de videoclipes de Soca</desc>
+    <category>music</category>
+    <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Soca/tematik-007.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204150000 +0000" stop="20261204150900 +0000" channel="TMA.gp@SD">
+    <title lang="fr">COEUR D’ARTISTE</title>
+    <title lang="en">ARTIST SPOTLIGHT</title>
+    <title lang="es">CORAZÓN DE ARTISTA</title>
+    <title lang="pt">CORAÇÃO DE ARTISTA</title>
+    <desc lang="fr">Focus artiste : sélection automatique de clips autour d’un artiste.</desc>
+    <desc lang="en">Artist focus: automatic selection of clips around one artist.</desc>
+    <desc lang="es">Enfoque artista: selección automática de videoclips alrededor de un artista.</desc>
+    <desc lang="pt">Foco no artista: seleção automática de videoclipes em torno de um artista.</desc>
+    <category>music</category>
+    <length units="minutes">9</length>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204150900 +0000" stop="20261204190000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">GLOBAL</title>
+    <title lang="en">GLOBAL</title>
+    <title lang="es">GLOBAL</title>
+    <title lang="pt">GLOBAL</title>
+    <desc lang="fr">Toutes les musiques africaines et caribéennes.</desc>
+    <desc lang="en">All African and Caribbean music.</desc>
+    <desc lang="es">Toda la música africana y caribeña.</desc>
+    <desc lang="pt">Todas as músicas africanas e caribenhas.</desc>
+    <category>music</category>
+    <length units="minutes">231</length>
+    <icon src="http://www.tmacaraibes.com/images/global/global-001.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204190000 +0000" stop="20261204220000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">PLAY LIST</title>
+    <title lang="en">PLAY LIST</title>
+    <title lang="es">PLAY LIST</title>
+    <title lang="pt">PLAY LIST</title>
+    <desc lang="fr">Sélection des meilleurs clips africains et caribéens.</desc>
+    <desc lang="en">Selection of the best African and Caribbean music videos.</desc>
+    <desc lang="es">Selección de los mejores videoclips africanos y caribeños.</desc>
+    <desc lang="pt">Seleção dos melhores videoclipes africanos e caribenhos.</desc>
+    <category>music</category>
+    <length units="minutes">180</length>
+    <icon src="http://www.tmacaraibes.com/images/playlist/playlist-005.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261204222000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">Tématik Reggae</title>
+    <title lang="en">Tematik Reggae</title>
+    <title lang="es">Tematik Reggae</title>
+    <title lang="pt">Tematik Reggae</title>
+    <desc lang="fr">Sélection de vidéo clips de Reggae</desc>
+    <desc lang="en">Selection of music videos from Reggae</desc>
+    <desc lang="es">Selección de videoclips de Reggae</desc>
+    <desc lang="pt">Seleção de videoclipes de Reggae</desc>
+    <category>music</category>
+    <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Reggae/tematik-005.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204222000 +0000" stop="20261204224000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">Tématik Zouk</title>
+    <title lang="en">Tematik Zouk</title>
+    <title lang="es">Tematik Zouk</title>
+    <title lang="pt">Tematik Zouk</title>
+    <desc lang="fr">Sélection de vidéo clips de Zouk</desc>
+    <desc lang="en">Selection of music videos from Zouk</desc>
+    <desc lang="es">Selección de videoclips de Zouk</desc>
+    <desc lang="pt">Seleção de videoclipes de Zouk</desc>
+    <category>music</category>
+    <length units="minutes">20</length>
+    <icon src="http://www.tmacaraibes.com/images/tematik/Zouk/tematik-007.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204224000 +0000" stop="20261204230000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">Tématik Urban</title>
+    <title lang="en">Tematik Urban</title>
+    <title lang="es">Tematik Urban</title>
+    <title lang="pt">Tematik Urban</title>
+    <desc lang="fr">Sélection de vidéo clips de Urban</desc>
+    <desc lang="en">Selection of music videos from Urban</desc>
+    <desc lang="es">Selección de videoclips de Urban</desc>
+    <desc lang="pt">Seleção de videoclipes de Urban</desc>
+    <category>music</category>
+    <length units="minutes">20</length>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204230000 +0000" stop="20261204230900 +0000" channel="TMA.gp@SD">
+    <title lang="fr">COEUR D’ARTISTE</title>
+    <title lang="en">ARTIST SPOTLIGHT</title>
+    <title lang="es">CORAZÓN DE ARTISTA</title>
+    <title lang="pt">CORAÇÃO DE ARTISTA</title>
+    <desc lang="fr">Focus artiste : sélection automatique de clips autour d’un artiste.</desc>
+    <desc lang="en">Artist focus: automatic selection of clips around one artist.</desc>
+    <desc lang="es">Enfoque artista: selección automática de videoclips alrededor de un artista.</desc>
+    <desc lang="pt">Foco no artista: seleção automática de videoclipes em torno de um artista.</desc>
+    <category>music</category>
+    <length units="minutes">9</length>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
+  </programme>
+  <programme start="20261204230900 +0000" stop="20261205040000 +0000" channel="TMA.gp@SD">
+    <title lang="fr">GLOBAL</title>
+    <title lang="en">GLOBAL</title>
+    <title lang="es">GLOBAL</title>
+    <title lang="pt">GLOBAL</title>
+    <desc lang="fr">Toutes les musiques africaines et caribéennes.</desc>
+    <desc lang="en">All African and Caribbean music.</desc>
+    <desc lang="es">Toda la música africana y caribeña.</desc>
+    <desc lang="pt">Todas as músicas africanas e caribenhas.</desc>
+    <category>music</category>
+    <length units="minutes">291</length>
+    <icon src="http://www.tmacaraibes.com/images/global/global-002.jpg" />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <rating system="VCHIP">
+      <value>TV-G</value>
+    </rating>
   </programme>
 </tv>
