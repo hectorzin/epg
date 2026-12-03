@@ -139,942 +139,6 @@
     <display-name>AF TVC News Live -Nigeria</display-name>
     <icon src="https://i.imgur.com/jaSq18B.png" />
   </channel>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202060000 +0000" stop="20261202063000 +0000">
-    <title lang="fr">Tafsir du Coran</title>
-  </programme>
-  <programme channel="BenieTV.sn@SD" start="20261202060000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">The Blessings Channel</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202060000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">Actu Matin</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202060000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202060000 +0000" stop="20261202070000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="KalacTV.gn@SD" start="20261202060000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">Des tubes, des légendes</title>
-  </programme>
-  <programme channel="LampFallTV.sn@SD" start="20261202060000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">Lamp Fall TV</title>
-  </programme>
-  <programme channel="M7.ml@SD" start="20261202060000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">M7</title>
-  </programme>
-  <programme channel="MalikiaTV.sn@SD" start="20261202060000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">Malikia TV leeru Maodo</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202060000 +0000" stop="20261202070000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202060000 +0000" stop="20261202070000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202060000 +0000" stop="20261202061500 +0000">
-    <title lang="fr">Folly dance</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202060000 +0000" stop="20261202070000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202060000 +0000" stop="20261202070000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="TM1.ml@SD" start="20261202060000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">Infos, culture et divertissement au Mali</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202060000 +0000" stop="20261202061000 +0000">
-    <title lang="fr">Gazettes</title>
-  </programme>
-  <programme channel="WalfTV.sn@SD" start="20261202060000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202061000 +0000" stop="20261202063100 +0000">
-    <title lang="fr">Actualités</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202061500 +0000" stop="20261202063000 +0000">
-    <title lang="fr">Sur le net</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202063000 +0000" stop="20261202070000 +0000">
-    <title lang="fr">Wazifa</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202063000 +0000" stop="20261202073000 +0000">
-    <title lang="fr">Secrets 2 vies</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202063100 +0000" stop="20261202073000 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202070000 +0000" stop="20261202073000 +0000">
-    <title lang="fr">Enfants</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202070000 +0000" stop="20261202080000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202070000 +0000" stop="20261202080000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202070000 +0000" stop="20261202080000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202070000 +0000" stop="20261202080000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202070000 +0000" stop="20261202080000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202073000 +0000" stop="20261202093000 +0000">
-    <title lang="fr">Marhaban Sénégal</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202073000 +0000" stop="20261202080000 +0000">
-    <title lang="fr">La loi de la vengeance</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202073000 +0000" stop="20261202073500 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202073500 +0000" stop="20261202080000 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">Fun hits</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202080000 +0000" stop="20261202090000 +0000">
-    <title lang="fr">Le talk</title>
-  </programme>
-  <programme channel="BenieTV.sn@SD" start="20261202090000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">The Blessings Channel</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202090000 +0000" stop="20261202091000 +0000">
-    <title lang="fr">Grand public</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202090000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202090000 +0000" stop="20261202100000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="KalacTV.gn@SD" start="20261202090000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">Des tubes, des légendes</title>
-  </programme>
-  <programme channel="LampFallTV.sn@SD" start="20261202090000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">Lamp Fall TV</title>
-  </programme>
-  <programme channel="M7.ml@SD" start="20261202090000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">M7</title>
-  </programme>
-  <programme channel="MalikiaTV.sn@SD" start="20261202090000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">Malikia TV leeru Maodo</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202090000 +0000" stop="20261202100000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202090000 +0000" stop="20261202100000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202090000 +0000" stop="20261202100000 +0000">
-    <title lang="fr">Le P'tit Dej'</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202090000 +0000" stop="20261202100000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202090000 +0000" stop="20261202100000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="TM1.ml@SD" start="20261202090000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">Infos, culture et divertissement au Mali</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202090000 +0000" stop="20261202090500 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="WalfTV.sn@SD" start="20261202090000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202090500 +0000" stop="20261202093000 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202091000 +0000" stop="20261202092000 +0000">
-    <title lang="fr">Musique</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202092000 +0000" stop="20261202103000 +0000">
-    <title lang="fr">Feuilleton</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202093000 +0000" stop="20261202100000 +0000">
-    <title lang="fr">Clips</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202093000 +0000" stop="20261202100000 +0000">
-    <title lang="fr">Le monde aujourd'hui</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202100000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">Daroul Habibi</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202100000 +0000" stop="20261202110000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202100000 +0000" stop="20261202110000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202100000 +0000" stop="20261202110000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202100000 +0000" stop="20261202102500 +0000">
-    <title lang="fr">La reine blanche</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202100000 +0000" stop="20261202110000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202100000 +0000" stop="20261202110000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202100000 +0000" stop="20261202110000 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202102500 +0000" stop="20261202103000 +0000">
-    <title lang="fr">Flash en images</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202103000 +0000" stop="20261202110000 +0000">
-    <title lang="fr">Top (MBOA)</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202103000 +0000" stop="20261202104500 +0000">
-    <title lang="fr">La cour éducative</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202104500 +0000" stop="20261202111500 +0000">
-    <title lang="fr">China Farm</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202110000 +0000" stop="20261202111500 +0000">
-    <title lang="fr">Express 3</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202110000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202110000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202110000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202110000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202110000 +0000" stop="20261202120000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202110000 +0000" stop="20261202114000 +0000">
-    <title lang="fr">Newsroom</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202111500 +0000" stop="20261202120000 +0000">
-    <title lang="fr">Revue de presse</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202111500 +0000" stop="20261202114000 +0000">
-    <title lang="fr">Les enquêtes du juge Di</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202114000 +0000" stop="20261202123000 +0000">
-    <title lang="fr">L'ombre du passé</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202114000 +0000" stop="20261202115000 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202115000 +0000" stop="20261202123100 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202120000 +0000" stop="20261202123000 +0000">
-    <title lang="fr">Xibaar yi</title>
-  </programme>
-  <programme channel="BenieTV.sn@SD" start="20261202120000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">The Blessings Channel</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202120000 +0000" stop="20261202125000 +0000">
-    <title lang="fr">JT Français</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202120000 +0000" stop="20261202140000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="KalacTV.gn@SD" start="20261202120000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">Des tubes, des légendes</title>
-  </programme>
-  <programme channel="LampFallTV.sn@SD" start="20261202120000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">Lamp Fall TV</title>
-  </programme>
-  <programme channel="M7.ml@SD" start="20261202120000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">M7</title>
-  </programme>
-  <programme channel="MalikiaTV.sn@SD" start="20261202120000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">Malikia TV leeru Maodo</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="TM1.ml@SD" start="20261202120000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">Infos, culture et divertissement au Mali</title>
-  </programme>
-  <programme channel="WalfTV.sn@SD" start="20261202120000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202123000 +0000" stop="20261202130000 +0000">
-    <title lang="fr">Clips</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202123000 +0000" stop="20261202124500 +0000">
-    <title lang="fr">Le JT de 12H30</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202123100 +0000" stop="20261202132500 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202124500 +0000" stop="20261202130000 +0000">
-    <title lang="fr">C' papa à la cuisine</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202125000 +0000" stop="20261202130000 +0000">
-    <title lang="fr">Escale (Télé-services)</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202130000 +0000" stop="20261202140000 +0000">
-    <title lang="fr">Sunu Dine</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202130000 +0000" stop="20261202131500 +0000">
-    <title lang="fr">Grand public</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202130000 +0000" stop="20261202140000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202130000 +0000" stop="20261202140000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202130000 +0000" stop="20261202140000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202130000 +0000" stop="20261202133000 +0000">
-    <title lang="fr">La loi de la vengeance</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202130000 +0000" stop="20261202140000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202130000 +0000" stop="20261202140000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202131500 +0000" stop="20261202133000 +0000">
-    <title lang="fr">Musique</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202132500 +0000" stop="20261202133000 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202133000 +0000" stop="20261202143000 +0000">
-    <title lang="fr">Happy Day / Documentaire / Africanews</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202133000 +0000" stop="20261202140000 +0000">
-    <title lang="fr">Mélody</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202133000 +0000" stop="20261202142500 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">Prière Tisbar et Doua</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202140000 +0000" stop="20261202144500 +0000">
-    <title lang="fr">Los Angeles : Bad Girls - Saison 2</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202142500 +0000" stop="20261202143000 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202143000 +0000" stop="20261202150000 +0000">
-    <title lang="fr">Musique</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202143000 +0000" stop="20261202153000 +0000">
-    <title lang="fr">Le talk</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202144500 +0000" stop="20261202150000 +0000">
-    <title lang="fr">Sur le net</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202150000 +0000" stop="20261202160000 +0000">
-    <title lang="fr">Borom Daara ji nous parle</title>
-  </programme>
-  <programme channel="BenieTV.sn@SD" start="20261202150000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">The Blessings Channel</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202150000 +0000" stop="20261202153000 +0000">
-    <title lang="fr">Bulletin</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202150000 +0000" stop="20261202160000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202150000 +0000" stop="20261202160000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="KalacTV.gn@SD" start="20261202150000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">Des tubes, des légendes</title>
-  </programme>
-  <programme channel="LampFallTV.sn@SD" start="20261202150000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">Lamp Fall TV</title>
-  </programme>
-  <programme channel="M7.ml@SD" start="20261202150000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">M7</title>
-  </programme>
-  <programme channel="MalikiaTV.sn@SD" start="20261202150000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">Malikia TV leeru Maodo</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202150000 +0000" stop="20261202160000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202150000 +0000" stop="20261202160000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202150000 +0000" stop="20261202152500 +0000">
-    <title lang="fr">Hello</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202150000 +0000" stop="20261202160000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202150000 +0000" stop="20261202160000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="TM1.ml@SD" start="20261202150000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">Infos, culture et divertissement au Mali</title>
-  </programme>
-  <programme channel="WalfTV.sn@SD" start="20261202150000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202152500 +0000" stop="20261202161500 +0000">
-    <title lang="fr">Mood d'Ados</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202153000 +0000" stop="20261202160000 +0000">
-    <title lang="fr">Feuilleton</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202153000 +0000" stop="20261202153500 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202153500 +0000" stop="20261202160000 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202160000 +0000" stop="20261202170000 +0000">
-    <title lang="fr">Sunu tariqa</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202160000 +0000" stop="20261202163000 +0000">
-    <title lang="fr">Histoire de mon quartier</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202160000 +0000" stop="20261202170000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202160000 +0000" stop="20261202170000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202160000 +0000" stop="20261202170000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202160000 +0000" stop="20261202170000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202160000 +0000" stop="20261202170000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202160000 +0000" stop="20261202170000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202160000 +0000" stop="20261202161000 +0000">
-    <title lang="fr">Gazettes</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202161000 +0000" stop="20261202162500 +0000">
-    <title lang="fr">Actualités</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202161500 +0000" stop="20261202164500 +0000">
-    <title lang="fr">La reine blanche</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202162500 +0000" stop="20261202163000 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202163000 +0000" stop="20261202170000 +0000">
-    <title lang="fr">Saga 229</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202163000 +0000" stop="20261202170000 +0000">
-    <title lang="fr">Le monde aujourd'hui</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202164500 +0000" stop="20261202171000 +0000">
-    <title lang="fr">Tom Sawyer</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202170000 +0000" stop="20261202171500 +0000">
-    <title lang="fr">Prière Takussan et Doua</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202170000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">Inuyasha / Africanews / Documentaire</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202170000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202170000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202170000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202170000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202170000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202170000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202170000 +0000" stop="20261202180000 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202171000 +0000" stop="20261202172500 +0000">
-    <title lang="fr">Shuke et Beita</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202171500 +0000" stop="20261202173000 +0000">
-    <title lang="fr">Enfants</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202172500 +0000" stop="20261202174000 +0000">
-    <title lang="fr">La cour éducative</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202173000 +0000" stop="20261202194000 +0000">
-    <title lang="fr">Takussan Naby</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202174000 +0000" stop="20261202174500 +0000">
-    <title lang="fr">Flash info</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202174500 +0000" stop="20261202183000 +0000">
-    <title lang="fr">L'ombre du passé</title>
-  </programme>
-  <programme channel="BenieTV.sn@SD" start="20261202180000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">The Blessings Channel</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202180000 +0000" stop="20261202193000 +0000">
-    <title lang="fr">90 mn au Bénin</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202180000 +0000" stop="20261202190000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202180000 +0000" stop="20261202190000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="KalacTV.gn@SD" start="20261202180000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">Des tubes, des légendes</title>
-  </programme>
-  <programme channel="LampFallTV.sn@SD" start="20261202180000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">Lamp Fall TV</title>
-  </programme>
-  <programme channel="M7.ml@SD" start="20261202180000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">M7</title>
-  </programme>
-  <programme channel="MalikiaTV.sn@SD" start="20261202180000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">Malikia TV leeru Maodo</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202180000 +0000" stop="20261202190000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202180000 +0000" stop="20261202190000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202180000 +0000" stop="20261202190000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202180000 +0000" stop="20261202190000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="TM1.ml@SD" start="20261202180000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">Infos, culture et divertissement au Mali</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202180000 +0000" stop="20261202184500 +0000">
-    <title lang="fr">Newsroom</title>
-  </programme>
-  <programme channel="WalfTV.sn@SD" start="20261202180000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202183000 +0000" stop="20261202192500 +0000">
-    <title lang="fr">Secrets 2 vies</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202184500 +0000" stop="20261202185000 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202185000 +0000" stop="20261202190000 +0000">
-    <title lang="fr">Gazettes</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202190000 +0000" stop="20261202200000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202190000 +0000" stop="20261202200000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202190000 +0000" stop="20261202200000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202190000 +0000" stop="20261202200000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202190000 +0000" stop="20261202200000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202190000 +0000" stop="20261202200000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202190000 +0000" stop="20261202193100 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202192500 +0000" stop="20261202193000 +0000">
-    <title lang="fr">Météo</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202193000 +0000" stop="20261202200000 +0000">
-    <title lang="fr">Feuilleton</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202193000 +0000" stop="20261202195000 +0000">
-    <title lang="fr">JT 19H30</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202193100 +0000" stop="20261202200000 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202194000 +0000" stop="20261202194500 +0000">
-    <title lang="fr">Prière Magreb et Coran</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202194500 +0000" stop="20261202203000 +0000">
-    <title lang="fr">Xibaar yi</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202195000 +0000" stop="20261202200500 +0000">
-    <title lang="fr">C' papa à la cuisine</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">Secret de prospérité</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202200000 +0000" stop="20261202200500 +0000">
-    <title lang="fr">Gazettes</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202200500 +0000" stop="20261202203000 +0000">
-    <title lang="fr">La loi de la vengeance</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202200500 +0000" stop="20261202202500 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202202500 +0000" stop="20261202203000 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202203000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">Compil Séries</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202203000 +0000" stop="20261202210000 +0000">
-    <title lang="fr">Mélody</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202203000 +0000" stop="20261202211500 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202210000 +0000" stop="20261202220000 +0000">
-    <title lang="fr">Nit Ak Jëfëm</title>
-  </programme>
-  <programme channel="BenieTV.sn@SD" start="20261202210000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">The Blessings Channel</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202210000 +0000" stop="20261202211500 +0000">
-    <title lang="fr">Edition de la nuit</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202210000 +0000" stop="20261202220000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202210000 +0000" stop="20261202220000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="KalacTV.gn@SD" start="20261202210000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">Des tubes, des légendes</title>
-  </programme>
-  <programme channel="LampFallTV.sn@SD" start="20261202210000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">Lamp Fall TV</title>
-  </programme>
-  <programme channel="M7.ml@SD" start="20261202210000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">M7</title>
-  </programme>
-  <programme channel="MalikiaTV.sn@SD" start="20261202210000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">Malikia TV leeru Maodo</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202210000 +0000" stop="20261202220000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202210000 +0000" stop="20261202220000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202210000 +0000" stop="20261202214500 +0000">
-    <title lang="fr">Los Angeles : Bad Girls - Saison 2</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202210000 +0000" stop="20261202220000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202210000 +0000" stop="20261202220000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="TM1.ml@SD" start="20261202210000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">Infos, culture et divertissement au Mali</title>
-  </programme>
-  <programme channel="WalfTV.sn@SD" start="20261202210000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202211500 +0000" stop="20261202223000 +0000">
-    <title lang="fr">Musique</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202211500 +0000" stop="20261202215500 +0000">
-    <title lang="fr">Newsroom</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202214500 +0000" stop="20261202220000 +0000">
-    <title lang="fr">Sur le net</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202215500 +0000" stop="20261202220500 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="fr">Al Maktoum nous parle</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="fr">Secrets 2 vies</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202220500 +0000" stop="20261202230500 +0000">
-    <title lang="fr">Le talk</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261202223000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">Actu Matin</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261202230000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">Ach chifa</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261202230000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261202230000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261202230000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261202230000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202230000 +0000" stop="20261202233000 +0000">
-    <title lang="fr">La fille du général</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261202230000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261202230000 +0000" stop="20261203000000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261202230500 +0000" stop="20261203050000 +0000">
-    <title lang="fr">Informations</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202233000 +0000" stop="20261202235000 +0000">
-    <title lang="fr">JT 19H30</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261202235000 +0000" stop="20261203001500 +0000">
-    <title lang="fr">La reine blanche</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261203000000 +0000" stop="20261203020000 +0000">
-    <title lang="fr">Marhaban Sénégal</title>
-  </programme>
-  <programme channel="BenieTV.sn@SD" start="20261203000000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">The Blessings Channel</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261203000000 +0000" stop="20261203013000 +0000">
-    <title lang="fr">Euronews / Secret de prospérité</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261203000000 +0000" stop="20261203030000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261203000000 +0000" stop="20261203010000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="KalacTV.gn@SD" start="20261203000000 +0000" stop="20261203030000 +0000">
-    <title lang="fr">Des tubes, des légendes</title>
-  </programme>
-  <programme channel="LampFallTV.sn@SD" start="20261203000000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Lamp Fall TV</title>
-  </programme>
-  <programme channel="M7.ml@SD" start="20261203000000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">M7</title>
-  </programme>
-  <programme channel="MalikiaTV.sn@SD" start="20261203000000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Malikia TV leeru Maodo</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261203000000 +0000" stop="20261203010000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261203000000 +0000" stop="20261203010000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261203000000 +0000" stop="20261203010000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261203000000 +0000" stop="20261203010000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="TM1.ml@SD" start="20261203000000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Infos, culture et divertissement au Mali</title>
-  </programme>
-  <programme channel="WalfTV.sn@SD" start="20261203000000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261203001500 +0000" stop="20261203011000 +0000">
-    <title lang="fr">Mood d'Ados</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261203010000 +0000" stop="20261203020000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261203010000 +0000" stop="20261203020000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261203010000 +0000" stop="20261203020000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261203010000 +0000" stop="20261203020000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261203010000 +0000" stop="20261203020000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261203011000 +0000" stop="20261203013500 +0000">
-    <title lang="fr">China Farm</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261203013000 +0000" stop="20261203030000 +0000">
-    <title lang="fr">Musique</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261203013500 +0000" stop="20261203022000 +0000">
-    <title lang="fr">L'ombre du passé</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261203020000 +0000" stop="20261203053000 +0000">
-    <title lang="fr">Gamou</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261203020000 +0000" stop="20261203030000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261203020000 +0000" stop="20261203030000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261203020000 +0000" stop="20261203030000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261203020000 +0000" stop="20261203030000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261203020000 +0000" stop="20261203030000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261203022000 +0000" stop="20261203031200 +0000">
-    <title lang="fr">Le P'tit Dej'</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261203030000 +0000" stop="20261203034500 +0000">
-    <title lang="fr">Edition de la nuit</title>
-  </programme>
-  <programme channel="ITV.sn@SD" start="20261203030000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="KalacTV.gn@SD" start="20261203030000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Des tubes, des légendes</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261203031200 +0000" stop="20261203053000 +0000">
-    <title lang="fr">Fermeture d'antenne</title>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261203034500 +0000" stop="20261203050000 +0000">
-    <title lang="fr">Musique</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261203040000 +0000" stop="20261203050000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261203040000 +0000" stop="20261203050000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261203040000 +0000" stop="20261203050000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261203040000 +0000" stop="20261203050000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261203040000 +0000" stop="20261203050000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
   <programme start="20261203040000 +0000" stop="20261203070000 +0000" channel="TMA.gp@SD">
     <title lang="fr">PLAY LIST</title>
     <title lang="en">PLAY LIST</title>
@@ -1093,39 +157,6 @@
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
-  </programme>
-  <programme channel="Canal3.bj@SD" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Singbassa</title>
-  </programme>
-  <programme channel="KC2.rw@SD" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">KC2 TV</title>
-  </programme>
-  <programme channel="ORTM2.ml@SD" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">ORTM 2</title>
-  </programme>
-  <programme channel="RTB.bf@SD" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">RTB</title>
-  </programme>
-  <programme channel="RTS1.sn@SD" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">RTS 1 Sénégal</title>
-  </programme>
-  <programme channel="RwandaTV.rw@SD" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">La chaîne publique du Rwanda</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261203050000 +0000" stop="20261203054000 +0000">
-    <title lang="fr">Newsroom</title>
-  </programme>
-  <programme channel="AsfiyahiTV.sn@SD" start="20261203053000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Récital Coran</title>
-  </programme>
-  <programme channel="RTI2.ci@SD" start="20261203053000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Ouverture d'antenne</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261203054000 +0000" stop="20261203055000 +0000">
-    <title lang="fr">Break : marché / météo / communiqué / sur</title>
-  </programme>
-  <programme channel="VoxTV.cg@SD" start="20261203055000 +0000" stop="20261203060000 +0000">
-    <title lang="fr">Actualités</title>
   </programme>
   <programme channel="AsfiyahiTV.sn@SD" start="20261203060000 +0000" stop="20261203063000 +0000">
     <title lang="fr">Tafsir du Coran</title>
@@ -1215,17 +246,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261203070000 +0000" stop="20261203072000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Afrobeat</title>
-    <title lang="en">Tematik Afrobeat</title>
-    <title lang="es">Tematik Afrobeat</title>
-    <title lang="pt">Tematik Afrobeat</title>
-    <desc lang="fr">Sélection de vidéo clips de Afrobeat</desc>
-    <desc lang="en">Selection of music videos from Afrobeat</desc>
-    <desc lang="es">Selección de videoclips de Afrobeat</desc>
-    <desc lang="pt">Seleção de videoclipes de Afrobeat</desc>
+    <title lang="fr">Tématik 1</title>
+    <title lang="en">Tematik 1</title>
+    <title lang="es">Tematik 1</title>
+    <title lang="pt">Tematik 1</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 1</desc>
+    <desc lang="en">Selection of music videos from Tématik 1</desc>
+    <desc lang="es">Selección de videoclips de Tématik 1</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 1</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Afrobeat/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1237,17 +267,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261203072000 +0000" stop="20261203074000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Salsa</title>
-    <title lang="en">Tematik Salsa</title>
-    <title lang="es">Tematik Salsa</title>
-    <title lang="pt">Tematik Salsa</title>
-    <desc lang="fr">Sélection de vidéo clips de Salsa</desc>
-    <desc lang="en">Selection of music videos from Salsa</desc>
-    <desc lang="es">Selección de videoclips de Salsa</desc>
-    <desc lang="pt">Seleção de videoclipes de Salsa</desc>
+    <title lang="fr">Tématik 2</title>
+    <title lang="en">Tematik 2</title>
+    <title lang="es">Tematik 2</title>
+    <title lang="pt">Tematik 2</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 2</desc>
+    <desc lang="en">Selection of music videos from Tématik 2</desc>
+    <desc lang="es">Selección de videoclips de Tématik 2</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 2</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Salsa/tematik-003.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1268,14 +297,14 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261203074000 +0000" stop="20261203080000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Bouyon</title>
-    <title lang="en">Tematik Bouyon</title>
-    <title lang="es">Tematik Bouyon</title>
-    <title lang="pt">Tematik Bouyon</title>
-    <desc lang="fr">Sélection de vidéo clips de Bouyon</desc>
-    <desc lang="en">Selection of music videos from Bouyon</desc>
-    <desc lang="es">Selección de videoclips de Bouyon</desc>
-    <desc lang="pt">Seleção de videoclipes de Bouyon</desc>
+    <title lang="fr">Tématik 3</title>
+    <title lang="en">Tematik 3</title>
+    <title lang="es">Tematik 3</title>
+    <title lang="pt">Tematik 3</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 3</desc>
+    <desc lang="en">Selection of music videos from Tématik 3</desc>
+    <desc lang="es">Selección de videoclips de Tématik 3</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 3</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -1624,17 +653,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261203140000 +0000" stop="20261203142000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik DanceHall</title>
-    <title lang="en">Tematik DanceHall</title>
-    <title lang="es">Tematik DanceHall</title>
-    <title lang="pt">Tematik DanceHall</title>
-    <desc lang="fr">Sélection de vidéo clips de DanceHall</desc>
-    <desc lang="en">Selection of music videos from DanceHall</desc>
-    <desc lang="es">Selección de videoclips de DanceHall</desc>
-    <desc lang="pt">Seleção de videoclipes de DanceHall</desc>
+    <title lang="fr">Tématik 4</title>
+    <title lang="en">Tematik 4</title>
+    <title lang="es">Tematik 4</title>
+    <title lang="pt">Tematik 4</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 4</desc>
+    <desc lang="en">Selection of music videos from Tématik 4</desc>
+    <desc lang="es">Selección de videoclips de Tématik 4</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 4</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/DanceHall/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1643,17 +671,16 @@
     </rating>
   </programme>
   <programme start="20261203142000 +0000" stop="20261203144000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Bachata</title>
-    <title lang="en">Tematik Bachata</title>
-    <title lang="es">Tematik Bachata</title>
-    <title lang="pt">Tematik Bachata</title>
-    <desc lang="fr">Sélection de vidéo clips de Bachata</desc>
-    <desc lang="en">Selection of music videos from Bachata</desc>
-    <desc lang="es">Selección de videoclips de Bachata</desc>
-    <desc lang="pt">Seleção de videoclipes de Bachata</desc>
+    <title lang="fr">Tématik 5</title>
+    <title lang="en">Tematik 5</title>
+    <title lang="es">Tematik 5</title>
+    <title lang="pt">Tematik 5</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 5</desc>
+    <desc lang="en">Selection of music videos from Tématik 5</desc>
+    <desc lang="es">Selección de videoclips de Tématik 5</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 5</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Bachata/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1668,17 +695,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261203144000 +0000" stop="20261203150000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Soca</title>
-    <title lang="en">Tematik Soca</title>
-    <title lang="es">Tematik Soca</title>
-    <title lang="pt">Tematik Soca</title>
-    <desc lang="fr">Sélection de vidéo clips de Soca</desc>
-    <desc lang="en">Selection of music videos from Soca</desc>
-    <desc lang="es">Selección de videoclips de Soca</desc>
-    <desc lang="pt">Seleção de videoclipes de Soca</desc>
+    <title lang="fr">Tématik 6</title>
+    <title lang="en">Tematik 6</title>
+    <title lang="es">Tematik 6</title>
+    <title lang="pt">Tematik 6</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 6</desc>
+    <desc lang="en">Selection of music videos from Tématik 6</desc>
+    <desc lang="es">Selección de videoclips de Tématik 6</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 6</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Soca/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -2100,17 +1126,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261203220000 +0000" stop="20261203222000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Reggae</title>
-    <title lang="en">Tematik Reggae</title>
-    <title lang="es">Tematik Reggae</title>
-    <title lang="pt">Tematik Reggae</title>
-    <desc lang="fr">Sélection de vidéo clips de Reggae</desc>
-    <desc lang="en">Selection of music videos from Reggae</desc>
-    <desc lang="es">Selección de videoclips de Reggae</desc>
-    <desc lang="pt">Seleção de videoclipes de Reggae</desc>
+    <title lang="fr">Tématik 7</title>
+    <title lang="en">Tematik 7</title>
+    <title lang="es">Tematik 7</title>
+    <title lang="pt">Tematik 7</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 7</desc>
+    <desc lang="en">Selection of music videos from Tématik 7</desc>
+    <desc lang="es">Selección de videoclips de Tématik 7</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 7</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Reggae/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -2122,17 +1147,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261203222000 +0000" stop="20261203224000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Zouk</title>
-    <title lang="en">Tematik Zouk</title>
-    <title lang="es">Tematik Zouk</title>
-    <title lang="pt">Tematik Zouk</title>
-    <desc lang="fr">Sélection de vidéo clips de Zouk</desc>
-    <desc lang="en">Selection of music videos from Zouk</desc>
-    <desc lang="es">Selección de videoclips de Zouk</desc>
-    <desc lang="pt">Seleção de videoclipes de Zouk</desc>
+    <title lang="fr">Tématik 8</title>
+    <title lang="en">Tematik 8</title>
+    <title lang="es">Tematik 8</title>
+    <title lang="pt">Tematik 8</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 8</desc>
+    <desc lang="en">Selection of music videos from Tématik 8</desc>
+    <desc lang="es">Selección de videoclips de Tématik 8</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 8</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Zouk/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -2144,14 +1168,14 @@
     <title lang="fr">Actu Matin</title>
   </programme>
   <programme start="20261203224000 +0000" stop="20261203230000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Urban</title>
-    <title lang="en">Tematik Urban</title>
-    <title lang="es">Tematik Urban</title>
-    <title lang="pt">Tematik Urban</title>
-    <desc lang="fr">Sélection de vidéo clips de Urban</desc>
-    <desc lang="en">Selection of music videos from Urban</desc>
-    <desc lang="es">Selección de videoclips de Urban</desc>
-    <desc lang="pt">Seleção de videoclipes de Urban</desc>
+    <title lang="fr">Tématik 9</title>
+    <title lang="en">Tematik 9</title>
+    <title lang="es">Tematik 9</title>
+    <title lang="pt">Tematik 9</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 9</desc>
+    <desc lang="en">Selection of music videos from Tématik 9</desc>
+    <desc lang="es">Selección de videoclips de Tématik 9</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 9</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -2415,37 +1439,125 @@
   <programme channel="VoxTV.cg@SD" start="20261204055000 +0000" stop="20261204060000 +0000">
     <title lang="fr">Actualités</title>
   </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204060000 +0000" stop="20261204063000 +0000">
+    <title lang="fr">Tafsir du Coran</title>
+  </programme>
+  <programme channel="BenieTV.sn@SD" start="20261204060000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">The Blessings Channel</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204060000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">Actu Matin</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204060000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204060000 +0000" stop="20261204070000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="KalacTV.gn@SD" start="20261204060000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">Des tubes, des légendes</title>
+  </programme>
+  <programme channel="LampFallTV.sn@SD" start="20261204060000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">Lamp Fall TV</title>
+  </programme>
+  <programme channel="M7.ml@SD" start="20261204060000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">M7</title>
+  </programme>
+  <programme channel="MalikiaTV.sn@SD" start="20261204060000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">Malikia TV leeru Maodo</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204060000 +0000" stop="20261204070000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204060000 +0000" stop="20261204070000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204060000 +0000" stop="20261204061500 +0000">
+    <title lang="fr">Folly dance</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204060000 +0000" stop="20261204070000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204060000 +0000" stop="20261204070000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="TM1.ml@SD" start="20261204060000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">Infos, culture et divertissement au Mali</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204060000 +0000" stop="20261204061000 +0000">
+    <title lang="fr">Gazettes</title>
+  </programme>
+  <programme channel="WalfTV.sn@SD" start="20261204060000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204061000 +0000" stop="20261204063100 +0000">
+    <title lang="fr">Actualités</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204061500 +0000" stop="20261204063000 +0000">
+    <title lang="fr">Sur le net</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204063000 +0000" stop="20261204070000 +0000">
+    <title lang="fr">Wazifa</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204063000 +0000" stop="20261204073000 +0000">
+    <title lang="fr">Secrets 2 vies</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204063100 +0000" stop="20261204065500 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204065500 +0000" stop="20261204070000 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204070000 +0000" stop="20261204073000 +0000">
+    <title lang="fr">Enfants</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204070000 +0000" stop="20261204080000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204070000 +0000" stop="20261204080000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204070000 +0000" stop="20261204080000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204070000 +0000" stop="20261204080000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204070000 +0000" stop="20261204080000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
   <programme start="20261204070000 +0000" stop="20261204072000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Afrobeat</title>
-    <title lang="en">Tematik Afrobeat</title>
-    <title lang="es">Tematik Afrobeat</title>
-    <title lang="pt">Tematik Afrobeat</title>
-    <desc lang="fr">Sélection de vidéo clips de Afrobeat</desc>
-    <desc lang="en">Selection of music videos from Afrobeat</desc>
-    <desc lang="es">Selección de videoclips de Afrobeat</desc>
-    <desc lang="pt">Seleção de videoclipes de Afrobeat</desc>
+    <title lang="fr">Tématik 1</title>
+    <title lang="en">Tematik 1</title>
+    <title lang="es">Tematik 1</title>
+    <title lang="pt">Tematik 1</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 1</desc>
+    <desc lang="en">Selection of music videos from Tématik 1</desc>
+    <desc lang="es">Selección de videoclips de Tématik 1</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 1</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Afrobeat/tematik-007.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204070000 +0000" stop="20261204073000 +0000">
+    <title lang="fr">Vox culture</title>
   </programme>
   <programme start="20261204072000 +0000" stop="20261204074000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Salsa</title>
-    <title lang="en">Tematik Salsa</title>
-    <title lang="es">Tematik Salsa</title>
-    <title lang="pt">Tematik Salsa</title>
-    <desc lang="fr">Sélection de vidéo clips de Salsa</desc>
-    <desc lang="en">Selection of music videos from Salsa</desc>
-    <desc lang="es">Selección de videoclips de Salsa</desc>
-    <desc lang="pt">Seleção de videoclipes de Salsa</desc>
+    <title lang="fr">Tématik 2</title>
+    <title lang="en">Tematik 2</title>
+    <title lang="es">Tematik 2</title>
+    <title lang="pt">Tematik 2</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 2</desc>
+    <desc lang="en">Selection of music videos from Tématik 2</desc>
+    <desc lang="es">Selección de videoclips de Tématik 2</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 2</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Salsa/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -2453,15 +1565,27 @@
       <value>TV-G</value>
     </rating>
   </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204073000 +0000" stop="20261204093000 +0000">
+    <title lang="fr">Marhaban Sénégal</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204073000 +0000" stop="20261204080000 +0000">
+    <title lang="fr">La loi de la vengeance</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204073000 +0000" stop="20261204073500 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204073500 +0000" stop="20261204074500 +0000">
+    <title lang="fr">Actualités</title>
+  </programme>
   <programme start="20261204074000 +0000" stop="20261204080000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Bouyon</title>
-    <title lang="en">Tematik Bouyon</title>
-    <title lang="es">Tematik Bouyon</title>
-    <title lang="pt">Tematik Bouyon</title>
-    <desc lang="fr">Sélection de vidéo clips de Bouyon</desc>
-    <desc lang="en">Selection of music videos from Bouyon</desc>
-    <desc lang="es">Selección de videoclips de Bouyon</desc>
-    <desc lang="pt">Seleção de videoclipes de Bouyon</desc>
+    <title lang="fr">Tématik 3</title>
+    <title lang="en">Tematik 3</title>
+    <title lang="es">Tematik 3</title>
+    <title lang="pt">Tematik 3</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 3</desc>
+    <desc lang="en">Selection of music videos from Tématik 3</desc>
+    <desc lang="es">Selección de videoclips de Tématik 3</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 3</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -2470,6 +1594,27 @@
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204074500 +0000" stop="20261204080000 +0000">
+    <title lang="fr">Votre avis</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204080000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204080000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204080000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204080000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">Salam</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204080000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204080000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204080900 +0000" channel="TMA.gp@SD">
     <title lang="fr">COEUR D’ARTISTE</title>
@@ -2488,6 +1633,9 @@
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204080000 +0000" stop="20261204090000 +0000">
+    <title lang="fr">Le talk</title>
   </programme>
   <programme start="20261204080900 +0000" stop="20261204110000 +0000" channel="TMA.gp@SD">
     <title lang="fr">GLOBAL</title>
@@ -2508,6 +1656,132 @@
       <value>TV-G</value>
     </rating>
   </programme>
+  <programme channel="BenieTV.sn@SD" start="20261204090000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">The Blessings Channel</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204090000 +0000" stop="20261204091000 +0000">
+    <title lang="fr">Grand public</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204090000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204090000 +0000" stop="20261204100000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="KalacTV.gn@SD" start="20261204090000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">Des tubes, des légendes</title>
+  </programme>
+  <programme channel="LampFallTV.sn@SD" start="20261204090000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">Lamp Fall TV</title>
+  </programme>
+  <programme channel="M7.ml@SD" start="20261204090000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">M7</title>
+  </programme>
+  <programme channel="MalikiaTV.sn@SD" start="20261204090000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">Malikia TV leeru Maodo</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204090000 +0000" stop="20261204100000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204090000 +0000" stop="20261204100000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204090000 +0000" stop="20261204100000 +0000">
+    <title lang="fr">Le P'tit Dej'</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204090000 +0000" stop="20261204100000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204090000 +0000" stop="20261204100000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="TM1.ml@SD" start="20261204090000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">Infos, culture et divertissement au Mali</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204090000 +0000" stop="20261204090500 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="WalfTV.sn@SD" start="20261204090000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204090500 +0000" stop="20261204093000 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204091000 +0000" stop="20261204092000 +0000">
+    <title lang="fr">Musique</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204092000 +0000" stop="20261204100500 +0000">
+    <title lang="fr">Feuilleton</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204093000 +0000" stop="20261204100000 +0000">
+    <title lang="fr">Clips</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204093000 +0000" stop="20261204100000 +0000">
+    <title lang="fr">Le monde aujourd'hui</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204100000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">La table du Coran</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204100000 +0000" stop="20261204110000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204100000 +0000" stop="20261204110000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204100000 +0000" stop="20261204110000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204100000 +0000" stop="20261204102500 +0000">
+    <title lang="fr">La reine blanche</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204100000 +0000" stop="20261204110000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204100000 +0000" stop="20261204110000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204100000 +0000" stop="20261204100500 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204100500 +0000" stop="20261204103000 +0000">
+    <title lang="fr">Washington forum VOA</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204100500 +0000" stop="20261204103000 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204102500 +0000" stop="20261204103000 +0000">
+    <title lang="fr">Flash en images</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204103000 +0000" stop="20261204110000 +0000">
+    <title lang="fr">Top (MBOA)</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204103000 +0000" stop="20261204104500 +0000">
+    <title lang="fr">La cour éducative</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204103000 +0000" stop="20261204110000 +0000">
+    <title lang="fr">Washington forum</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204104500 +0000" stop="20261204111500 +0000">
+    <title lang="fr">China Farm</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204110000 +0000" stop="20261204111500 +0000">
+    <title lang="fr">Express 3</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204110000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204110000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204110000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204110000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204110000 +0000" stop="20261204120000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
   <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="TMA.gp@SD">
     <title lang="fr">PLAY LIST</title>
     <title lang="en">PLAY LIST</title>
@@ -2527,37 +1801,179 @@
       <value>TV-G</value>
     </rating>
   </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204110000 +0000" stop="20261204114000 +0000">
+    <title lang="fr">Newsroom</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204111500 +0000" stop="20261204120000 +0000">
+    <title lang="fr">Revue de presse</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204111500 +0000" stop="20261204114000 +0000">
+    <title lang="fr">Les enquêtes du juge Di</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204114000 +0000" stop="20261204123000 +0000">
+    <title lang="fr">L'ombre du passé</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204114000 +0000" stop="20261204115000 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204115000 +0000" stop="20261204123100 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204120000 +0000" stop="20261204123000 +0000">
+    <title lang="fr">Xibaar yi</title>
+  </programme>
+  <programme channel="BenieTV.sn@SD" start="20261204120000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">The Blessings Channel</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204120000 +0000" stop="20261204125000 +0000">
+    <title lang="fr">JT Français</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204120000 +0000" stop="20261204140000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204120000 +0000" stop="20261204130000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="KalacTV.gn@SD" start="20261204120000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">Des tubes, des légendes</title>
+  </programme>
+  <programme channel="LampFallTV.sn@SD" start="20261204120000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">Lamp Fall TV</title>
+  </programme>
+  <programme channel="M7.ml@SD" start="20261204120000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">M7</title>
+  </programme>
+  <programme channel="MalikiaTV.sn@SD" start="20261204120000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">Malikia TV leeru Maodo</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204120000 +0000" stop="20261204130000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204120000 +0000" stop="20261204130000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204120000 +0000" stop="20261204130000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204120000 +0000" stop="20261204130000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="TM1.ml@SD" start="20261204120000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">Infos, culture et divertissement au Mali</title>
+  </programme>
+  <programme channel="WalfTV.sn@SD" start="20261204120000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204123000 +0000" stop="20261204130000 +0000">
+    <title lang="fr">Récital Coran</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204123000 +0000" stop="20261204124500 +0000">
+    <title lang="fr">Le JT de 12H30</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204123100 +0000" stop="20261204125500 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204124500 +0000" stop="20261204130000 +0000">
+    <title lang="fr">C' papa à la cuisine</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204125000 +0000" stop="20261204130000 +0000">
+    <title lang="fr">Escale (Télé-services)</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204125500 +0000" stop="20261204130000 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204130000 +0000" stop="20261204140000 +0000">
+    <title lang="fr">Al Bayan</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204130000 +0000" stop="20261204131500 +0000">
+    <title lang="fr">Grand public</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204130000 +0000" stop="20261204140000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204130000 +0000" stop="20261204140000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204130000 +0000" stop="20261204140000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204130000 +0000" stop="20261204133000 +0000">
+    <title lang="fr">La loi de la vengeance</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204130000 +0000" stop="20261204140000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204130000 +0000" stop="20261204140000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204130000 +0000" stop="20261204135500 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204131500 +0000" stop="20261204150000 +0000">
+    <title lang="fr">Le débat / Africanews</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204133000 +0000" stop="20261204140000 +0000">
+    <title lang="fr">Mélody</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204135500 +0000" stop="20261204140000 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204140000 +0000" stop="20261204143000 +0000">
+    <title lang="fr">Prière Djumah</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204140000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204140000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204140000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204140000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204140000 +0000" stop="20261204172500 +0000">
+    <title lang="fr">Los Angeles : Bad Girls - Saison 2</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204140000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204140000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
   <programme start="20261204140000 +0000" stop="20261204142000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik DanceHall</title>
-    <title lang="en">Tematik DanceHall</title>
-    <title lang="es">Tematik DanceHall</title>
-    <title lang="pt">Tematik DanceHall</title>
-    <desc lang="fr">Sélection de vidéo clips de DanceHall</desc>
-    <desc lang="en">Selection of music videos from DanceHall</desc>
-    <desc lang="es">Selección de videoclips de DanceHall</desc>
-    <desc lang="pt">Seleção de videoclipes de DanceHall</desc>
+    <title lang="fr">Tématik 4</title>
+    <title lang="en">Tematik 4</title>
+    <title lang="es">Tematik 4</title>
+    <title lang="pt">Tematik 4</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 4</desc>
+    <desc lang="en">Selection of music videos from Tématik 4</desc>
+    <desc lang="es">Selección de videoclips de Tématik 4</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 4</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/DanceHall/tematik-007.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204140000 +0000" stop="20261204142500 +0000">
+    <title lang="fr">Informations</title>
   </programme>
   <programme start="20261204142000 +0000" stop="20261204144000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Bachata</title>
-    <title lang="en">Tematik Bachata</title>
-    <title lang="es">Tematik Bachata</title>
-    <title lang="pt">Tematik Bachata</title>
-    <desc lang="fr">Sélection de vidéo clips de Bachata</desc>
-    <desc lang="en">Selection of music videos from Bachata</desc>
-    <desc lang="es">Selección de videoclips de Bachata</desc>
-    <desc lang="pt">Seleção de videoclipes de Bachata</desc>
+    <title lang="fr">Tématik 5</title>
+    <title lang="en">Tematik 5</title>
+    <title lang="es">Tematik 5</title>
+    <title lang="pt">Tematik 5</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 5</desc>
+    <desc lang="en">Selection of music videos from Tématik 5</desc>
+    <desc lang="es">Selección de videoclips de Tématik 5</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 5</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Bachata/tematik-007.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -2565,24 +1981,74 @@
       <value>TV-G</value>
     </rating>
   </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204142500 +0000" stop="20261204143000 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204143000 +0000" stop="20261204150000 +0000">
+    <title lang="fr">Le sermon du vendredi</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204143000 +0000" stop="20261204153000 +0000">
+    <title lang="fr">Le talk</title>
+  </programme>
   <programme start="20261204144000 +0000" stop="20261204150000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Soca</title>
-    <title lang="en">Tematik Soca</title>
-    <title lang="es">Tematik Soca</title>
-    <title lang="pt">Tematik Soca</title>
-    <desc lang="fr">Sélection de vidéo clips de Soca</desc>
-    <desc lang="en">Selection of music videos from Soca</desc>
-    <desc lang="es">Selección de videoclips de Soca</desc>
-    <desc lang="pt">Seleção de videoclipes de Soca</desc>
+    <title lang="fr">Tématik 6</title>
+    <title lang="en">Tematik 6</title>
+    <title lang="es">Tematik 6</title>
+    <title lang="pt">Tematik 6</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 6</desc>
+    <desc lang="en">Selection of music videos from Tématik 6</desc>
+    <desc lang="es">Selección de videoclips de Tématik 6</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 6</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Soca/tematik-007.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204150000 +0000" stop="20261204160000 +0000">
+    <title lang="fr">Conférence religieuse</title>
+  </programme>
+  <programme channel="BenieTV.sn@SD" start="20261204150000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">The Blessings Channel</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204150000 +0000" stop="20261204153000 +0000">
+    <title lang="fr">Bulletin</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204150000 +0000" stop="20261204160000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204150000 +0000" stop="20261204160000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="KalacTV.gn@SD" start="20261204150000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">Des tubes, des légendes</title>
+  </programme>
+  <programme channel="LampFallTV.sn@SD" start="20261204150000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">Lamp Fall TV</title>
+  </programme>
+  <programme channel="M7.ml@SD" start="20261204150000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">M7</title>
+  </programme>
+  <programme channel="MalikiaTV.sn@SD" start="20261204150000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">Malikia TV leeru Maodo</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204150000 +0000" stop="20261204160000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204150000 +0000" stop="20261204160000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204150000 +0000" stop="20261204160000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204150000 +0000" stop="20261204160000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="TM1.ml@SD" start="20261204150000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">Infos, culture et divertissement au Mali</title>
   </programme>
   <programme start="20261204150000 +0000" stop="20261204150900 +0000" channel="TMA.gp@SD">
     <title lang="fr">COEUR D’ARTISTE</title>
@@ -2601,6 +2067,9 @@
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
+  </programme>
+  <programme channel="WalfTV.sn@SD" start="20261204150000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
   </programme>
   <programme start="20261204150900 +0000" stop="20261204190000 +0000" channel="TMA.gp@SD">
     <title lang="fr">GLOBAL</title>
@@ -2621,6 +2090,171 @@
       <value>TV-G</value>
     </rating>
   </programme>
+  <programme channel="Canal3.bj@SD" start="20261204153000 +0000" stop="20261204160000 +0000">
+    <title lang="fr">Washington forum VOA</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204153000 +0000" stop="20261204153500 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204153500 +0000" stop="20261204154500 +0000">
+    <title lang="fr">Actualités</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204154500 +0000" stop="20261204160000 +0000">
+    <title lang="fr">Votre avis</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204160000 +0000" stop="20261204170000 +0000">
+    <title lang="fr">Allo Oustaz</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204160000 +0000" stop="20261204170000 +0000">
+    <title lang="fr">Musique</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204160000 +0000" stop="20261204170000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204160000 +0000" stop="20261204170000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204160000 +0000" stop="20261204170000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204160000 +0000" stop="20261204170000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204160000 +0000" stop="20261204170000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204160000 +0000" stop="20261204170000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204160000 +0000" stop="20261204161000 +0000">
+    <title lang="fr">Gazettes</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204161000 +0000" stop="20261204163000 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204163000 +0000" stop="20261204170000 +0000">
+    <title lang="fr">Le monde aujourd'hui</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204170000 +0000" stop="20261204171500 +0000">
+    <title lang="fr">Prière Takussan et Doua</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204170000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">Africanews / Documentaire</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204170000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204170000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204170000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204170000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204170000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204170000 +0000" stop="20261204180000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204170000 +0000" stop="20261204170500 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204170500 +0000" stop="20261204172500 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204171500 +0000" stop="20261204173000 +0000">
+    <title lang="fr">Enfants</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204172500 +0000" stop="20261204174000 +0000">
+    <title lang="fr">La cour éducative</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204172500 +0000" stop="20261204180000 +0000">
+    <title lang="fr">Vox culture</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204173000 +0000" stop="20261204194500 +0000">
+    <title lang="fr">Hadratoul Djumah</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204174000 +0000" stop="20261204174500 +0000">
+    <title lang="fr">Flash info</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204174500 +0000" stop="20261204183000 +0000">
+    <title lang="fr">L'ombre du passé</title>
+  </programme>
+  <programme channel="BenieTV.sn@SD" start="20261204180000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">The Blessings Channel</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204180000 +0000" stop="20261204193000 +0000">
+    <title lang="fr">90 mn au Bénin</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204180000 +0000" stop="20261204190000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204180000 +0000" stop="20261204190000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="KalacTV.gn@SD" start="20261204180000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">Des tubes, des légendes</title>
+  </programme>
+  <programme channel="LampFallTV.sn@SD" start="20261204180000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">Lamp Fall TV</title>
+  </programme>
+  <programme channel="M7.ml@SD" start="20261204180000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">M7</title>
+  </programme>
+  <programme channel="MalikiaTV.sn@SD" start="20261204180000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">Malikia TV leeru Maodo</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204180000 +0000" stop="20261204190000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204180000 +0000" stop="20261204190000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204180000 +0000" stop="20261204190000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204180000 +0000" stop="20261204190000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="TM1.ml@SD" start="20261204180000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">Infos, culture et divertissement au Mali</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204180000 +0000" stop="20261204184500 +0000">
+    <title lang="fr">Newsroom</title>
+  </programme>
+  <programme channel="WalfTV.sn@SD" start="20261204180000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204183000 +0000" stop="20261204192500 +0000">
+    <title lang="fr">Secrets 2 vies</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204184500 +0000" stop="20261204185000 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204185000 +0000" stop="20261204190000 +0000">
+    <title lang="fr">Gazettes</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204190000 +0000" stop="20261204200000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204190000 +0000" stop="20261204200000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204190000 +0000" stop="20261204200000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204190000 +0000" stop="20261204200000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204190000 +0000" stop="20261204200000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204190000 +0000" stop="20261204200000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
   <programme start="20261204190000 +0000" stop="20261204220000 +0000" channel="TMA.gp@SD">
     <title lang="fr">PLAY LIST</title>
     <title lang="en">PLAY LIST</title>
@@ -2640,37 +2274,182 @@
       <value>TV-G</value>
     </rating>
   </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204190000 +0000" stop="20261204193100 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204192500 +0000" stop="20261204193000 +0000">
+    <title lang="fr">Météo</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204193000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">Feuilleton</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204193000 +0000" stop="20261204195000 +0000">
+    <title lang="fr">JT 19H30</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204193100 +0000" stop="20261204195500 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204194500 +0000" stop="20261204203000 +0000">
+    <title lang="fr">Xibaar yi</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204195000 +0000" stop="20261204200500 +0000">
+    <title lang="fr">C' papa à la cuisine</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204195500 +0000" stop="20261204200000 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204200000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204200000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204200000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204200000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204200000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204200000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204200000 +0000" stop="20261204201000 +0000">
+    <title lang="fr">Gazettes</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204200500 +0000" stop="20261204203000 +0000">
+    <title lang="fr">La loi de la vengeance</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204201000 +0000" stop="20261204202500 +0000">
+    <title lang="fr">Actualités</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204202500 +0000" stop="20261204203000 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204203000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">Compil Séries</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204203000 +0000" stop="20261204220000 +0000">
+    <title lang="fr">Le coeur des hommes</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204203000 +0000" stop="20261204210000 +0000">
+    <title lang="fr">Washington forum</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204210000 +0000" stop="20261204220000 +0000">
+    <title lang="fr">Eutou Cheikh</title>
+  </programme>
+  <programme channel="BenieTV.sn@SD" start="20261204210000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">The Blessings Channel</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204210000 +0000" stop="20261204211500 +0000">
+    <title lang="fr">Edition de la nuit</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204210000 +0000" stop="20261204220000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204210000 +0000" stop="20261204220000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="KalacTV.gn@SD" start="20261204210000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">Des tubes, des légendes</title>
+  </programme>
+  <programme channel="LampFallTV.sn@SD" start="20261204210000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">Lamp Fall TV</title>
+  </programme>
+  <programme channel="M7.ml@SD" start="20261204210000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">M7</title>
+  </programme>
+  <programme channel="MalikiaTV.sn@SD" start="20261204210000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">Malikia TV leeru Maodo</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204210000 +0000" stop="20261204220000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204210000 +0000" stop="20261204220000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204210000 +0000" stop="20261204220000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204210000 +0000" stop="20261204220000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="TM1.ml@SD" start="20261204210000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">Infos, culture et divertissement au Mali</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204210000 +0000" stop="20261204211500 +0000">
+    <title lang="fr">Actualités</title>
+  </programme>
+  <programme channel="WalfTV.sn@SD" start="20261204210000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261204211500 +0000" stop="20261204223000 +0000">
+    <title lang="fr">Saga 229</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204211500 +0000" stop="20261204215500 +0000">
+    <title lang="fr">Newsroom</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204215500 +0000" stop="20261204220500 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204220000 +0000" stop="20261204230000 +0000">
+    <title lang="fr">Nun wal qalam</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204220000 +0000" stop="20261204230000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204220000 +0000" stop="20261204230000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204220000 +0000" stop="20261204230000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204220000 +0000" stop="20261204230000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204220000 +0000" stop="20261204230000 +0000">
+    <title lang="fr">Secrets 2 vies</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204220000 +0000" stop="20261204230000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204220000 +0000" stop="20261204230000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
   <programme start="20261204220000 +0000" stop="20261204222000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Reggae</title>
-    <title lang="en">Tematik Reggae</title>
-    <title lang="es">Tematik Reggae</title>
-    <title lang="pt">Tematik Reggae</title>
-    <desc lang="fr">Sélection de vidéo clips de Reggae</desc>
-    <desc lang="en">Selection of music videos from Reggae</desc>
-    <desc lang="es">Selección de videoclips de Reggae</desc>
-    <desc lang="pt">Seleção de videoclipes de Reggae</desc>
+    <title lang="fr">Tématik 7</title>
+    <title lang="en">Tematik 7</title>
+    <title lang="es">Tematik 7</title>
+    <title lang="pt">Tematik 7</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 7</desc>
+    <desc lang="en">Selection of music videos from Tématik 7</desc>
+    <desc lang="es">Selección de videoclips de Tématik 7</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 7</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Reggae/tematik-005.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204220500 +0000" stop="20261204230000 +0000">
+    <title lang="fr">Le talk</title>
   </programme>
   <programme start="20261204222000 +0000" stop="20261204224000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Zouk</title>
-    <title lang="en">Tematik Zouk</title>
-    <title lang="es">Tematik Zouk</title>
-    <title lang="pt">Tematik Zouk</title>
-    <desc lang="fr">Sélection de vidéo clips de Zouk</desc>
-    <desc lang="en">Selection of music videos from Zouk</desc>
-    <desc lang="es">Selección de videoclips de Zouk</desc>
-    <desc lang="pt">Seleção de videoclipes de Zouk</desc>
+    <title lang="fr">Tématik 8</title>
+    <title lang="en">Tematik 8</title>
+    <title lang="es">Tematik 8</title>
+    <title lang="pt">Tematik 8</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 8</desc>
+    <desc lang="en">Selection of music videos from Tématik 8</desc>
+    <desc lang="es">Selección de videoclips de Tématik 8</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 8</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Zouk/tematik-007.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -2678,15 +2457,18 @@
       <value>TV-G</value>
     </rating>
   </programme>
+  <programme channel="Canal3.bj@SD" start="20261204223000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">Actu Matin</title>
+  </programme>
   <programme start="20261204224000 +0000" stop="20261204230000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Urban</title>
-    <title lang="en">Tematik Urban</title>
-    <title lang="es">Tematik Urban</title>
-    <title lang="pt">Tematik Urban</title>
-    <desc lang="fr">Sélection de vidéo clips de Urban</desc>
-    <desc lang="en">Selection of music videos from Urban</desc>
-    <desc lang="es">Selección de videoclips de Urban</desc>
-    <desc lang="pt">Seleção de videoclipes de Urban</desc>
+    <title lang="fr">Tématik 9</title>
+    <title lang="en">Tematik 9</title>
+    <title lang="es">Tematik 9</title>
+    <title lang="pt">Tematik 9</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 9</desc>
+    <desc lang="en">Selection of music videos from Tématik 9</desc>
+    <desc lang="es">Selección de videoclips de Tématik 9</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 9</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -2695,6 +2477,30 @@
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261204230000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">Allo Oustaz</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261204230000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261204230000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261204230000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261204230000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204230000 +0000" stop="20261204233000 +0000">
+    <title lang="fr">La fille du général</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261204230000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261204230000 +0000" stop="20261205000000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261204230000 +0000" stop="20261204230900 +0000" channel="TMA.gp@SD">
     <title lang="fr">COEUR D’ARTISTE</title>
@@ -2714,6 +2520,9 @@
       <value>TV-G</value>
     </rating>
   </programme>
+  <programme channel="VoxTV.cg@SD" start="20261204230000 +0000" stop="20261205050000 +0000">
+    <title lang="fr">Informations</title>
+  </programme>
   <programme start="20261204230900 +0000" stop="20261205040000 +0000" channel="TMA.gp@SD">
     <title lang="fr">GLOBAL</title>
     <title lang="en">GLOBAL</title>
@@ -2732,5 +2541,176 @@
     <rating system="VCHIP">
       <value>TV-G</value>
     </rating>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204233000 +0000" stop="20261204235000 +0000">
+    <title lang="fr">JT 19H30</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261204235000 +0000" stop="20261205001500 +0000">
+    <title lang="fr">La reine blanche</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261205000000 +0000" stop="20261205053000 +0000">
+    <title lang="fr">Gamou</title>
+  </programme>
+  <programme channel="BenieTV.sn@SD" start="20261205000000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">The Blessings Channel</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261205000000 +0000" stop="20261205030000 +0000">
+    <title lang="fr">Euronews / Musique</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261205000000 +0000" stop="20261205030000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261205000000 +0000" stop="20261205010000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="KalacTV.gn@SD" start="20261205000000 +0000" stop="20261205030000 +0000">
+    <title lang="fr">Des tubes, des légendes</title>
+  </programme>
+  <programme channel="LampFallTV.sn@SD" start="20261205000000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">Lamp Fall TV</title>
+  </programme>
+  <programme channel="M7.ml@SD" start="20261205000000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">M7</title>
+  </programme>
+  <programme channel="MalikiaTV.sn@SD" start="20261205000000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">Malikia TV leeru Maodo</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261205000000 +0000" stop="20261205010000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261205000000 +0000" stop="20261205010000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261205000000 +0000" stop="20261205010000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261205000000 +0000" stop="20261205010000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="TM1.ml@SD" start="20261205000000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">Infos, culture et divertissement au Mali</title>
+  </programme>
+  <programme channel="WalfTV.sn@SD" start="20261205000000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">Chaîne d'informations générales et de divertissement</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261205001500 +0000" stop="20261205010700 +0000">
+    <title lang="fr">Ma Mind</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261205010000 +0000" stop="20261205020000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261205010000 +0000" stop="20261205020000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261205010000 +0000" stop="20261205020000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261205010000 +0000" stop="20261205020000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261205010000 +0000" stop="20261205020000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261205010700 +0000" stop="20261205013200 +0000">
+    <title lang="fr">China Farm</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261205013200 +0000" stop="20261205021700 +0000">
+    <title lang="fr">L'ombre du passé</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261205020000 +0000" stop="20261205030000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261205020000 +0000" stop="20261205030000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261205020000 +0000" stop="20261205030000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261205020000 +0000" stop="20261205030000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261205020000 +0000" stop="20261205030000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261205021700 +0000" stop="20261205031000 +0000">
+    <title lang="fr">Le P'tit Dej'</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261205030000 +0000" stop="20261205034500 +0000">
+    <title lang="fr">Edition de la nuit</title>
+  </programme>
+  <programme channel="ITV.sn@SD" start="20261205030000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">Chaine généraliste sénégalaise mixant divertissement et information</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261205030000 +0000" stop="20261205040000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="KalacTV.gn@SD" start="20261205030000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">Des tubes, des légendes</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261205030000 +0000" stop="20261205040000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261205030000 +0000" stop="20261205040000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261205030000 +0000" stop="20261205040000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261205030000 +0000" stop="20261205040000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261205031000 +0000" stop="20261205053000 +0000">
+    <title lang="fr">Fermeture d'antenne</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261205034500 +0000" stop="20261205050000 +0000">
+    <title lang="fr">Musique</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261205040000 +0000" stop="20261205050000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261205040000 +0000" stop="20261205050000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261205040000 +0000" stop="20261205050000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261205040000 +0000" stop="20261205050000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261205040000 +0000" stop="20261205050000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="Canal3.bj@SD" start="20261205050000 +0000" stop="20261205070000 +0000">
+    <title lang="fr">Musique</title>
+  </programme>
+  <programme channel="KC2.rw@SD" start="20261205050000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">KC2 TV</title>
+  </programme>
+  <programme channel="ORTM2.ml@SD" start="20261205050000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">ORTM 2</title>
+  </programme>
+  <programme channel="RTB.bf@SD" start="20261205050000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">RTB</title>
+  </programme>
+  <programme channel="RTS1.sn@SD" start="20261205050000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">RTS 1 Sénégal</title>
+  </programme>
+  <programme channel="RwandaTV.rw@SD" start="20261205050000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">La chaîne publique du Rwanda</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261205050000 +0000" stop="20261205054000 +0000">
+    <title lang="fr">Newsroom</title>
+  </programme>
+  <programme channel="AsfiyahiTV.sn@SD" start="20261205053000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">Récital Coran</title>
+  </programme>
+  <programme channel="RTI2.ci@SD" start="20261205053000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">Ouverture d'antenne</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261205054000 +0000" stop="20261205055000 +0000">
+    <title lang="fr">Break : marché / météo / communiqué / sur</title>
+  </programme>
+  <programme channel="VoxTV.cg@SD" start="20261205055000 +0000" stop="20261205060000 +0000">
+    <title lang="fr">Actualités</title>
   </programme>
 </tv>
