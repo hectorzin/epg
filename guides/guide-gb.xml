@@ -4975,11 +4975,11 @@
     <title lang="en">Adult Channel</title>
     <desc lang="en">Press red for instant access tonight. We'll always ask you to confirm your PIN before you spend any money.</desc>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205080000 +0000" channel="AdultChannelNightly.uk@SD">
+  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="AdultChannelNightly.uk@SD">
     <title lang="en">Adult Channel</title>
     <desc lang="en">Press red for instant access tonight. We'll always ask you to confirm your PIN before you spend any money.</desc>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="AdultChannelNightly.uk@SD">
+  <programme start="20261205040000 +0000" stop="20261205080000 +0000" channel="AdultChannelNightly.uk@SD">
     <title lang="en">Adult Channel</title>
     <desc lang="en">Press red for instant access tonight. We'll always ask you to confirm your PIN before you spend any money.</desc>
   </programme>
@@ -6890,11 +6890,11 @@
   <programme start="20261205043000 +0000" stop="20261205053000 +0000" channel="AmazingDiscoveries.uk@SD">
     <title lang="en">That You May Know You Have Eternal Life</title>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205073000 +0000" channel="AmazingDiscoveries.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="AmazingDiscoveries.uk@SD">
     <title lang="en">In the Stream of Time</title>
     <desc lang="en">Walter Veith answers pressing questions about the end times.</desc>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="AmazingDiscoveries.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205073000 +0000" channel="AmazingDiscoveries.uk@SD">
     <title lang="en">In the Stream of Time</title>
     <desc lang="en">Walter Veith answers pressing questions about the end times.</desc>
   </programme>
@@ -7021,10 +7021,10 @@
   <programme start="20261205003000 +0000" stop="20261205023000 +0000" channel="AndaluciaTV.uk@SD">
     <title lang="en">Tierra azul</title>
   </programme>
-  <programme start="20261205023000 +0000" stop="20261205061500 +0000" channel="AndaluciaTV.uk@SD">
+  <programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="AndaluciaTV.uk@SD">
     <title lang="en">Experiencia TV</title>
   </programme>
-  <programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="AndaluciaTV.uk@SD">
+  <programme start="20261205023000 +0000" stop="20261205061500 +0000" channel="AndaluciaTV.uk@SD">
     <title lang="en">Experiencia TV</title>
   </programme>
   <programme start="20261205061500 +0000" stop="20261205063000 +0000" channel="AndaluciaTV.uk@SD">
@@ -8550,10 +8550,10 @@
     <title lang="en">Aquí y ahora</title>
     <desc lang="en">Magazín de actualidad que aborda, con mayor profundidad, las principales noticias que suceden en Aragón, ya sean de la pandemia, los sucesos, la sociedad, el medio ambiente, la economía, la meteorología o la cultura.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="AragonTV.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="AragonTV.uk@SD">
     <title lang="en">Aragón Noticias 2</title>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="AragonTV.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="AragonTV.uk@SD">
     <title lang="en">Aragón Noticias 2</title>
   </programme>
   <programme start="20261205060500 +0000" stop="20261205062000 +0000" channel="AragonTV.uk@SD">
@@ -9909,10 +9909,10 @@
   <programme start="20261205045500 +0000" stop="20261205055000 +0000" channel="ARTE.uk@SD">
     <title lang="en">Unser Körper - Unsere Zellen</title>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205064500 +0000" channel="ARTE.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="ARTE.uk@SD">
     <title lang="en">Unser Körper - Unsere Zellen</title>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="ARTE.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205064500 +0000" channel="ARTE.uk@SD">
     <title lang="en">Unser Körper - Unsere Zellen</title>
   </programme>
   <programme start="20261205064500 +0000" stop="20261205071000 +0000" channel="ARTE.uk@SD">
@@ -10289,10 +10289,10 @@
   <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="AsharqNews.uk@HD">
     <title lang="en">To Be Announced</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="AsharqNews.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="AsharqNews.uk@HD">
     <title lang="en">To Be Announced</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="AsharqNews.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="AsharqNews.uk@HD">
     <title lang="en">To Be Announced</title>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205130000 +0000" channel="AsharqNews.uk@HD">
@@ -10340,11 +10340,11 @@
     <title lang="en">Kanal nicht mehr verfügbar</title>
     <desc lang="en">Dieser Kanal ist nicht mehr verfügbar.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="AstroTV.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="AstroTV.uk@SD">
     <title lang="en">Kanal nicht mehr verfügbar</title>
     <desc lang="en">Dieser Kanal ist nicht mehr verfügbar.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="AstroTV.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="AstroTV.uk@SD">
     <title lang="en">Kanal nicht mehr verfügbar</title>
     <desc lang="en">Dieser Kanal ist nicht mehr verfügbar.</desc>
   </programme>
@@ -11851,13 +11851,17 @@
   <programme start="20261204063200 +0000" stop="20261204063900 +0000" channel="BabyTV.uk@UK">
     <title lang="en">LaLe Ki LoLu</title>
     <desc lang="en">Lale and Lolu visit the magical world of ancient Egypt with it's hieroglyphics, pyramids and colossal statues all bursting with the playfulness and colorfulness of LaleKiLolu. S1 Ep6</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e2eb21af-b3c7-4de2-9d94-a50e8ffc0b4a/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/e2eb21af-b3c7-4de2-9d94-a50e8ffc0b4a/16-9/640</image>
+    <icon src="https://images.metadata.sky.com/pd-image/8b5dab95-ce36-4138-8efe-4d3341587ed3/16-9/640" />
+    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/8b5dab95-ce36-4138-8efe-4d3341587ed3/16-9/640</image>
   </programme>
   <programme start="20261204063900 +0000" stop="20261204064300 +0000" channel="BabyTV.uk@UK">
     <title lang="en">Songs &amp; Rhymes</title>
     <desc lang="en">Draco has fun ice skating with Billy and Bambam, a snowman and a Christmas tree.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6477da2f-3c9b-4017-9ec8-5a65909f311f/16-9/640" />
+    <episode-num system="xmltv_ns">2018.133.0/1</episode-num>
+    <episode-num system="onscreen">S2019E134</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6477da2f-3c9b-4017-9ec8-5a65909f311f/16-9/640</image>
   </programme>
   <programme start="20261204064300 +0000" stop="20261204064700 +0000" channel="BabyTV.uk@UK">
@@ -15809,11 +15813,11 @@
     <title lang="en">Baywatch</title>
     <desc lang="en">After slipping and hitting his head, Eddie finds himself on an island where he meets Gilligan and Mary Ann of "Gilligan's Island".</desc>
   </programme>
-  <programme start="20261205053800 +0000" stop="20261205063100 +0000" channel="Baywatch.uk@SD">
+  <programme start="20261205053800 +0000" stop="20261205060800 +0000" channel="Baywatch.uk@SD">
     <title lang="en">Baywatch</title>
     <desc lang="en">Mitch, Kaye and Hobie (David Hasselhoff, Pamela Bach, Jeremy Jackson) are terrorized by a vengeful drug lord (Cary Hiroyuki Tagawa) Mitch helped put in prison.</desc>
   </programme>
-  <programme start="20261205053800 +0000" stop="20261205060800 +0000" channel="Baywatch.uk@SD">
+  <programme start="20261205053800 +0000" stop="20261205063100 +0000" channel="Baywatch.uk@SD">
     <title lang="en">Baywatch</title>
     <desc lang="en">Mitch, Kaye and Hobie (David Hasselhoff, Pamela Bach, Jeremy Jackson) are terrorized by a vengeful drug lord (Cary Hiroyuki Tagawa) Mitch helped put in prison.</desc>
   </programme>
@@ -16016,11 +16020,11 @@
     <title lang="en">Eva Longoria: Searching for France</title>
     <desc lang="en">Founded by the ancient Celts, Brittany has a rugged, wild character and some fresh seafood.</desc>
   </programme>
-  <programme start="20261205034500 +0000" stop="20261205063500 +0000" channel="BBC2England.uk@SD">
+  <programme start="20261205034500 +0000" stop="20261205041500 +0000" channel="BBC2England.uk@SD">
     <title lang="en">This Is BBC TWO</title>
     <desc lang="en">Preview of upcoming programmes from BBC Two.</desc>
   </programme>
-  <programme start="20261205034500 +0000" stop="20261205041500 +0000" channel="BBC2England.uk@SD">
+  <programme start="20261205034500 +0000" stop="20261205063500 +0000" channel="BBC2England.uk@SD">
     <title lang="en">This Is BBC TWO</title>
     <desc lang="en">Preview of upcoming programmes from BBC Two.</desc>
   </programme>
@@ -17419,7 +17423,7 @@
   </programme>
   <programme start="20261205233000 +0000" stop="20261206000000 +0000" channel="BBCNews.uk@UKHD">
     <title lang="en">Talking Business</title>
-    <desc lang="en">Examining the business stories and economic trends that are re-shaping our world. [S] [HD]</desc>
+    <desc lang="en">What does the Nvidia scandal tell us about the US China trade war? [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c9f8c3eb-a0ca-4b34-b20a-487eda4dbc9d/16-9/640" />
     <episode-num system="xmltv_ns">0.42.0/1</episode-num>
     <episode-num system="onscreen">S01E43</episode-num>
@@ -28505,67 +28509,15 @@
     <episode-num system="onscreen">S01E240</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6f182e80-b3e5-44e3-878a-f4563c537776/16-9/640</image>
   </programme>
-  <programme start="20261205062000 +0000" stop="20261205065000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6c2d15d1-0562-4201-a994-40fddb4805f8/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/6c2d15d1-0562-4201-a994-40fddb4805f8/16-9/640</image>
+  <programme start="20261205062000 +0000" stop="20261205110500 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">Westminster Hall</title>
+    <desc lang="en">House of Commons proceedings in Westminster Hall, including a debate on nursing staff, from Tuesday 1 December. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/fe618613-8ede-4e22-812d-d927900eff95/16-9/640" />
+    <episode-num system="xmltv_ns">0.153.0/1</episode-num>
+    <episode-num system="onscreen">S01E154</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/fe618613-8ede-4e22-812d-d927900eff95/16-9/640</image>
   </programme>
-  <programme start="20261205065000 +0000" stop="20261205072000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3527e49a-8e87-4768-a632-9ae60d79f5f2/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/3527e49a-8e87-4768-a632-9ae60d79f5f2/16-9/640</image>
-  </programme>
-  <programme start="20261205072000 +0000" stop="20261205075000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5b52512f-e232-421d-ac68-1af2255c614e/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/5b52512f-e232-421d-ac68-1af2255c614e/16-9/640</image>
-  </programme>
-  <programme start="20261205075000 +0000" stop="20261205082000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/81f94b9d-294f-4f06-ad25-40705cdfc74f/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/81f94b9d-294f-4f06-ad25-40705cdfc74f/16-9/640</image>
-  </programme>
-  <programme start="20261205082000 +0000" stop="20261205085000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/dce51c02-11f8-41ab-bc39-630568cb9094/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/dce51c02-11f8-41ab-bc39-630568cb9094/16-9/640</image>
-  </programme>
-  <programme start="20261205085000 +0000" stop="20261205092000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d2f227e5-668a-4fa1-9698-59620eedcdd4/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/d2f227e5-668a-4fa1-9698-59620eedcdd4/16-9/640</image>
-  </programme>
-  <programme start="20261205092000 +0000" stop="20261205095000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/adfcf978-2ae5-40eb-bb5c-1732d8dd24a8/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/adfcf978-2ae5-40eb-bb5c-1732d8dd24a8/16-9/640</image>
-  </programme>
-  <programme start="20261205095000 +0000" stop="20261205102000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/97d8b061-a09a-4eec-9284-0ed40dfd4280/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/97d8b061-a09a-4eec-9284-0ed40dfd4280/16-9/640</image>
-  </programme>
-  <programme start="20261205102000 +0000" stop="20261205105000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b2e2d6d9-31b4-4a81-bb3e-2341b1c85416/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/b2e2d6d9-31b4-4a81-bb3e-2341b1c85416/16-9/640</image>
-  </programme>
-  <programme start="20261205105000 +0000" stop="20261205110000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">This is BBC Parliament HD</title>
-    <desc lang="en">This is BBC Parliament HD</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/879f7e7f-eea7-4b8f-8d80-29905ed04537/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/879f7e7f-eea7-4b8f-8d80-29905ed04537/16-9/640</image>
-  </programme>
-  <programme start="20261205110000 +0000" stop="20261205113500 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261205110500 +0000" stop="20261205115500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Prime Minister's Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 2 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/52a6701e-bda3-47a2-8207-9ee96c1a964f/16-9/640" />
@@ -28573,7 +28525,7 @@
     <episode-num system="onscreen">S01E35</episode-num>
     <image>https://images.metadata.sky.com/pd-image/52a6701e-bda3-47a2-8207-9ee96c1a964f/16-9/640</image>
   </programme>
-  <programme start="20261205113500 +0000" stop="20261205120500 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261205115500 +0000" stop="20261205123000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Scottish First Minister's Questions</title>
     <desc lang="en">Questions in the Scottish Parliament from backbench MSPs to John Swinney, the first minister, on Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cd39cb5d-2eeb-460d-9d04-8d0a77ec7ab0/16-9/640" />
@@ -28581,7 +28533,7 @@
     <episode-num system="onscreen">S01E48</episode-num>
     <image>https://images.metadata.sky.com/pd-image/cd39cb5d-2eeb-460d-9d04-8d0a77ec7ab0/16-9/640</image>
   </programme>
-  <programme start="20261205120500 +0000" stop="20261205123500 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261205123000 +0000" stop="20261205130500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Scottish First Minister's Questions</title>
     <desc lang="en">Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 3 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/02aaf5be-32e4-4411-b7da-8104fcc385f2/16-9/640" />
@@ -28589,7 +28541,7 @@
     <episode-num system="onscreen">S01E49</episode-num>
     <image>https://images.metadata.sky.com/pd-image/02aaf5be-32e4-4411-b7da-8104fcc385f2/16-9/640</image>
   </programme>
-  <programme start="20261205123500 +0000" stop="20261205133500 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261205130500 +0000" stop="20261205140500 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Welsh First Minister's Questions</title>
     <desc lang="en">Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 1 December. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/60ad53ec-18f0-4d97-b4dc-6fdcd18b819c/16-9/640" />
@@ -28597,7 +28549,7 @@
     <episode-num system="onscreen">S01E31</episode-num>
     <image>https://images.metadata.sky.com/pd-image/60ad53ec-18f0-4d97-b4dc-6fdcd18b819c/16-9/640</image>
   </programme>
-  <programme start="20261205133500 +0000" stop="20261205142000 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261205140500 +0000" stop="20261205145000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Northern Ireland Assembly - Education Questions</title>
     <desc lang="en">Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November. [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640" />
@@ -28605,55 +28557,47 @@
     <episode-num system="onscreen">S01E236</episode-num>
     <image>https://images.metadata.sky.com/pd-image/f3fe0822-23bf-422e-9a3f-93e56d3be7ce/16-9/640</image>
   </programme>
-  <programme start="20261205142000 +0000" stop="20261205150500 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">House of Commons</title>
-    <desc lang="en">Coverage of a statement in the House of Commons. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/657265ea-aecd-4193-b797-a92050662281/16-9/640" />
-    <episode-num system="xmltv_ns">0.672.0/1</episode-num>
-    <episode-num system="onscreen">S01E673</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/657265ea-aecd-4193-b797-a92050662281/16-9/640</image>
+  <programme start="20261205145000 +0000" stop="20261205161000 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">School Curriculum Statement</title>
+    <desc lang="en">Coverage of the statement on curriculum and assessment reform with new vocational GCSEs. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d1015354-a004-4e4a-9e66-0b5a84dd6c80/16-9/640" />
+    <episode-num system="xmltv_ns">0.659.0/1</episode-num>
+    <episode-num system="onscreen">S01E660</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/d1015354-a004-4e4a-9e66-0b5a84dd6c80/16-9/640</image>
   </programme>
-  <programme start="20261205150500 +0000" stop="20261205155000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">House of Lords</title>
-    <desc lang="en">Coverage of a debate in the House of Lords. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3a083c34-90cc-4ce6-a5c2-ba464bb083ad/16-9/640" />
-    <episode-num system="xmltv_ns">0.835.0/1</episode-num>
-    <episode-num system="onscreen">S01E836</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/3a083c34-90cc-4ce6-a5c2-ba464bb083ad/16-9/640</image>
+  <programme start="20261205161000 +0000" stop="20261205174500 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">Scottish Parliament - Scottish Budget 2027/28</title>
+    <desc lang="en">The statement in the Scottish Parliament on the Scottish Budget, from Thursday 3 December. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6becf1c6-fab9-4025-95f2-fec531b56dc0/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/6becf1c6-fab9-4025-95f2-fec531b56dc0/16-9/640</image>
   </programme>
-  <programme start="20261205155000 +0000" stop="20261205163500 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">Scottish Parliament</title>
-    <desc lang="en">Coverage of a statement in the Scottish Parliament. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4f79ba3b-c1ff-4a1c-85dd-d1765a2ebacb/16-9/640" />
-    <episode-num system="xmltv_ns">0.207.0/1</episode-num>
-    <episode-num system="onscreen">S01E208</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/4f79ba3b-c1ff-4a1c-85dd-d1765a2ebacb/16-9/640</image>
+  <programme start="20261205174500 +0000" stop="20261205180000 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">Ten Minute Rule Bill - Water Firm Regulation</title>
+    <desc lang="en">The introduction of a bill on the regulation of water companies, on Wednesday 2 December. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a113bfc6-4762-4692-9dd6-2bc7c2ee9171/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/a113bfc6-4762-4692-9dd6-2bc7c2ee9171/16-9/640</image>
   </programme>
-  <programme start="20261205163500 +0000" stop="20261205171500 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">Senedd Cymru - Welsh Parliament</title>
-    <desc lang="en">Coverage of a debate in the Welsh Parliament. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3cf27942-33a1-47a5-83b0-354c2f528873/16-9/640" />
-    <episode-num system="xmltv_ns">0.137.0/1</episode-num>
-    <episode-num system="onscreen">S01E138</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/3cf27942-33a1-47a5-83b0-354c2f528873/16-9/640</image>
+  <programme start="20261205180000 +0000" stop="20261205195000 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">Public Accounts Committee on the BBC</title>
+    <desc lang="en">Coverage of the Public Accounts select committee session on the BBC efficiency and transformation programme, from Monday 30 November. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6b44a099-f434-4b58-b58e-29a8d217a6c1/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/6b44a099-f434-4b58-b58e-29a8d217a6c1/16-9/640</image>
   </programme>
-  <programme start="20261205171500 +0000" stop="20261205180000 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">Northern Ireland Assembly</title>
-    <desc lang="en">Coverage of a statement in the Northern Ireland Assembly. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/34a7d9fc-b728-48da-a615-0cd822ed0bb8/16-9/640" />
-    <episode-num system="xmltv_ns">0.237.0/1</episode-num>
-    <episode-num system="onscreen">S01E238</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/34a7d9fc-b728-48da-a615-0cd822ed0bb8/16-9/640</image>
+  <programme start="20261205195000 +0000" stop="20261205212000 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">Welsh Affairs Committee with the Secretary of State</title>
+    <desc lang="en">Coverage of the Welsh Affairs select committee session on the work of the Wales Office, from Wednesday 2 December. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e984e128-cb0b-4ca5-a3f1-74a75e2762c0/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/e984e128-cb0b-4ca5-a3f1-74a75e2762c0/16-9/640</image>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205235500 +0000" channel="BBCParliament.uk@HD">
-    <title lang="en">Select Committees</title>
-    <desc lang="en">Recorded coverage of select committee proceedings. [S] [HD]</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5384d3a3-4487-4c40-81ca-8d012dcefbfb/16-9/640" />
-    <episode-num system="xmltv_ns">0.251.0/1</episode-num>
-    <episode-num system="onscreen">S01E252</episode-num>
-    <image>https://images.metadata.sky.com/pd-image/5384d3a3-4487-4c40-81ca-8d012dcefbfb/16-9/640</image>
+  <programme start="20261205212000 +0000" stop="20261205231500 +0000" channel="BBCParliament.uk@HD">
+    <title lang="en">Defence Committee on UK Defence in the Gulf</title>
+    <desc lang="en">Coverage of the Defence select committee session on UK defence in the Gulf, on Tuesday 1 December. [S] [HD]</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e93f0f28-1f1a-453b-a595-95701d9c6b1c/16-9/640" />
+    <episode-num system="xmltv_ns">0.248.0/1</episode-num>
+    <episode-num system="onscreen">S01E249</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/e93f0f28-1f1a-453b-a595-95701d9c6b1c/16-9/640</image>
   </programme>
-  <programme start="20261205235500 +0000" stop="20261206003000 +0000" channel="BBCParliament.uk@HD">
+  <programme start="20261205231500 +0000" stop="20261206000000 +0000" channel="BBCParliament.uk@HD">
     <title lang="en">Prime Minister's Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 2 December. [S,SL] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/52a6701e-bda3-47a2-8207-9ee96c1a964f/16-9/640" />
@@ -29215,7 +29159,7 @@
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="BBCR1.uk@SD">
     <title lang="en">Radio 1's Soundsystem Party with Jeremiah Asiamah</title>
-    <desc lang="en">Jerry has the biggest party tracks for your Saturday night!</desc>
+    <desc lang="en">Jerry mixes your selections in Rapid Requests!</desc>
   </programme>
   <programme start="20261205210000 +0000" stop="20261205223000 +0000" channel="BBCR1.uk@SD">
     <title lang="en">Radio 1's Rap Show with Kenny Allstar</title>
@@ -29310,11 +29254,11 @@
   </programme>
   <programme start="20261204230000 +0000" stop="20261205003000 +0000" channel="BBCR1X.uk@SD">
     <title lang="en">1Xtra's Friday Night Party with Izzy Bossy</title>
-    <desc lang="en">Izzy Bossy runs the riddims to keep your party rolling.</desc>
+    <desc lang="en">Kick-start your weekend with the ultimate Friday night soundtrack! Dancehall riddims, high-energy Afrobeats, heavy club tunes and an iconic throwback tribute.</desc>
   </programme>
   <programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="BBCR1X.uk@SD">
     <title lang="en">1Xtra's Friday Night Party with...</title>
-    <desc lang="en">...Izzy Bossy - The Bossy Mix. Izzy goes in the mix!</desc>
+    <desc lang="en">...Izzy Bossy - The Bossy Mix. A fast-paced mix of heavy tunes with attitude as you go about your day. Whether you're stuck in traffic or taking a calm drive, radio Izzy is your soundtrack!</desc>
   </programme>
   <programme start="20261205010000 +0000" stop="20261205023000 +0000" channel="BBCR1X.uk@SD">
     <title lang="en">1Xtra's Rave Show with Jeremiah Asiamah</title>
@@ -29453,7 +29397,7 @@
   </programme>
   <programme start="20261205100000 +0000" stop="20261205130000 +0000" channel="BBCR2.uk@SD">
     <title lang="en">Romesh Ranganathan</title>
-    <desc lang="en">Romesh brings the laughs, soundtracked by great music. As well as chatting to brilliant guests, he's sharing your hilarious stories, so you can start your Saturday with a smile!</desc>
+    <desc lang="en">Comedian Stewart Lee joins Romesh live in the studio to chat about his book Pea Green Boat.</desc>
   </programme>
   <programme start="20261205130000 +0000" stop="20261205150000 +0000" channel="BBCR2.uk@SD">
     <title lang="en">Mark Goodier</title>
@@ -29469,7 +29413,7 @@
   </programme>
   <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="BBCR2.uk@SD">
     <title lang="en">Sounds of the 90s with Fearne Cotton</title>
-    <desc lang="en">In this special edition of Sounds of the 90s, Fearne goes head-to-head with 90s icon Peter Andre to pick the best tunes from the decade, with a mystery judge picking the winner...</desc>
+    <desc lang="en">In this special edition of Sounds of the 90s, Fearne goes head-to-head with 90s icon Peter Andre to pick the best tunes from the decade, with a mystery judge picking the winner.</desc>
   </programme>
   <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="BBCR2.uk@SD">
     <title lang="en">Dance Sounds of the 90s with Vernon Kay</title>
@@ -29615,7 +29559,7 @@
   </programme>
   <programme start="20261204060000 +0000" stop="20261204090000 +0000" channel="BBCR4.uk@SD">
     <title lang="en">Today</title>
-    <desc lang="en">News and current affairs, including Sports Desk, Weather and Thought for the Day.</desc>
+    <desc lang="en">The BBC Director-General says there is a 'a moment of real jeopardy' for the UK media.</desc>
   </programme>
   <programme start="20261204090000 +0000" stop="20261204100000 +0000" channel="BBCR4.uk@SD">
     <title lang="en">Desert Island Discs</title>
@@ -29787,7 +29731,7 @@
   </programme>
   <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="BBCR4.uk@SD">
     <title lang="en">From Our Own Correspondent</title>
-    <desc lang="en">Insight and analysis from BBC correspondents around the world.</desc>
+    <desc lang="en">The former president of the Philippines Rodrigo Duterte is on trial in The Hague for his brutal crackdown on drugs, in which thousands of people were killed by police.</desc>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="BBCR4.uk@SD">
     <title lang="en">Money Box</title>
@@ -30913,7 +30857,7 @@
   </programme>
   <programme start="20261204080000 +0000" stop="20261204090000 +0000" channel="BBCRFoyle.uk@SD">
     <title lang="en">North West Today</title>
-    <desc lang="en">An essential roundup of local news, sport and weather across the north west of Northern Ireland.</desc>
+    <desc lang="en">A security alert in the Cashelmore Park area of Derry causes disruption, as residents are evacuated from their homes overnight. We speak to some of those affected.</desc>
   </programme>
   <programme start="20261204090000 +0000" stop="20261204103000 +0000" channel="BBCRFoyle.uk@SD">
     <title lang="en">The Nolan Show</title>
@@ -30925,7 +30869,7 @@
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="BBCRFoyle.uk@SD">
     <title lang="en">The Mystery Mix Tape with Vinny &amp; Cate</title>
-    <desc lang="en">It was the year the Spice Girls were born, and only 16% of households had a mobile phone... But what was the year?</desc>
+    <desc lang="en">Top Gun dominated the Box Office, Maddona and Whitney Houston dominated the charts, and Eastenders made its television debut. But what was the year?</desc>
   </programme>
   <programme start="20261204120000 +0000" stop="20261204120300 +0000" channel="BBCRFoyle.uk@SD">
     <title lang="en">Radio Foyle News</title>
@@ -31033,7 +30977,7 @@
   </programme>
   <programme start="20261205100300 +0000" stop="20261205110000 +0000" channel="BBCRFoyle.uk@SD">
     <title lang="en">Consumer Fight Back</title>
-    <desc lang="en">The Consumer Fight Back team gets the answers, rights the wrongs and makes things better for consumers everywhere.</desc>
+    <desc lang="en">One listener bought a vehicle from a private seller. Four weeks later, the vehicle developed a serious steering fault that left it undriveable and found out it was under recall...</desc>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205110300 +0000" channel="BBCRFoyle.uk@SD">
     <title lang="en">BBC News NI update</title>
@@ -31199,7 +31143,7 @@
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="BBCRUlster.uk@SD">
     <title lang="en">The Mystery Mix Tape with Vinny &amp; Cate</title>
-    <desc lang="en">It was the year the Spice Girls were born, and only 16% of households had a mobile phone... But what was the year?</desc>
+    <desc lang="en">Top Gun dominated the Box Office, Maddona and Whitney Houston dominated the charts, and Eastenders made its television debut. But what was the year?</desc>
   </programme>
   <programme start="20261204120000 +0000" stop="20261204120300 +0000" channel="BBCRUlster.uk@SD">
     <title lang="en">BBC News NI update</title>
@@ -31299,7 +31243,7 @@
   </programme>
   <programme start="20261205100300 +0000" stop="20261205110000 +0000" channel="BBCRUlster.uk@SD">
     <title lang="en">Consumer Fight Back</title>
-    <desc lang="en">The Consumer Fight Back team gets the answers, rights the wrongs and makes things better for consumers everywhere.</desc>
+    <desc lang="en">One listener bought a vehicle from a private seller. Four weeks later, the vehicle developed a serious steering fault that left it undriveable and found out it was under recall...</desc>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205110300 +0000" channel="BBCRUlster.uk@SD">
     <title lang="en">BBC News NI update</title>
@@ -31816,6 +31760,12 @@
   <programme start="20261205040000 +0000" stop="20261205053000 +0000" channel="BBCThree.uk@HD">
     <title lang="en">This is BBC Three</title>
     <desc lang="en">Programmes start at 7.00pm. [HD]</desc>
+  </programme>
+  <programme start="20261205053000 +0000" stop="20261205113000 +0000" channel="BBCThree.uk@HD">
+    <title lang="en">..programmes start at 7.00pm</title>
+  </programme>
+  <programme start="20261205053000 +0000" stop="20261205113000 +0000" channel="BBCThree.uk@HD">
+    <title lang="en">..programmes start at 7.00pm</title>
   </programme>
   <programme start="20261205113000 +0000" stop="20261205173000 +0000" channel="BBCThree.uk@HD">
     <title lang="en">..programmes start at 7.00pm</title>
@@ -33588,11 +33538,11 @@
     <title lang="en">Eva Longoria: Searching for France</title>
     <desc lang="en">Founded by the ancient Celts, Brittany has a rugged, wild character and some fresh seafood.</desc>
   </programme>
-  <programme start="20261205034500 +0000" stop="20261205063500 +0000" channel="BBCTwoNationalEnglandForScotland.uk@ScotlandHD">
+  <programme start="20261205034500 +0000" stop="20261205041500 +0000" channel="BBCTwoNationalEnglandForScotland.uk@ScotlandHD">
     <title lang="en">This Is BBC TWO</title>
     <desc lang="en">Preview of upcoming programmes from BBC Two.</desc>
   </programme>
-  <programme start="20261205034500 +0000" stop="20261205041500 +0000" channel="BBCTwoNationalEnglandForScotland.uk@ScotlandHD">
+  <programme start="20261205034500 +0000" stop="20261205063500 +0000" channel="BBCTwoNationalEnglandForScotland.uk@ScotlandHD">
     <title lang="en">This Is BBC TWO</title>
     <desc lang="en">Preview of upcoming programmes from BBC Two.</desc>
   </programme>
@@ -33795,11 +33745,11 @@
     <title lang="en">Eva Longoria: Searching for France</title>
     <desc lang="en">Founded by the ancient Celts, Brittany has a rugged, wild character and some fresh seafood.</desc>
   </programme>
-  <programme start="20261205034500 +0000" stop="20261205063500 +0000" channel="BBCTwoNIreland.uk@SD">
+  <programme start="20261205034500 +0000" stop="20261205041500 +0000" channel="BBCTwoNIreland.uk@SD">
     <title lang="en">This Is BBC TWO</title>
     <desc lang="en">Preview of upcoming programmes from BBC Two.</desc>
   </programme>
-  <programme start="20261205034500 +0000" stop="20261205041500 +0000" channel="BBCTwoNIreland.uk@SD">
+  <programme start="20261205034500 +0000" stop="20261205063500 +0000" channel="BBCTwoNIreland.uk@SD">
     <title lang="en">This Is BBC TWO</title>
     <desc lang="en">Preview of upcoming programmes from BBC Two.</desc>
   </programme>
@@ -34821,10 +34771,10 @@
     <title lang="en">Stunde des Höchsten</title>
     <desc lang="en">BIBELTV: CHRISTLICH MEISTGESEHEN LEBENSVERÄNDERND Die 'Stunde des Höchsten' ist ein Fernsehgottesdienst, der wöchentlich von den Zieglerschen produziert wird. Er wird in der Kapelle auf dem Höchsten aufgezeichnet, 800 Meter oberhalb des Bodensees.</desc>
   </programme>
-  <programme start="20261205054500 +0000" stop="20261205061000 +0000" channel="BibelTV.uk@SD">
+  <programme start="20261205054500 +0000" stop="20261205061500 +0000" channel="BibelTV.uk@SD">
     <title lang="en">Frei sein mit Wilkin van de Kamp</title>
   </programme>
-  <programme start="20261205054500 +0000" stop="20261205061500 +0000" channel="BibelTV.uk@SD">
+  <programme start="20261205054500 +0000" stop="20261205061000 +0000" channel="BibelTV.uk@SD">
     <title lang="en">Frei sein mit Wilkin van de Kamp</title>
   </programme>
   <programme start="20261205061000 +0000" stop="20261205065500 +0000" channel="BibelTV.uk@SD">
@@ -38052,10 +38002,10 @@
   <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="CanalExtremadura.uk@SD">
     <title lang="en">Programa a determinar</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="CanalExtremadura.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="CanalExtremadura.uk@SD">
     <title lang="en">Programa a determinar</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="CanalExtremadura.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="CanalExtremadura.uk@SD">
     <title lang="en">Programa a determinar</title>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205130000 +0000" channel="CanalExtremadura.uk@SD">
@@ -41278,7 +41228,7 @@
   </programme>
   <programme start="20261204185000 +0000" stop="20261204185800 +0000" channel="CBeebies.uk@HD">
     <title lang="en">New: CBeebies Bedtime Stories</title>
-    <desc lang="en">04/12/2026. A different story read each night just before bedtime. [S] [HD]</desc>
+    <desc lang="en">Andy Day - The Pirates Are Coming. Join Andy Day as Long John Silver as he goes on a pirate adventure with a twist you won't see coming! [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cb41d29a-640a-4526-9360-5857bce78128/16-9/640" />
     <episode-num system="xmltv_ns">0.17.0/1</episode-num>
     <episode-num system="onscreen">S01E18</episode-num>
@@ -47223,11 +47173,11 @@
     <title lang="en">Four in a Bed</title>
     <desc lang="en">It's the final day of the competition and the bed and breakfast owners meet for the last time. Accusations fly, scores are settled, the payments are revealed, and the winner is announced.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="Channel4North.uk@NorthSD">
+  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Channel4North.uk@NorthSD">
     <title lang="en">George Clarke's Amazing Spaces</title>
     <desc lang="en">George Clarke meets a master craftsman saving a Victorian circus wagon, and discovers a small hotel that's disguised as a tree and a camping pod that looks like a giant conker.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Channel4North.uk@NorthSD">
+  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="Channel4North.uk@NorthSD">
     <title lang="en">George Clarke's Amazing Spaces</title>
     <desc lang="en">George Clarke meets a master craftsman saving a Victorian circus wagon, and discovers a small hotel that's disguised as a tree and a camping pod that looks like a giant conker.</desc>
   </programme>
@@ -47502,11 +47452,11 @@
     <title lang="en">Four in a Bed</title>
     <desc lang="en">It's the final day of the competition and the bed and breakfast owners meet for the last time. Accusations fly, scores are settled, the payments are revealed, and the winner is announced.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="Channel4Scotland.uk@ScotlandSD">
+  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Channel4Scotland.uk@ScotlandSD">
     <title lang="en">George Clarke's Amazing Spaces</title>
     <desc lang="en">George Clarke meets a master craftsman saving a Victorian circus wagon, and discovers a small hotel that's disguised as a tree and a camping pod that looks like a giant conker.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Channel4Scotland.uk@ScotlandSD">
+  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="Channel4Scotland.uk@ScotlandSD">
     <title lang="en">George Clarke's Amazing Spaces</title>
     <desc lang="en">George Clarke meets a master craftsman saving a Victorian circus wagon, and discovers a small hotel that's disguised as a tree and a camping pod that looks like a giant conker.</desc>
   </programme>
@@ -47808,11 +47758,11 @@
     <title lang="en">Four in a Bed</title>
     <desc lang="en">It's the final day of the competition and the bed and breakfast owners meet for the last time. Accusations fly, scores are settled, the payments are revealed, and the winner is announced.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="Channel4Midlands.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Channel4Midlands.uk@SD">
     <title lang="en">George Clarke's Amazing Spaces</title>
     <desc lang="en">George Clarke meets a master craftsman saving a Victorian circus wagon, and discovers a small hotel that's disguised as a tree and a camping pod that looks like a giant conker.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Channel4Midlands.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="Channel4Midlands.uk@SD">
     <title lang="en">George Clarke's Amazing Spaces</title>
     <desc lang="en">George Clarke meets a master craftsman saving a Victorian circus wagon, and discovers a small hotel that's disguised as a tree and a camping pod that looks like a giant conker.</desc>
   </programme>
@@ -48087,11 +48037,11 @@
     <title lang="en">Four in a Bed</title>
     <desc lang="en">It's the final day of the competition and the bed and breakfast owners meet for the last time. Accusations fly, scores are settled, the payments are revealed, and the winner is announced.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="Channel4SouthEast.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Channel4SouthEast.uk@SD">
     <title lang="en">George Clarke's Amazing Spaces</title>
     <desc lang="en">George Clarke meets a master craftsman saving a Victorian circus wagon, and discovers a small hotel that's disguised as a tree and a camping pod that looks like a giant conker.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Channel4SouthEast.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205060500 +0000" channel="Channel4SouthEast.uk@SD">
     <title lang="en">George Clarke's Amazing Spaces</title>
     <desc lang="en">George Clarke meets a master craftsman saving a Victorian circus wagon, and discovers a small hotel that's disguised as a tree and a camping pod that looks like a giant conker.</desc>
   </programme>
@@ -52183,7 +52133,7 @@
     <episode-num system="onscreen">S01E14</episode-num>
     <image>https://images.metadata.sky.com/pd-image/982e47d5-05e8-4be8-95e9-619d9db01590/16-9/640</image>
   </programme>
-  <programme start="20261204080500 +0000" stop="20261204084500 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261204080500 +0000" stop="20261204084400 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Tuu Juliet Jatt Di</title>
     <desc lang="en">Another portrayal of the same heartfelt love journey, highlighting charm, humor, and the small emotional conflicts that slowly build into meaningful relationships.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7a015706-1897-4fba-babf-ef6b708db588/16-9/640" />
@@ -52191,7 +52141,7 @@
     <episode-num system="onscreen">S01E382</episode-num>
     <image>https://images.metadata.sky.com/pd-image/7a015706-1897-4fba-babf-ef6b708db588/16-9/640</image>
   </programme>
-  <programme start="20261204084500 +0000" stop="20261204091500 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261204084400 +0000" stop="20261204091500 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Mannat 2: Har Khushi Paane Ki</title>
     <desc lang="en">Gifted chef Mannat strives for success, unaware her ruthless boss, Aishwarya, is her estranged birth mother, creating a complex and emotional workplace dynamic.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cae6dedf-d6ea-4c29-b7ef-edb77eb4f9da/16-9/640" />
@@ -52303,7 +52253,7 @@
     <episode-num system="onscreen">S01E383</episode-num>
     <image>https://images.metadata.sky.com/pd-image/b0a6a649-cd35-43fc-9124-40a48ec48189/16-9/640</image>
   </programme>
-  <programme start="20261204180000 +0000" stop="20261204184000 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261204180000 +0000" stop="20261204183800 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Mahadev &amp; Sons</title>
     <desc lang="en">Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d0422a04-8827-4652-9632-2834cf7231ee/16-9/640" />
@@ -52311,7 +52261,7 @@
     <episode-num system="onscreen">S01E260</episode-num>
     <image>https://images.metadata.sky.com/pd-image/d0422a04-8827-4652-9632-2834cf7231ee/16-9/640</image>
   </programme>
-  <programme start="20261204184000 +0000" stop="20261204191000 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261204183800 +0000" stop="20261204191000 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Dr. Aarambhi</title>
     <desc lang="en">Once an AIPMT topper, Aarambhi's life is now weighed down by marital duties, but deep within her lies a long-lost dream. Will she get a second chance?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/faa66078-710a-4050-9d5b-b36fc9c00315/16-9/640" />
@@ -52375,7 +52325,7 @@
     <episode-num system="onscreen">S01E260</episode-num>
     <image>https://images.metadata.sky.com/pd-image/d0422a04-8827-4652-9632-2834cf7231ee/16-9/640</image>
   </programme>
-  <programme start="20261205011000 +0000" stop="20261205014000 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261205011000 +0000" stop="20261205014200 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Bareilly Ki Bacchan</title>
     <desc lang="en">Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d8849cb5-854f-445c-88f4-126925805b60/16-9/640" />
@@ -52383,7 +52333,7 @@
     <episode-num system="onscreen">S01E151</episode-num>
     <image>https://images.metadata.sky.com/pd-image/d8849cb5-854f-445c-88f4-126925805b60/16-9/640</image>
   </programme>
-  <programme start="20261205014000 +0000" stop="20261205021500 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261205014200 +0000" stop="20261205021500 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Queen</title>
     <desc lang="en">Neeti's life takes a dramatic turn after heartbreak and a traumatic incident. Entering a powerful political family, she faces hidden challenges, complex relationships, and a fight to rebuild her life.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9ad74a5d-adc3-472c-ba1a-13faa5b6edd3/16-9/640" />
@@ -52542,10 +52492,12 @@
   <programme start="20261205143000 +0000" stop="20261205161500 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Bigg Boss S20</title>
     <desc lang="en">Bigg Boss 20 introduces the unique 'Old vs New' and 'Two Lives' themes, as fresh contestants and familiar faces face twists, advantages and intense drama.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/42db4191-11fc-4487-9b6c-a6debcd9fe9c/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/42db4191-11fc-4487-9b6c-a6debcd9fe9c/16-9/640</image>
+    <icon src="https://images.metadata.sky.com/pd-image/fb40650e-8482-4ec9-9367-d4c9fc8f12d8/16-9/640" />
+    <episode-num system="xmltv_ns">19.89.0/1</episode-num>
+    <episode-num system="onscreen">S20E90</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/fb40650e-8482-4ec9-9367-d4c9fc8f12d8/16-9/640</image>
   </programme>
-  <programme start="20261205161500 +0000" stop="20261205164500 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261205161500 +0000" stop="20261205165000 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Queen</title>
     <desc lang="en">Neeti's life takes a dramatic turn after heartbreak and a traumatic incident. Entering a powerful political family, she faces hidden challenges, complex relationships, and a fight to rebuild her life.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/982e47d5-05e8-4be8-95e9-619d9db01590/16-9/640" />
@@ -52553,19 +52505,13 @@
     <episode-num system="onscreen">S01E14</episode-num>
     <image>https://images.metadata.sky.com/pd-image/982e47d5-05e8-4be8-95e9-619d9db01590/16-9/640</image>
   </programme>
-  <programme start="20261205164500 +0000" stop="20261205172000 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261205165000 +0000" stop="20261205172500 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Bareilly Ki Bacchan</title>
     <desc lang="en">Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/708c1319-62d8-484b-9cb5-ca5ebd175e0f/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/708c1319-62d8-484b-9cb5-ca5ebd175e0f/16-9/640</image>
   </programme>
-  <programme start="20261205172000 +0000" stop="20261205175500 +0000" channel="ColorsMENA.in@HD">
-    <title lang="en">Dr. Aarambhi</title>
-    <desc lang="en">Once an AIPMT topper, Aarambhi's life is now weighed down by marital duties, but deep within her lies a long-lost dream. Will she get a second chance?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ed437898-322c-46b0-b4be-26bc3366f9bc/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/ed437898-322c-46b0-b4be-26bc3366f9bc/16-9/640</image>
-  </programme>
-  <programme start="20261205175500 +0000" stop="20261205183000 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261205172500 +0000" stop="20261205180000 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Tuu Juliet Jatt Di</title>
     <desc lang="en">Another portrayal of the same heartfelt love journey, highlighting charm, humor, and the small emotional conflicts that slowly build into meaningful relationships.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fbc8fbbb-14fb-4a6d-b5d7-2867754c1b2e/16-9/640" />
@@ -52573,7 +52519,7 @@
     <episode-num system="onscreen">S01E384</episode-num>
     <image>https://images.metadata.sky.com/pd-image/fbc8fbbb-14fb-4a6d-b5d7-2867754c1b2e/16-9/640</image>
   </programme>
-  <programme start="20261205183000 +0000" stop="20261205193000 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Dhai Chaal</title>
     <desc lang="en">College student Mayur navigates a ruthless political world where dreams, relationships and loyalties are tested, and every alliance comes at a price.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/040890ee-2089-452c-ab84-347f4e795122/16-9/640" />
@@ -52581,7 +52527,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <image>https://images.metadata.sky.com/pd-image/040890ee-2089-452c-ab84-347f4e795122/16-9/640</image>
   </programme>
-  <programme start="20261205193000 +0000" stop="20261205210000 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261205190000 +0000" stop="20261205205800 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Dhamaal With Pati Patni Aur Panga S2</title>
     <desc lang="en">Chhoti Nok-Jhok, Bade Pange! beloyed Celebrity couples take on unconventional challenges that put their bond to the test whilst sparking a laughter ride.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3fdd7c06-65da-4447-b7e0-efc9bc1ea0f9/16-9/640" />
@@ -52589,7 +52535,7 @@
     <episode-num system="onscreen">S02E17</episode-num>
     <image>https://images.metadata.sky.com/pd-image/3fdd7c06-65da-4447-b7e0-efc9bc1ea0f9/16-9/640</image>
   </programme>
-  <programme start="20261205210000 +0000" stop="20261205213000 +0000" channel="ColorsMENA.in@HD">
+  <programme start="20261205205800 +0000" stop="20261205213000 +0000" channel="ColorsMENA.in@HD">
     <title lang="en">Mannat 2: Har Khushi Paane Ki</title>
     <desc lang="en">Gifted chef Mannat strives for success, unaware her ruthless boss, Aishwarya, is her estranged birth mother, creating a complex and emotional workplace dynamic.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a88ff84d-105f-4e69-8fb8-094f541bc93d/16-9/640" />
@@ -59026,10 +58972,10 @@
   <programme start="20261204230000 +0000" stop="20261205030000 +0000" channel="CTC.uk@SD">
     <title lang="en">Programma STS</title>
   </programme>
-  <programme start="20261205030000 +0000" stop="20261205070000 +0000" channel="CTC.uk@SD">
+  <programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="CTC.uk@SD">
     <title lang="en">Programma STS</title>
   </programme>
-  <programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="CTC.uk@SD">
+  <programme start="20261205030000 +0000" stop="20261205070000 +0000" channel="CTC.uk@SD">
     <title lang="en">Programma STS</title>
   </programme>
   <programme start="20261205070000 +0000" stop="20261205110000 +0000" channel="CTC.uk@SD">
@@ -59071,10 +59017,10 @@
   <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="CubavisiNInternacional.uk@SD">
     <title lang="en">Cubavisión Internacional</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="CubavisiNInternacional.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="CubavisiNInternacional.uk@SD">
     <title lang="en">Cubavisión Internacional</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="CubavisiNInternacional.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="CubavisiNInternacional.uk@SD">
     <title lang="en">Cubavisión Internacional</title>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205130000 +0000" channel="CubavisiNInternacional.uk@SD">
@@ -61251,11 +61197,11 @@
     <title lang="en">Deal or No Deal</title>
     <desc lang="en">A New Jersey funeral director tries his luck at becoming a millionaire.</desc>
   </programme>
-  <programme start="20261205052200 +0000" stop="20261205065600 +0000" channel="DealOrNoDeal.uk@SD">
+  <programme start="20261205052200 +0000" stop="20261205055200 +0000" channel="DealOrNoDeal.uk@SD">
     <title lang="en">Deal or No Deal</title>
     <desc lang="en">Contents of some cases are revealed to viewers before the players; actress Megan Hilty is scheduled to appear.</desc>
   </programme>
-  <programme start="20261205052200 +0000" stop="20261205055200 +0000" channel="DealOrNoDeal.uk@SD">
+  <programme start="20261205052200 +0000" stop="20261205065600 +0000" channel="DealOrNoDeal.uk@SD">
     <title lang="en">Deal or No Deal</title>
     <desc lang="en">Contents of some cases are revealed to viewers before the players; actress Megan Hilty is scheduled to appear.</desc>
   </programme>
@@ -68925,10 +68871,10 @@
     <title lang="en">Asphalt-Cowboys</title>
     <desc lang="en">Normalerweise lädt Thorsten Eckert bis zu 18 Meter lange Baumstämme auf seinen Lastkraftwagen. Aber in dieser Folge bekommt es der Asphalt Cowboy mit ofenfertigem Brennholz zu tun. Für den Transport der Säcke ist sein Fahrzeug nur bedingt geeignet.</desc>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205075000 +0000" channel="DMAXAustria.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="DMAXAustria.uk@SD">
     <title lang="en">Infomercial</title>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="DMAXAustria.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205075000 +0000" channel="DMAXAustria.uk@SD">
     <title lang="en">Infomercial</title>
   </programme>
   <programme start="20261205075000 +0000" stop="20261205085000 +0000" channel="DMAXAustria.uk@SD">
@@ -74848,10 +74794,10 @@
     <title lang="en">Folx Nachtisch</title>
     <desc lang="en">Die Sendung präsentiert die besten und beliebtesten Musikvideos des Schlagersenders.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205064500 +0000" channel="FolxTV.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="FolxTV.uk@HD">
     <title lang="en">Frühstart</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="FolxTV.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205064500 +0000" channel="FolxTV.uk@HD">
     <title lang="en">Frühstart</title>
   </programme>
   <programme start="20261205064500 +0000" stop="20261205071500 +0000" channel="FolxTV.uk@HD">
@@ -79402,10 +79348,10 @@
   <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="FreenetShopping.uk@SD">
     <title lang="en">Freenet Shopping</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="FreenetShopping.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="FreenetShopping.uk@SD">
     <title lang="en">Freenet Shopping</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="FreenetShopping.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="FreenetShopping.uk@SD">
     <title lang="en">Freenet Shopping</title>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205130000 +0000" channel="FreenetShopping.uk@SD">
@@ -79521,11 +79467,11 @@
     <title lang="en">Libro de familia</title>
     <desc lang="en">Retrato de tres familias galegas que pertencen a distintos estratos sociais e residen en Santalla: os Cabana, labradores e propietarios dun ultramarinos, conviven cos Lamela, saga de caciques que ten contas pendentes cos Freire.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205080000 +0000" channel="GaliciaTVEuropa.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="GaliciaTVEuropa.uk@SD">
     <title lang="en">Libro de familia</title>
     <desc lang="en">Retrato de tres familias galegas que pertencen a distintos estratos sociais e residen en Santalla: os Cabana, labradores e propietarios dun ultramarinos, conviven cos Lamela, saga de caciques que ten contas pendentes cos Freire.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="GaliciaTVEuropa.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205080000 +0000" channel="GaliciaTVEuropa.uk@SD">
     <title lang="en">Libro de familia</title>
     <desc lang="en">Retrato de tres familias galegas que pertencen a distintos estratos sociais e residen en Santalla: os Cabana, labradores e propietarios dun ultramarinos, conviven cos Lamela, saga de caciques que ten contas pendentes cos Freire.</desc>
   </programme>
@@ -83185,11 +83131,11 @@
     <title lang="en">Great British Menu</title>
     <desc lang="en">Richard Davies, James Sommerin and Stephen Terry are all determined to knock out their rivals in the race to the banquet. They cook their fish course, but which one will prevail? Will it be Stephen Terry with `The Fish and Shellfish Medley', Richard Davies with compression of vine tomato, poached lobster and hand dived scallop, or James Sommerin with lobster and Iberico ham, spiced butter and broccoli?</desc>
   </programme>
-  <programme start="20261205054900 +0000" stop="20261205062200 +0000" channel="GreatBritishMenu.uk@SD">
+  <programme start="20261205054900 +0000" stop="20261205061900 +0000" channel="GreatBritishMenu.uk@SD">
     <title lang="en">Great British Menu</title>
     <desc lang="en">Richard Davies, James Sommerin and Stephen Terry cook their main course, but only one chef will take gold. Will it be Stephen Terry with `The Bunny Pentathlon', Richard Davies with slow cooked rib of beef, beetroot ketchup, bone marrow and braised shallot, or James Sommerin with mangalitsa pork, carrot, liquorice and leek?</desc>
   </programme>
-  <programme start="20261205054900 +0000" stop="20261205061900 +0000" channel="GreatBritishMenu.uk@SD">
+  <programme start="20261205054900 +0000" stop="20261205062200 +0000" channel="GreatBritishMenu.uk@SD">
     <title lang="en">Great British Menu</title>
     <desc lang="en">Richard Davies, James Sommerin and Stephen Terry cook their main course, but only one chef will take gold. Will it be Stephen Terry with `The Bunny Pentathlon', Richard Davies with slow cooked rib of beef, beetroot ketchup, bone marrow and braised shallot, or James Sommerin with mangalitsa pork, carrot, liquorice and leek?</desc>
   </programme>
@@ -88194,11 +88140,11 @@
     <title lang="en">Paranormal Survivor</title>
     <desc lang="en">Terrifying real-life encounters with the supernatural. Normal people are plagued by entities, who lay claim to their possessions.</desc>
   </programme>
-  <programme start="20261205054500 +0000" stop="20261205064000 +0000" channel="HauntTV.uk@SD">
+  <programme start="20261205054500 +0000" stop="20261205061500 +0000" channel="HauntTV.uk@SD">
     <title lang="en">Paranormal Survivor</title>
     <desc lang="en">A teenager becomes obsessed with a girl's ghost, and a woman is taken over by a mysterious force.</desc>
   </programme>
-  <programme start="20261205054500 +0000" stop="20261205061500 +0000" channel="HauntTV.uk@SD">
+  <programme start="20261205054500 +0000" stop="20261205064000 +0000" channel="HauntTV.uk@SD">
     <title lang="en">Paranormal Survivor</title>
     <desc lang="en">A teenager becomes obsessed with a girl's ghost, and a woman is taken over by a mysterious force.</desc>
   </programme>
@@ -89914,11 +89860,11 @@
     <title lang="en">Homes Under the Hammer</title>
     <desc lang="en">Martin Roberts and Lucy Alexander visit a semi-detached house in Buckinghamshire, a bungalow in Kent and a two-bed terrace in Tyne and Wear.</desc>
   </programme>
-  <programme start="20261205054400 +0000" stop="20261205065200 +0000" channel="HomesUnderTheHammer.uk@SD">
+  <programme start="20261205054400 +0000" stop="20261205061400 +0000" channel="HomesUnderTheHammer.uk@SD">
     <title lang="en">Homes Under the Hammer</title>
     <desc lang="en">Martin and Lucy visit a trio of terraced houses near London, the Midlands and Devon. All have been sold under the hammer and all by developers who hope to turn a profit.</desc>
   </programme>
-  <programme start="20261205054400 +0000" stop="20261205061400 +0000" channel="HomesUnderTheHammer.uk@SD">
+  <programme start="20261205054400 +0000" stop="20261205065200 +0000" channel="HomesUnderTheHammer.uk@SD">
     <title lang="en">Homes Under the Hammer</title>
     <desc lang="en">Martin and Lucy visit a trio of terraced houses near London, the Midlands and Devon. All have been sold under the hammer and all by developers who hope to turn a profit.</desc>
   </programme>
@@ -93912,21 +93858,25 @@
     <title lang="en">Salaam Britain</title>
     <desc lang="en">A morning show with lively chats and programming that features cookery, health, careers, spirituality and education.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="IslamChannel.uk@SD">
-    <title lang="en">Daily Duaa</title>
-    <desc lang="en">Supplication with Reciter Elsaid Fayoud</desc>
+  <programme start="20261205050000 +0000" stop="20261205060000 +0000" channel="IslamChannel.uk@SD">
+    <title lang="en">Today Show</title>
+    <desc lang="en">The Today Show is a live talk show for the whole family that champions and celebrates the achievements of Muslims around the world in fields such as health, innovation, finance, food and culture.</desc>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205055500 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205060000 +0000" stop="20261205060400 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Morning Supplications</title>
     <desc lang="en">The remembrance of Allah is a cornerstone of the Islamic faith. These are supplications or Adhkaar that one should recite every morning taken from The Fortress of the Muslim.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205060000 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205060400 +0000" stop="20261205060900 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Fajr Adhan</title>
     <desc lang="en">Call to prayer &amp; fast begins. Dua at the time of fasting: 'I intend to keep the fast today for the month of Ramadan'. Timing based upon, London Central Masjid. Check local area for start of fasting.</desc>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205070000 +0000" channel="IslamChannel.uk@SD">
-    <title lang="en">Today Show</title>
-    <desc lang="en">The Today Show is a live talk show for the whole family that champions and celebrates the achievements of Muslims around the world in fields such as health, innovation, finance, food and culture.</desc>
+  <programme start="20261205060900 +0000" stop="20261205063000 +0000" channel="IslamChannel.uk@SD">
+    <title lang="en">Morning Supplications</title>
+    <desc lang="en">The remembrance of Allah is a cornerstone of the Islamic faith. These are supplications or Adhkaar that one should recite every morning taken from The Fortress of the Muslim.</desc>
+  </programme>
+  <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="IslamChannel.uk@SD">
+    <title lang="en">Daily Duaa</title>
+    <desc lang="en">Supplication with Reciter Elsaid Fayoud</desc>
   </programme>
   <programme start="20261205070000 +0000" stop="20261205080000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Islam Channel KIDS</title>
@@ -93948,37 +93898,37 @@
     <title lang="en">Divine Knowledge of Islam</title>
     <desc lang="en">A program that helps guide us to the path of knowledge to help foster and develop the necessary relationships between individuals, their society, and their creator.</desc>
   </programme>
-  <programme start="20261205091500 +0000" stop="20261205093000 +0000" channel="IslamChannel.uk@SD">
-    <title lang="en">Live Prayers from Makkah: Dhuhr</title>
-    <desc lang="en">Join Islam Channel as we broadcast live Dhuhr prayers from Masjid al-Haram Makkah.</desc>
-  </programme>
-  <programme start="20261205093000 +0000" stop="20261205100000 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205091500 +0000" stop="20261205092000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Salahuddin Generation</title>
     <desc lang="en">Dr. Hassan Elwan uncovers the heroes who shaped an era-where pen empowered sword and unity forged honor. A riveting call to inspire the next Salahuddin Generation.</desc>
   </programme>
-  <programme start="20261205100000 +0000" stop="20261205115400 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205092000 +0000" stop="20261205093500 +0000" channel="IslamChannel.uk@SD">
+    <title lang="en">Live Prayers from Makkah: Dhuhr</title>
+    <desc lang="en">Join Islam Channel as we broadcast live Dhuhr prayers from Masjid al-Haram Makkah.</desc>
+  </programme>
+  <programme start="20261205093500 +0000" stop="20261205100000 +0000" channel="IslamChannel.uk@SD">
+    <title lang="en">Salahuddin Generation</title>
+    <desc lang="en">Dr. Hassan Elwan uncovers the heroes who shaped an era-where pen empowered sword and unity forged honor. A riveting call to inspire the next Salahuddin Generation.</desc>
+  </programme>
+  <programme start="20261205100000 +0000" stop="20261205115600 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Salaam Britain Live</title>
     <desc lang="en">Morning show with lively conversations, guests, special features from across the world, including current affairs, cooking, health advice, spirituality and education.</desc>
   </programme>
-  <programme start="20261205115400 +0000" stop="20261205120000 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205115600 +0000" stop="20261205120100 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Dhuhr Adhan</title>
     <desc lang="en">Dhuhr Adhan</desc>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205122500 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205120100 +0000" stop="20261205123000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Islam Channel News</title>
     <desc lang="en">Rolling coverage of the war on Gaza.</desc>
   </programme>
-  <programme start="20261205122500 +0000" stop="20261205123500 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205123000 +0000" stop="20261205124000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Live Prayers from Makkah: Asr</title>
     <desc lang="en">Join Islam Channel as we broadcast live Asr prayers from Masjid al-Haram Makkah.</desc>
   </programme>
-  <programme start="20261205123500 +0000" stop="20261205124500 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205124000 +0000" stop="20261205125000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Men Around Prophet</title>
     <desc lang="en">This series tells the stories of great men who took on the responsibility of glorifying and honouring their faith to preserve its integrity among the masses.</desc>
-  </programme>
-  <programme start="20261205124500 +0000" stop="20261205125000 +0000" channel="IslamChannel.uk@SD">
-    <title lang="en">Cooking Outdoors</title>
-    <desc lang="en">On a quiet stove fire, we delight you with innovative dish of traditional and modern dishes, both Arab and Western, with the flavor of international cuisines.</desc>
   </programme>
   <programme start="20261205125000 +0000" stop="20261205130000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">This Day In History</title>
@@ -93988,17 +93938,17 @@
     <title lang="en">Quran Recitation</title>
     <desc lang="en">Beautiful excerpts from the Quran addressing particular issues.</desc>
   </programme>
-  <programme start="20261205133000 +0000" stop="20261205133500 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205133000 +0000" stop="20261205133600 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">5 Pillars Pop Quiz</title>
     <desc lang="en">Increase your knowledge of Islam while having loads of fun with your family and friends. Join in this daily quiz and conquer all pillars through five levels of difficulty. Play along at home.</desc>
   </programme>
-  <programme start="20261205133500 +0000" stop="20261205133900 +0000" channel="IslamChannel.uk@SD">
-    <title lang="en">Oh Allah</title>
-    <desc lang="en">A series of supplications to the almighty Allah.</desc>
-  </programme>
-  <programme start="20261205133900 +0000" stop="20261205134500 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205133600 +0000" stop="20261205134100 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Asr Adhan</title>
     <desc lang="en">Asr Adhan</desc>
+  </programme>
+  <programme start="20261205134100 +0000" stop="20261205134500 +0000" channel="IslamChannel.uk@SD">
+    <title lang="en">Oh Allah</title>
+    <desc lang="en">A series of supplications to the almighty Allah.</desc>
   </programme>
   <programme start="20261205134500 +0000" stop="20261205140000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">There Is No Clash</title>
@@ -94024,27 +93974,31 @@
     <title lang="en">Chronicles Of Ibrahim</title>
     <desc lang="en">Animated series charting the story of the prophet Ibrahim (AS), who was given the title 'the friend of Allah' and is held in high esteem by all the major revealed religions. 30 episodes.</desc>
   </programme>
-  <programme start="20261205155000 +0000" stop="20261205160000 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205155000 +0000" stop="20261205155600 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">This Day In History</title>
     <desc lang="en">Take a look back through history and uncover what happened on this day.</desc>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205160500 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205155600 +0000" stop="20261205160100 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Maghrib Adhan</title>
     <desc lang="en">Call to prayer, timed according to the London Central Mosque and the Islamic Cultural Centre.</desc>
   </programme>
-  <programme start="20261205160500 +0000" stop="20261205161000 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205160100 +0000" stop="20261205160600 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">5 Pillars Pop Quiz</title>
     <desc lang="en">Increase your knowledge of Islam while having loads of fun with your family and friends. Join in this daily quiz and conquer all pillars through five levels of difficulty. Play along at home.</desc>
   </programme>
-  <programme start="20261205161000 +0000" stop="20261205161500 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205160600 +0000" stop="20261205161100 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Cooking Outdoors</title>
     <desc lang="en">On a quiet stove fire, we delight you with innovative dish of traditional and modern dishes, both Arab and Western, with the flavor of international cuisines.</desc>
   </programme>
-  <programme start="20261205161500 +0000" stop="20261205163000 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205161100 +0000" stop="20261205162000 +0000" channel="IslamChannel.uk@SD">
+    <title lang="en">Travel Sarajevo: Malak Regency</title>
+    <desc lang="en">Tarek Ahmed visits Malak Regency Sarajevo a 5-star halal luxury hotel in Bosnia, discovering elegant accommodation, world-class hospitality, gourmet dining breathtaking views in the heart of Sarajevo.</desc>
+  </programme>
+  <programme start="20261205162000 +0000" stop="20261205163500 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Live Prayers from Makkah: Isha</title>
     <desc lang="en">Join Islam Channel as we broadcast live Isha prayers from Masjid al-Haram Makkah.</desc>
   </programme>
-  <programme start="20261205163000 +0000" stop="20261205170000 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205163500 +0000" stop="20261205170000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Street Challenge</title>
     <desc lang="en">Tarek Ahmed searches the streets of the UK to see just how much the Great British public knows about Islam, as he puts them to the test. Join in the challenge at home.</desc>
   </programme>
@@ -94052,15 +94006,15 @@
     <title lang="en">Melodies Of Quran</title>
     <desc lang="en">Join Quran reciters from across the Muslim world to hear the different melodious styles in which the glorious Quran can be recited.</desc>
   </programme>
-  <programme start="20261205173000 +0000" stop="20261205173600 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205173000 +0000" stop="20261205173300 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Muslim Farmer</title>
     <desc lang="en">Self-taught Muslim farmer, Mushen &amp; family have swapped London for a Welsh working Farm. Join us in their daily challenges, on Harmony Farm as they seek a balanced way of life with Islamic traditions.</desc>
   </programme>
-  <programme start="20261205173600 +0000" stop="20261205174100 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205173300 +0000" stop="20261205173800 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Isha Adhan</title>
     <desc lang="en">Call to prayer, timed according to the London Central Mosque and the Islamic Cultural Centre.</desc>
   </programme>
-  <programme start="20261205174100 +0000" stop="20261205180000 +0000" channel="IslamChannel.uk@SD">
+  <programme start="20261205173800 +0000" stop="20261205180000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Muslim Farmer</title>
     <desc lang="en">Self-taught Muslim farmer, Mushen &amp; family have swapped London for a Welsh working Farm. Join us in their daily challenges, on Harmony Farm as they seek a balanced way of life with Islamic traditions.</desc>
   </programme>
@@ -94072,13 +94026,13 @@
     <title lang="en">5 Pillars Game Show</title>
     <desc lang="en">Quiz Show: Increase your knowledge of Islam this Ramadan while having loads of fun with your family and friends. Join in for this daily quiz, conquer all pillars at five difficulty levels.</desc>
   </programme>
-  <programme start="20261205193000 +0000" stop="20261205194000 +0000" channel="IslamChannel.uk@SD">
-    <title lang="en">Travel with Me: Srebrenica</title>
-    <desc lang="en">Presenter Tarek Ahmed travels to Srebrenica, Bosnia, exploring the legacy of the 1995 genocide, meeting survivors, uncovering stories of resilience, and reflecting on remembrance, justice and hope.</desc>
+  <programme start="20261205193000 +0000" stop="20261205195000 +0000" channel="IslamChannel.uk@SD">
+    <title lang="en">Travel With Me: Afyon Turkiye</title>
+    <desc lang="en">Discover Afyon TÃ?rkiye through a halal-focused journey exploring its thermal spas, rich heritage, and family-friendly cuisine. A serene travel series uncovering inspiring, faith-aligned experiences.</desc>
   </programme>
-  <programme start="20261205194000 +0000" stop="20261205200000 +0000" channel="IslamChannel.uk@SD">
-    <title lang="en">Bowled Over</title>
-    <desc lang="en">From grassroots to the professional pitch: Bowled Over exposes why so much talent is left behind in British South Asian cricket.</desc>
+  <programme start="20261205195000 +0000" stop="20261205200000 +0000" channel="IslamChannel.uk@SD">
+    <title lang="en">Misconceptions</title>
+    <desc lang="en">The internet is full of strange questions, stereotypes and comments about Muslims. Here are some you might have come across before. What are the craziest things you've heard?</desc>
   </programme>
   <programme start="20261205200000 +0000" stop="20261205210000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">IslamiQA Live</title>
@@ -94089,8 +94043,8 @@
     <desc lang="en">Hit drama based on the historical facts of the life of Omar Ibn Al-Khattab (may Allah be pleased with him), exploring the complexities of his Caliphate until his death.</desc>
   </programme>
   <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="IslamChannel.uk@SD">
-    <title lang="en">Underlying Fire</title>
-    <desc lang="en">A powerful documentary examining Israeli settler expansion in Palestinian territories, exploring land seizures, displacement, and the tensions, fear and violence impacting Palestinian communities.</desc>
+    <title lang="en">Malcolm X</title>
+    <desc lang="en">Malcolm X was a whirlwind in American and Muslim history. Learn about the life history of the civil rights leader in this autobiographical account.</desc>
   </programme>
   <programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="IslamChannel.uk@SD">
     <title lang="en">Mosques Around World</title>
@@ -94202,11 +94156,11 @@
     <title lang="en">Fajr Adhan</title>
     <desc lang="en">Call to prayer timing based upon the London Central Mosque and the Islamic Cultural Centre.</desc>
   </programme>
-  <programme start="20261205052200 +0000" stop="20261205070000 +0000" channel="IslamChannelUrdu.uk@SD">
+  <programme start="20261205052200 +0000" stop="20261205055200 +0000" channel="IslamChannelUrdu.uk@SD">
     <title lang="en">Quran Recitation</title>
     <desc lang="en">Call to prayer timing based upon the London Central Mosque and the Islamic Cultural Centre.</desc>
   </programme>
-  <programme start="20261205052200 +0000" stop="20261205055200 +0000" channel="IslamChannelUrdu.uk@SD">
+  <programme start="20261205052200 +0000" stop="20261205070000 +0000" channel="IslamChannelUrdu.uk@SD">
     <title lang="en">Quran Recitation</title>
     <desc lang="en">Call to prayer timing based upon the London Central Mosque and the Islamic Cultural Centre.</desc>
   </programme>
@@ -102361,11 +102315,11 @@
     <title lang="en">How to Clean Up for Cash</title>
     <desc lang="en">Josie and the team are in Essex helping David, who wants rid of his girlfriend Amanda's bargain buys. David has a vintage candy floss business and Amanda runs a retro ice cream parlour, so they're a match made in sugar heaven.</desc>
   </programme>
-  <programme start="20261205045000 +0000" stop="20261205060500 +0000" channel="ITV1CentralHour.uk@Plus1">
+  <programme start="20261205045000 +0000" stop="20261205052000 +0000" channel="ITV1CentralHour.uk@Plus1">
     <title lang="en">Unwind with ITV</title>
     <desc lang="en">A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.</desc>
   </programme>
-  <programme start="20261205045000 +0000" stop="20261205052000 +0000" channel="ITV1CentralHour.uk@Plus1">
+  <programme start="20261205045000 +0000" stop="20261205060500 +0000" channel="ITV1CentralHour.uk@Plus1">
     <title lang="en">Unwind with ITV</title>
     <desc lang="en">A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.</desc>
   </programme>
@@ -107428,11 +107382,11 @@
     <title lang="en">Unwind with ITV</title>
     <desc lang="en">A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.</desc>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205070000 +0000" channel="Itvbe.uk@Plus1">
+  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="Itvbe.uk@Plus1">
     <title lang="en">Teleshopping</title>
     <desc lang="en">Shopping from home.</desc>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="Itvbe.uk@Plus1">
+  <programme start="20261205040000 +0000" stop="20261205070000 +0000" channel="Itvbe.uk@Plus1">
     <title lang="en">Teleshopping</title>
     <desc lang="en">Shopping from home.</desc>
   </programme>
@@ -109477,10 +109431,10 @@
   <programme start="20261205203000 +0000" stop="20261205230000 +0000" channel="Juwelo.uk@HD">
     <title lang="en">Die bunte Welt der Edelsteine</title>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261206070000 +0000" channel="Juwelo.uk@HD">
+  <programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="Juwelo.uk@HD">
     <title lang="en">Juwelo Geburtstag - Best Of</title>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="Juwelo.uk@HD">
+  <programme start="20261205230000 +0000" stop="20261206070000 +0000" channel="Juwelo.uk@HD">
     <title lang="en">Juwelo Geburtstag - Best Of</title>
   </programme>
   <programme start="20261206070000 +0000" stop="20261206130000 +0000" channel="Juwelo.uk@HD">
@@ -109525,10 +109479,10 @@
   <programme start="20261205203000 +0000" stop="20261205230000 +0000" channel="JuweloTV.uk@SD">
     <title lang="en">Die bunte Welt der Edelsteine</title>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261206070000 +0000" channel="JuweloTV.uk@SD">
+  <programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="JuweloTV.uk@SD">
     <title lang="en">Juwelo Geburtstag - Best Of</title>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="JuweloTV.uk@SD">
+  <programme start="20261205230000 +0000" stop="20261206070000 +0000" channel="JuweloTV.uk@SD">
     <title lang="en">Juwelo Geburtstag - Best Of</title>
   </programme>
   <programme start="20261206070000 +0000" stop="20261206130000 +0000" channel="JuweloTV.uk@SD">
@@ -109660,11 +109614,11 @@
     <title lang="en">Abenteuer Leben spezial</title>
     <desc lang="en">Die Sendung präsentiert Tipps und Tricks, die dabei helfen, den Alltag zu meistern.</desc>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205060500 +0000" channel="KabelEins.uk@SD">
+  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="KabelEins.uk@SD">
     <title lang="en">The Mentalist</title>
     <desc lang="en">Der beratende Ermittler Patrick Jane muss den langwierigen Fall `Red John' aufgrund seiner persönlichen Verbindung zu dem Kriminellen abgeben. Seine widerwillige Haltung gegenüber seinem Vorgesetzten und seine eigenen Interpretationen von Vorschriften bringen ihn zudem mehrfach in Schwierigkeiten. Doch Patrick lässt sich nicht davon abhalten, den Mörder seiner Frau und seiner Tochter privat weiterhin zu verfolgen, und kann erste Erfolge verzeichnen, obwohl er keinen offiziellen Zugang zu dem Fall mehr hat.</desc>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="KabelEins.uk@SD">
+  <programme start="20261205051000 +0000" stop="20261205060500 +0000" channel="KabelEins.uk@SD">
     <title lang="en">The Mentalist</title>
     <desc lang="en">Der beratende Ermittler Patrick Jane muss den langwierigen Fall `Red John' aufgrund seiner persönlichen Verbindung zu dem Kriminellen abgeben. Seine widerwillige Haltung gegenüber seinem Vorgesetzten und seine eigenen Interpretationen von Vorschriften bringen ihn zudem mehrfach in Schwierigkeiten. Doch Patrick lässt sich nicht davon abhalten, den Mörder seiner Frau und seiner Tochter privat weiterhin zu verfolgen, und kann erste Erfolge verzeichnen, obwohl er keinen offiziellen Zugang zu dem Fall mehr hat.</desc>
   </programme>
@@ -109890,11 +109844,11 @@
     <title lang="en">Abenteuer Leben spezial</title>
     <desc lang="en">Die Sendung präsentiert Tipps und Tricks, die dabei helfen, den Alltag zu meistern.</desc>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205060500 +0000" channel="KabelEinsAustria.uk@SD">
+  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="KabelEinsAustria.uk@SD">
     <title lang="en">The Mentalist</title>
     <desc lang="en">Der beratende Ermittler Patrick Jane muss den langwierigen Fall `Red John' aufgrund seiner persönlichen Verbindung zu dem Kriminellen abgeben. Seine widerwillige Haltung gegenüber seinem Vorgesetzten und seine eigenen Interpretationen von Vorschriften bringen ihn zudem mehrfach in Schwierigkeiten. Doch Patrick lässt sich nicht davon abhalten, den Mörder seiner Frau und seiner Tochter privat weiterhin zu verfolgen, und kann erste Erfolge verzeichnen, obwohl er keinen offiziellen Zugang zu dem Fall mehr hat.</desc>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="KabelEinsAustria.uk@SD">
+  <programme start="20261205051000 +0000" stop="20261205060500 +0000" channel="KabelEinsAustria.uk@SD">
     <title lang="en">The Mentalist</title>
     <desc lang="en">Der beratende Ermittler Patrick Jane muss den langwierigen Fall `Red John' aufgrund seiner persönlichen Verbindung zu dem Kriminellen abgeben. Seine widerwillige Haltung gegenüber seinem Vorgesetzten und seine eigenen Interpretationen von Vorschriften bringen ihn zudem mehrfach in Schwierigkeiten. Doch Patrick lässt sich nicht davon abhalten, den Mörder seiner Frau und seiner Tochter privat weiterhin zu verfolgen, und kann erste Erfolge verzeichnen, obwohl er keinen offiziellen Zugang zu dem Fall mehr hat.</desc>
   </programme>
@@ -110714,11 +110668,11 @@
     <title lang="en">Edgar, das Super-Karibu</title>
     <desc lang="en">Das Super-Karibu ist der Helfer in der Not, egal zu welcher Zeit und egal an welchem Ort, stets einsatzbereit - wie ein richtiger Superheld. Das findet auch Gina, die bezaubernde Kamel-Dame, an die Super-Edgar sein Herz verloren hat.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205060500 +0000" channel="KiKA.uk@HD">
+  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="KiKA.uk@HD">
     <title lang="en">Edgar, das Super-Karibu</title>
     <desc lang="en">Das Super-Karibu ist der Helfer in der Not, egal zu welcher Zeit und egal an welchem Ort, stets einsatzbereit - wie ein richtiger Superheld. Das findet auch Gina, die bezaubernde Kamel-Dame, an die Super-Edgar sein Herz verloren hat.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="KiKA.uk@HD">
+  <programme start="20261205055500 +0000" stop="20261205060500 +0000" channel="KiKA.uk@HD">
     <title lang="en">Edgar, das Super-Karibu</title>
     <desc lang="en">Das Super-Karibu ist der Helfer in der Not, egal zu welcher Zeit und egal an welchem Ort, stets einsatzbereit - wie ein richtiger Superheld. Das findet auch Gina, die bezaubernde Kamel-Dame, an die Super-Edgar sein Herz verloren hat.</desc>
   </programme>
@@ -111509,10 +111463,10 @@
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="LCI.uk@HD">
     <title lang="en">Le 5H30 Info</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205072500 +0000" channel="LCI.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="LCI.uk@HD">
     <title lang="en">La matinale</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="LCI.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205072500 +0000" channel="LCI.uk@HD">
     <title lang="en">La matinale</title>
   </programme>
   <programme start="20261205072500 +0000" stop="20261205080000 +0000" channel="LCI.uk@HD">
@@ -113917,10 +113871,10 @@
   <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="M6BoutiqueCo.uk@HD">
     <title lang="en">Vos talents nous inspirent</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="M6BoutiqueCo.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="M6BoutiqueCo.uk@HD">
     <title lang="en">Vos talents nous inspirent</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="M6BoutiqueCo.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="M6BoutiqueCo.uk@HD">
     <title lang="en">Vos talents nous inspirent</title>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205130000 +0000" channel="M6BoutiqueCo.uk@HD">
@@ -114898,11 +114852,11 @@
     <title lang="en">In aller Freundschaft</title>
     <desc lang="en">Seit dem Tod ihrer Eltern lebt die kleine Franzi bei ihrer Tante und ihrem Onkel, dem Ehepaar Wöllner. Das hat drei eigene Kinder und das vierte ist unterwegs. Wöllners sind finanziell nicht in der Lage, eine siebenköpfige Familie durchzubringen.</desc>
   </programme>
-  <programme start="20261205051500 +0000" stop="20261205060500 +0000" channel="MDRSachsen.uk@SD">
+  <programme start="20261205051500 +0000" stop="20261205054500 +0000" channel="MDRSachsen.uk@SD">
     <title lang="en">Das Glück dieser Erde</title>
     <desc lang="en">Katharina präsentiert Bürgermeister Brunner ihr Konzept zum Ausbau des Gestüts, das sie langfristig für Touristen erschließen will und erhält von ihm unerwartet Schützenhilfe. Ein Umstand, bei dem Skepsis angebracht ist. Maria arbeitet an ihrem großen Traum: Sie will als erste Frau Bereiterin in der Hofreitschule werden. Doch es ist fraglich ob Maria trotz ihres Talents vor der strengen, männlich besetzten Prüfungskommission bestehen kann. Birgit steckt in einem erbitterten Scheidungskrieg.</desc>
   </programme>
-  <programme start="20261205051500 +0000" stop="20261205054500 +0000" channel="MDRSachsen.uk@SD">
+  <programme start="20261205051500 +0000" stop="20261205060500 +0000" channel="MDRSachsen.uk@SD">
     <title lang="en">Das Glück dieser Erde</title>
     <desc lang="en">Katharina präsentiert Bürgermeister Brunner ihr Konzept zum Ausbau des Gestüts, das sie langfristig für Touristen erschließen will und erhält von ihm unerwartet Schützenhilfe. Ein Umstand, bei dem Skepsis angebracht ist. Maria arbeitet an ihrem großen Traum: Sie will als erste Frau Bereiterin in der Hofreitschule werden. Doch es ist fraglich ob Maria trotz ihres Talents vor der strengen, männlich besetzten Prüfungskommission bestehen kann. Birgit steckt in einem erbitterten Scheidungskrieg.</desc>
   </programme>
@@ -115187,11 +115141,11 @@
     <title lang="en">In aller Freundschaft</title>
     <desc lang="en">Seit dem Tod ihrer Eltern lebt die kleine Franzi bei ihrer Tante und ihrem Onkel, dem Ehepaar Wöllner. Das hat drei eigene Kinder und das vierte ist unterwegs. Wöllners sind finanziell nicht in der Lage, eine siebenköpfige Familie durchzubringen.</desc>
   </programme>
-  <programme start="20261205051500 +0000" stop="20261205060500 +0000" channel="MDRSachsenAnhalt.uk@SD">
+  <programme start="20261205051500 +0000" stop="20261205054500 +0000" channel="MDRSachsenAnhalt.uk@SD">
     <title lang="en">Das Glück dieser Erde</title>
     <desc lang="en">Katharina präsentiert Bürgermeister Brunner ihr Konzept zum Ausbau des Gestüts, das sie langfristig für Touristen erschließen will und erhält von ihm unerwartet Schützenhilfe. Ein Umstand, bei dem Skepsis angebracht ist. Maria arbeitet an ihrem großen Traum: Sie will als erste Frau Bereiterin in der Hofreitschule werden. Doch es ist fraglich ob Maria trotz ihres Talents vor der strengen, männlich besetzten Prüfungskommission bestehen kann. Birgit steckt in einem erbitterten Scheidungskrieg.</desc>
   </programme>
-  <programme start="20261205051500 +0000" stop="20261205054500 +0000" channel="MDRSachsenAnhalt.uk@SD">
+  <programme start="20261205051500 +0000" stop="20261205060500 +0000" channel="MDRSachsenAnhalt.uk@SD">
     <title lang="en">Das Glück dieser Erde</title>
     <desc lang="en">Katharina präsentiert Bürgermeister Brunner ihr Konzept zum Ausbau des Gestüts, das sie langfristig für Touristen erschließen will und erhält von ihm unerwartet Schützenhilfe. Ein Umstand, bei dem Skepsis angebracht ist. Maria arbeitet an ihrem großen Traum: Sie will als erste Frau Bereiterin in der Hofreitschule werden. Doch es ist fraglich ob Maria trotz ihres Talents vor der strengen, männlich besetzten Prüfungskommission bestehen kann. Birgit steckt in einem erbitterten Scheidungskrieg.</desc>
   </programme>
@@ -115335,10 +115289,10 @@
   <programme start="20261204230000 +0000" stop="20261205050000 +0000" channel="MeinTVShop.uk@SD">
     <title lang="en">meinTVshop</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205110000 +0000" channel="MeinTVShop.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="MeinTVShop.uk@SD">
     <title lang="en">meinTVshop</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="MeinTVShop.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205110000 +0000" channel="MeinTVShop.uk@SD">
     <title lang="en">meinTVshop</title>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205170000 +0000" channel="MeinTVShop.uk@SD">
@@ -117779,11 +117733,11 @@
     <title lang="en">Ridiculousness</title>
     <desc lang="en">Rob Dyrnek und seine prominenten Gäste zeigen die lustigsten Videos aus dem Internet. Bei den Amateurvideos bleibt kein Auge trocken, erst recht nicht, wenn Rob Dyrnek seine spitzen Kommentare dazu abgibt.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205062000 +0000" channel="MTVDeutschland.uk@SD">
+  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="MTVDeutschland.uk@SD">
     <title lang="en">Ridiculousness</title>
     <desc lang="en">Rob Dyrnek und seine prominenten Gäste zeigen die lustigsten Videos aus dem Internet. Bei den Amateurvideos bleibt kein Auge trocken, erst recht nicht, wenn Rob Dyrnek seine spitzen Kommentare dazu abgibt.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="MTVDeutschland.uk@SD">
+  <programme start="20261205055500 +0000" stop="20261205062000 +0000" channel="MTVDeutschland.uk@SD">
     <title lang="en">Ridiculousness</title>
     <desc lang="en">Rob Dyrnek und seine prominenten Gäste zeigen die lustigsten Videos aus dem Internet. Bei den Amateurvideos bleibt kein Auge trocken, erst recht nicht, wenn Rob Dyrnek seine spitzen Kommentare dazu abgibt.</desc>
   </programme>
@@ -119492,11 +119446,11 @@
     <title lang="en">Border Patrol Südamerika</title>
     <desc lang="en">Am Flughafen von Santiago de Chile läuft der Einsatz der Anti-Drogen-Brigade auf Hochtouren: In einem Koffer aus Brasilien entdecken Röntgenkontrolleure verdächtige Gegenstände - 36 Seifenstücke für eine zehntägige Reise.</desc>
   </programme>
-  <programme start="20261205043500 +0000" stop="20261205061000 +0000" channel="N24DokuAustria.uk@SD">
+  <programme start="20261205043500 +0000" stop="20261205050500 +0000" channel="N24DokuAustria.uk@SD">
     <title lang="en">Lost Places</title>
     <desc lang="en">Die Demokratische Republik Kongos ist gespickt mit den Überresten einer sehr wechselhaften Regentschaft. Heruntergekommene Gebäude und ein zerfallenes Stadion sind weisen auf den alten Machthaber Mobutu Sese Seko zurück.</desc>
   </programme>
-  <programme start="20261205043500 +0000" stop="20261205050500 +0000" channel="N24DokuAustria.uk@SD">
+  <programme start="20261205043500 +0000" stop="20261205061000 +0000" channel="N24DokuAustria.uk@SD">
     <title lang="en">Lost Places</title>
     <desc lang="en">Die Demokratische Republik Kongos ist gespickt mit den Überresten einer sehr wechselhaften Regentschaft. Heruntergekommene Gebäude und ein zerfallenes Stadion sind weisen auf den alten Machthaber Mobutu Sese Seko zurück.</desc>
   </programme>
@@ -134840,11 +134794,11 @@
     <title lang="en">Miami Vice</title>
     <desc lang="en">Vor vielen Jahren hielt sich Lieutenant Castillo im Goldenen Dreieck auf, um Opiumdealer Lao Li dingfest zu machen. Nun ist Lao Li mit seiner Frau, die er als Geisel hält, in Miami. Castillo will erneut gegen den Dealer vorgehen.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205061500 +0000" channel="Nitro.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Nitro.uk@SD">
     <title lang="en">Miami Vice</title>
     <desc lang="en">Bei einer Routineüberwachung einer Jacht durch Crockett und Tubbs explodiert das Schiff plötzlich. Die Opfer wurden verdächtigt, große Mengen Drogen aus Kolumbien exportiert zu haben. Nun wollen die Cops die Rollen der toten Dealer übernehmen.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Nitro.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205061500 +0000" channel="Nitro.uk@SD">
     <title lang="en">Miami Vice</title>
     <desc lang="en">Bei einer Routineüberwachung einer Jacht durch Crockett und Tubbs explodiert das Schiff plötzlich. Die Opfer wurden verdächtigt, große Mengen Drogen aus Kolumbien exportiert zu haben. Nun wollen die Cops die Rollen der toten Dealer übernehmen.</desc>
   </programme>
@@ -135061,11 +135015,11 @@
     <title lang="en">Miami Vice</title>
     <desc lang="en">Vor vielen Jahren hielt sich Lieutenant Castillo im Goldenen Dreieck auf, um Opiumdealer Lao Li dingfest zu machen. Nun ist Lao Li mit seiner Frau, die er als Geisel hält, in Miami. Castillo will erneut gegen den Dealer vorgehen.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205061500 +0000" channel="NitroAustria.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="NitroAustria.uk@SD">
     <title lang="en">Miami Vice</title>
     <desc lang="en">Bei einer Routineüberwachung einer Jacht durch Crockett und Tubbs explodiert das Schiff plötzlich. Die Opfer wurden verdächtigt, große Mengen Drogen aus Kolumbien exportiert zu haben. Nun wollen die Cops die Rollen der toten Dealer übernehmen.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="NitroAustria.uk@SD">
+  <programme start="20261205052500 +0000" stop="20261205061500 +0000" channel="NitroAustria.uk@SD">
     <title lang="en">Miami Vice</title>
     <desc lang="en">Bei einer Routineüberwachung einer Jacht durch Crockett und Tubbs explodiert das Schiff plötzlich. Die Opfer wurden verdächtigt, große Mengen Drogen aus Kolumbien exportiert zu haben. Nun wollen die Cops die Rollen der toten Dealer übernehmen.</desc>
   </programme>
@@ -135922,10 +135876,10 @@
     <image>https://images.metadata.sky.com/pd-image/a05ac96e-e93e-4b81-878a-92a8ff1fb4af/16-9/640</image>
   </programme>
   <programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="Now90s00s.uk@Poland">
-    <title lang="en">Sold &amp; Downloaded: The UK's Best!</title>
-    <desc lang="en">From physical sales in the 90s to digital downloads in the 00s! Every track was a smash hit and every video a UK chart number one!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/801b79a9-d6a7-4e53-ba2a-81f6c5b864ce/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/801b79a9-d6a7-4e53-ba2a-81f6c5b864ce/16-9/640</image>
+    <title lang="en">The Tree is Up, The Party Is On!</title>
+    <desc lang="en">It's beginning to look like Christmas! Time to decorate, build your gift list &amp; turn up the hits, with party anthems &amp; Christmas classics that are 100% Santa Certified!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0d83bfc2-bde7-4fe0-bf62-ea624ee6a9c6/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/0d83bfc2-bde7-4fe0-bf62-ea624ee6a9c6/16-9/640</image>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="Now90s00s.uk@Poland">
     <title lang="en">Busted Vs McFly!</title>
@@ -138788,11 +138742,11 @@
     <title lang="en">Mayrs Magazin - Wissen für alle</title>
     <desc lang="en">Günther Mayr präsentiert aktuelle Erkenntnisse aus der Forschung, die Lösungen für globale Probleme wie die Erderwärmung bieten. Zudem werden Mythen wissenschaftlich entlarvt und spannende Einblicke in Labore sowie Laborschauplätze gewährt.</desc>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205061500 +0000" channel="ORF2Wien.uk@SD">
+  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="ORF2Wien.uk@SD">
     <title lang="en">Text Aktuell</title>
     <desc lang="en">Ein Service von ORF-Teletext mit den Schlagzeilen des Tages und dem Wetterbericht.</desc>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="ORF2Wien.uk@SD">
+  <programme start="20261205051000 +0000" stop="20261205061500 +0000" channel="ORF2Wien.uk@SD">
     <title lang="en">Text Aktuell</title>
     <desc lang="en">Ein Service von ORF-Teletext mit den Schlagzeilen des Tages und dem Wetterbericht.</desc>
   </programme>
@@ -140775,11 +140729,11 @@
     <title lang="en">ARD History</title>
     <desc lang="en">John F. Kennedy - bis heute einer der beliebtesten amerikanischen Präsidenten. Er war Sohn einer glamourösen Familie und Ehemann einer Mode-Ikone. Seine zahlreichen Affären sind legendär, sein Tod vor 60 Jahren war tragisch.</desc>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205061500 +0000" channel="PHOENIX.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="PHOENIX.uk@SD">
     <title lang="en">Terra X History</title>
     <desc lang="en">Die Sendung zeichnet Themen der deutschen und internationalen Zeit- und Kulturgeschichte nach. Mit Expertengesprächen und szenischen Nacherzählungen lässt sie dabei Vorkommnisse aus jüngerer und älterer Geschichte neu zum Leben erwachen.</desc>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="PHOENIX.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205061500 +0000" channel="PHOENIX.uk@SD">
     <title lang="en">Terra X History</title>
     <desc lang="en">Die Sendung zeichnet Themen der deutschen und internationalen Zeit- und Kulturgeschichte nach. Mit Expertengesprächen und szenischen Nacherzählungen lässt sie dabei Vorkommnisse aus jüngerer und älterer Geschichte neu zum Leben erwachen.</desc>
   </programme>
@@ -141404,6 +141358,8 @@
     <title lang="en">Live NHL: Colorado at Detroit</title>
     <desc lang="en">The Detroit Red Wings and the Colorado Avalanche do battle in this NHL regular season matchup from Little Caesars Arena.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/28d672f8-5c30-41cb-ad8d-6709b01afa9d/16-9/640" />
+    <episode-num system="xmltv_ns">0.481.0/1</episode-num>
+    <episode-num system="onscreen">S01E482</episode-num>
     <image>https://images.metadata.sky.com/pd-image/28d672f8-5c30-41cb-ad8d-6709b01afa9d/16-9/640</image>
   </programme>
   <programme start="20261204000000 +0000" stop="20261204020000 +0000" channel="Premier1.uk@HD">
@@ -142324,18 +142280,24 @@
     <title lang="en">Live NHL: Utah at Vegas</title>
     <desc lang="en">The Vegas Golden Knights and the Utah Mammoth face off in this NHL regular season matchup at T-Mobile Arena.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aba94f00-0764-4a3e-abfd-e1fadbdb328f/16-9/640" />
+    <episode-num system="xmltv_ns">0.482.0/1</episode-num>
+    <episode-num system="onscreen">S01E483</episode-num>
     <image>https://images.metadata.sky.com/pd-image/aba94f00-0764-4a3e-abfd-e1fadbdb328f/16-9/640</image>
   </programme>
   <programme start="20261204030000 +0000" stop="20261204060000 +0000" channel="Premier2.uk@HD">
     <title lang="en">Live NHL: Utah at Vegas</title>
     <desc lang="en">The Vegas Golden Knights and the Utah Mammoth face off in this NHL regular season matchup at T-Mobile Arena.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aba94f00-0764-4a3e-abfd-e1fadbdb328f/16-9/640" />
+    <episode-num system="xmltv_ns">0.482.0/1</episode-num>
+    <episode-num system="onscreen">S01E483</episode-num>
     <image>https://images.metadata.sky.com/pd-image/aba94f00-0764-4a3e-abfd-e1fadbdb328f/16-9/640</image>
   </programme>
   <programme start="20261204030000 +0000" stop="20261204060000 +0000" channel="Premier2.uk@HD">
     <title lang="en">Live NHL: Utah at Vegas</title>
     <desc lang="en">The Vegas Golden Knights and the Utah Mammoth face off in this NHL regular season matchup at T-Mobile Arena.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/aba94f00-0764-4a3e-abfd-e1fadbdb328f/16-9/640" />
+    <episode-num system="xmltv_ns">0.482.0/1</episode-num>
+    <episode-num system="onscreen">S01E483</episode-num>
     <image>https://images.metadata.sky.com/pd-image/aba94f00-0764-4a3e-abfd-e1fadbdb328f/16-9/640</image>
   </programme>
   <programme start="20261204060000 +0000" stop="20261204063000 +0000" channel="Premier2.uk@HD">
@@ -144296,11 +144258,11 @@
     <title lang="en">Eyeshield 21</title>
     <desc lang="en">Sena Kobayakawa ist ein schüchterner und zurückhaltender Oberschüler. Um sich zu ändern, tritt er in das American-Football-Team seiner Schule ein. Dort bemerkt der Kapitän Hiruma Yoichi schnell das Talent des ängstlichen Schülers.</desc>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205061500 +0000" channel="ProSiebenMAXX.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="ProSiebenMAXX.uk@SD">
     <title lang="en">Eyeshield 21</title>
     <desc lang="en">Sena Kobayakawa ist ein schüchterner und zurückhaltender Oberschüler. Um sich zu ändern, tritt er in das American-Football-Team seiner Schule ein. Dort bemerkt der Kapitän Hiruma Yoichi schnell das Talent des ängstlichen Schülers.</desc>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="ProSiebenMAXX.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205061500 +0000" channel="ProSiebenMAXX.uk@SD">
     <title lang="en">Eyeshield 21</title>
     <desc lang="en">Sena Kobayakawa ist ein schüchterner und zurückhaltender Oberschüler. Um sich zu ändern, tritt er in das American-Football-Team seiner Schule ein. Dort bemerkt der Kapitän Hiruma Yoichi schnell das Talent des ängstlichen Schülers.</desc>
   </programme>
@@ -144672,11 +144634,11 @@
     <title lang="en">Eyeshield 21</title>
     <desc lang="en">Sena Kobayakawa ist ein schüchterner und zurückhaltender Oberschüler. Um sich zu ändern, tritt er in das American-Football-Team seiner Schule ein. Dort bemerkt der Kapitän Hiruma Yoichi schnell das Talent des ängstlichen Schülers.</desc>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205061500 +0000" channel="ProSiebenMAXXAustria.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="ProSiebenMAXXAustria.uk@SD">
     <title lang="en">Eyeshield 21</title>
     <desc lang="en">Sena Kobayakawa ist ein schüchterner und zurückhaltender Oberschüler. Um sich zu ändern, tritt er in das American-Football-Team seiner Schule ein. Dort bemerkt der Kapitän Hiruma Yoichi schnell das Talent des ängstlichen Schülers.</desc>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="ProSiebenMAXXAustria.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205061500 +0000" channel="ProSiebenMAXXAustria.uk@SD">
     <title lang="en">Eyeshield 21</title>
     <desc lang="en">Sena Kobayakawa ist ein schüchterner und zurückhaltender Oberschüler. Um sich zu ändern, tritt er in das American-Football-Team seiner Schule ein. Dort bemerkt der Kapitän Hiruma Yoichi schnell das Talent des ängstlichen Schülers.</desc>
   </programme>
@@ -150861,11 +150823,11 @@
     <title lang="en">True Crime Scene</title>
     <desc lang="en">Woman found dead and her husband who was drunk that evening confesses to her murder but none of the evidence points to him.</desc>
   </programme>
-  <programme start="20261205054800 +0000" stop="20261205064800 +0000" channel="RealCrime.uk@SD">
+  <programme start="20261205054800 +0000" stop="20261205061800 +0000" channel="RealCrime.uk@SD">
     <title lang="en">True Crime Scene</title>
     <desc lang="en">Ted Binion at the Las Vegas casino tells his lawyer to remove his girlfriend's Sandy's name from his the will if she doesn't kill him tonight.</desc>
   </programme>
-  <programme start="20261205054800 +0000" stop="20261205061800 +0000" channel="RealCrime.uk@SD">
+  <programme start="20261205054800 +0000" stop="20261205064800 +0000" channel="RealCrime.uk@SD">
     <title lang="en">True Crime Scene</title>
     <desc lang="en">Ted Binion at the Las Vegas casino tells his lawyer to remove his girlfriend's Sandy's name from his the will if she doesn't kill him tonight.</desc>
   </programme>
@@ -151775,11 +151737,11 @@
     <title lang="en">Land of the Far North</title>
     <desc lang="en">Despite the darkness and cold at the Arctic Circle, plants and animals manage to survive.</desc>
   </programme>
-  <programme start="20261205051600 +0000" stop="20261205061200 +0000" channel="RealWild.uk@SD">
+  <programme start="20261205051600 +0000" stop="20261205054600 +0000" channel="RealWild.uk@SD">
     <title lang="en">Echoes of the Ice Age</title>
     <desc lang="en">In South-Western Germany, the Berchtesgaden Alps offer a unique landscape shaped by glaciers during the Ice Age.</desc>
   </programme>
-  <programme start="20261205051600 +0000" stop="20261205054600 +0000" channel="RealWild.uk@SD">
+  <programme start="20261205051600 +0000" stop="20261205061200 +0000" channel="RealWild.uk@SD">
     <title lang="en">Echoes of the Ice Age</title>
     <desc lang="en">In South-Western Germany, the Berchtesgaden Alps offer a unique landscape shaped by glaciers during the Ice Age.</desc>
   </programme>
@@ -153161,10 +153123,10 @@
   <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="RegioTVSchwaben.uk@HD">
     <title lang="en">Welcom.e shop</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205080000 +0000" channel="RegioTVSchwaben.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="RegioTVSchwaben.uk@HD">
     <title lang="en">euronews</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="RegioTVSchwaben.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205080000 +0000" channel="RegioTVSchwaben.uk@HD">
     <title lang="en">euronews</title>
   </programme>
   <programme start="20261205080000 +0000" stop="20261205110000 +0000" channel="RegioTVSchwaben.uk@HD">
@@ -153257,10 +153219,10 @@
   <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="RepublicBharat.uk@SD">
     <title lang="en">To Be Announced</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="RepublicBharat.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="RepublicBharat.uk@SD">
     <title lang="en">To Be Announced</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="RepublicBharat.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="RepublicBharat.uk@SD">
     <title lang="en">To Be Announced</title>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205130000 +0000" channel="RepublicBharat.uk@SD">
@@ -154124,11 +154086,11 @@
     <title lang="en">Kanal nicht mehr verfügbar</title>
     <desc lang="en">Dieser Kanal ist nicht mehr verfügbar.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="RheinmainTV.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="RheinmainTV.uk@SD">
     <title lang="en">Kanal nicht mehr verfügbar</title>
     <desc lang="en">Dieser Kanal ist nicht mehr verfügbar.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="RheinmainTV.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="RheinmainTV.uk@SD">
     <title lang="en">Kanal nicht mehr verfügbar</title>
     <desc lang="en">Dieser Kanal ist nicht mehr verfügbar.</desc>
   </programme>
@@ -157959,10 +157921,10 @@
   <programme start="20261205042500 +0000" stop="20261205045500 +0000" channel="RTL.uk@SD">
     <title lang="en">Der Blaulicht Report</title>
   </programme>
-  <programme start="20261205045500 +0000" stop="20261205063000 +0000" channel="RTL.uk@SD">
+  <programme start="20261205045500 +0000" stop="20261205052500 +0000" channel="RTL.uk@SD">
     <title lang="en">Viel Lärm um Weihnachten</title>
   </programme>
-  <programme start="20261205045500 +0000" stop="20261205052500 +0000" channel="RTL.uk@SD">
+  <programme start="20261205045500 +0000" stop="20261205063000 +0000" channel="RTL.uk@SD">
     <title lang="en">Viel Lärm um Weihnachten</title>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205081000 +0000" channel="RTL.uk@SD">
@@ -158295,10 +158257,10 @@
   <programme start="20261205042500 +0000" stop="20261205045500 +0000" channel="RTLWest.uk@SD">
     <title lang="en">Der Blaulicht Report</title>
   </programme>
-  <programme start="20261205045500 +0000" stop="20261205063000 +0000" channel="RTLWest.uk@SD">
+  <programme start="20261205045500 +0000" stop="20261205052500 +0000" channel="RTLWest.uk@SD">
     <title lang="en">Viel Lärm um Weihnachten</title>
   </programme>
-  <programme start="20261205045500 +0000" stop="20261205052500 +0000" channel="RTLWest.uk@SD">
+  <programme start="20261205045500 +0000" stop="20261205063000 +0000" channel="RTLWest.uk@SD">
     <title lang="en">Viel Lärm um Weihnachten</title>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205081000 +0000" channel="RTLWest.uk@SD">
@@ -158455,10 +158417,10 @@
     <title lang="en">X-Factor: Das Unfassbare</title>
     <desc lang="en">Jerry verunglückt mit einem mysteriösen Motorrad, das er am Straßenrand entdeckt hatte. Als die Sanitäter auftauchen und den Verletzten versorgen, erzählen sie ihm, dass an dieser Stelle vor 50 Jahren ein Mann mit genau diesem Motorrad gestorben war.</desc>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205061000 +0000" channel="RTLZWEI.uk@SD">
+  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="RTLZWEI.uk@SD">
     <title lang="en">Infomercial</title>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="RTLZWEI.uk@SD">
+  <programme start="20261205051000 +0000" stop="20261205061000 +0000" channel="RTLZWEI.uk@SD">
     <title lang="en">Infomercial</title>
   </programme>
   <programme start="20261205061000 +0000" stop="20261205071000 +0000" channel="RTLZWEI.uk@SD">
@@ -162134,11 +162096,11 @@
     <title lang="en">Style: Die Home-Interior Experts</title>
     <desc lang="en">Designer vom Fach verwandeln triste Räume in fabelhafte Räumlichkeiten.</desc>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205065000 +0000" channel="SixxAustria.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="SixxAustria.uk@SD">
     <title lang="en">Style: Die Home-Interior Experts</title>
     <desc lang="en">Designer vom Fach verwandeln triste Räume in fabelhafte Räumlichkeiten.</desc>
   </programme>
-  <programme start="20261205055000 +0000" stop="20261205062000 +0000" channel="SixxAustria.uk@SD">
+  <programme start="20261205055000 +0000" stop="20261205065000 +0000" channel="SixxAustria.uk@SD">
     <title lang="en">Style: Die Home-Interior Experts</title>
     <desc lang="en">Designer vom Fach verwandeln triste Räume in fabelhafte Räumlichkeiten.</desc>
   </programme>
@@ -163389,11 +163351,11 @@
     <title lang="en">Gomorrah</title>
     <desc lang="en">After the head of a brutal Neapolitan crime organisation is imprisoned, his loyal right-hand man is obligated to protect the next in line.</desc>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205060500 +0000" channel="SkyAtlantic.uk@Plus1">
+  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="SkyAtlantic.uk@Plus1">
     <title lang="en">Fish Town</title>
     <desc lang="en">The locals decide to raise £150,000 for a memorial commemorating fishermen lost at sea. Plus, Pat considers taking part in a skydive, and the search for scallops begins.</desc>
   </programme>
-  <programme start="20261205051000 +0000" stop="20261205054000 +0000" channel="SkyAtlantic.uk@Plus1">
+  <programme start="20261205051000 +0000" stop="20261205060500 +0000" channel="SkyAtlantic.uk@Plus1">
     <title lang="en">Fish Town</title>
     <desc lang="en">The locals decide to raise £150,000 for a memorial commemorating fishermen lost at sea. Plus, Pat considers taking part in a skydive, and the search for scallops begins.</desc>
   </programme>
@@ -164322,11 +164284,11 @@
     <title lang="en">Sky Cinema Preview</title>
     <desc lang="en">Previews of the great films now playing on Sky Cinema, plus other highlights showing on Sky.</desc>
   </programme>
-  <programme start="20261205042000 +0000" stop="20261205070500 +0000" channel="SkyCinemaAction.uk@HD">
+  <programme start="20261205042000 +0000" stop="20261205045000 +0000" channel="SkyCinemaAction.uk@HD">
     <title lang="en">Transformers: Age of Extinction</title>
     <desc lang="en">As humanity picks up the pieces after an epic battle, a shadowy group emerges to gain control of history. Meanwhile, a powerful new menace sets its sights on Earth.</desc>
   </programme>
-  <programme start="20261205042000 +0000" stop="20261205045000 +0000" channel="SkyCinemaAction.uk@HD">
+  <programme start="20261205042000 +0000" stop="20261205070500 +0000" channel="SkyCinemaAction.uk@HD">
     <title lang="en">Transformers: Age of Extinction</title>
     <desc lang="en">As humanity picks up the pieces after an epic battle, a shadowy group emerges to gain control of history. Meanwhile, a powerful new menace sets its sights on Earth.</desc>
   </programme>
@@ -164425,11 +164387,11 @@
     <title lang="en">Talladega Nights: The Ballad of Ricky Bobby</title>
     <desc lang="en">A champion NASCAR driver's cosy position alongside his best friend at the top of the championship is threatened by a flamboyant French newcomer. With his confidence shattered, the driver draws on the help of his father and some eccentric training techniques to claw his way back to the top.</desc>
   </programme>
-  <programme start="20261205054000 +0000" stop="20261205072500 +0000" channel="SkyCinemaComedy.uk@HD">
+  <programme start="20261205054000 +0000" stop="20261205061000 +0000" channel="SkyCinemaComedy.uk@HD">
     <title lang="en">The Phoenician Scheme</title>
     <desc lang="en">Wealthy businessman, Zsa-zsa Korda appoints his only daughter, a nun, as sole heir to his estate. As Korda embarks on a new enterprise, they soon become the target of scheming tycoons, foreign terrorists, and determined assassins.</desc>
   </programme>
-  <programme start="20261205054000 +0000" stop="20261205061000 +0000" channel="SkyCinemaComedy.uk@HD">
+  <programme start="20261205054000 +0000" stop="20261205072500 +0000" channel="SkyCinemaComedy.uk@HD">
     <title lang="en">The Phoenician Scheme</title>
     <desc lang="en">Wealthy businessman, Zsa-zsa Korda appoints his only daughter, a nun, as sole heir to his estate. As Korda embarks on a new enterprise, they soon become the target of scheming tycoons, foreign terrorists, and determined assassins.</desc>
   </programme>
@@ -164849,11 +164811,11 @@
     <title lang="en">The Pirates! In an Adventure With Scientists</title>
     <desc lang="en">An inept swashbuckler decides to make an attempt to win the Pirate of the Year Award, and beat his rivals Black Bellamy and Cutlass Liz in a race to plunder the most booty. His journey takes him to Victorian London where the Pirate Captain must choose between winning Pirate of the Year, or helping his crew.</desc>
   </programme>
-  <programme start="20261205045500 +0000" stop="20261205063500 +0000" channel="SkyCinemaHits.uk@HD">
+  <programme start="20261205045500 +0000" stop="20261205052500 +0000" channel="SkyCinemaHits.uk@HD">
     <title lang="en">Small Foot</title>
     <desc lang="en">Migo is a friendly Yeti who discovers something that he didn't know existed: a human. When his fellow villagers refuse to believe him, Migo embarks on an epic journey to find the mysterious creature that can put him back in good graces.</desc>
   </programme>
-  <programme start="20261205045500 +0000" stop="20261205052500 +0000" channel="SkyCinemaHits.uk@HD">
+  <programme start="20261205045500 +0000" stop="20261205063500 +0000" channel="SkyCinemaHits.uk@HD">
     <title lang="en">Small Foot</title>
     <desc lang="en">Migo is a friendly Yeti who discovers something that he didn't know existed: a human. When his fellow villagers refuse to believe him, Migo embarks on an epic journey to find the mysterious creature that can put him back in good graces.</desc>
   </programme>
@@ -165085,11 +165047,11 @@
     <title lang="en">Sky Cinema Preview</title>
     <desc lang="en">Previews of the great films now playing on Sky Cinema, plus other highlights showing on Sky.</desc>
   </programme>
-  <programme start="20261205054000 +0000" stop="20261205074500 +0000" channel="SkyCinemaSciFiHorror.uk@SD">
+  <programme start="20261205054000 +0000" stop="20261205061000 +0000" channel="SkyCinemaSciFiHorror.uk@SD">
     <title lang="en">Innerspace</title>
     <desc lang="en">A scientifically miniaturised marine unexpectedly finds himself floating around the body of a hypochondriac, and trying to outwit saboteurs who want the device that shrank him. Attempts by his colleagues to retrieve the little man - protected inside a tiny submersible - are hampered by the would-be thieves.</desc>
   </programme>
-  <programme start="20261205054000 +0000" stop="20261205061000 +0000" channel="SkyCinemaSciFiHorror.uk@SD">
+  <programme start="20261205054000 +0000" stop="20261205074500 +0000" channel="SkyCinemaSciFiHorror.uk@SD">
     <title lang="en">Innerspace</title>
     <desc lang="en">A scientifically miniaturised marine unexpectedly finds himself floating around the body of a hypochondriac, and trying to outwit saboteurs who want the device that shrank him. Attempts by his colleagues to retrieve the little man - protected inside a tiny submersible - are hampered by the would-be thieves.</desc>
   </programme>
@@ -165307,11 +165269,11 @@
     <title lang="en">Dead Man's Wire</title>
     <desc lang="en">On Feb. 8, 1977, disgruntled real-estate developer Tony Kiritsis takes mortgage broker Richard Hall hostage, keeping him tied up in his apartment with a sawn-off shotgun pointed at his chest.</desc>
   </programme>
-  <programme start="20261205051500 +0000" stop="20261205064500 +0000" channel="SkyCinemaThriller.uk@HD">
+  <programme start="20261205051500 +0000" stop="20261205054500 +0000" channel="SkyCinemaThriller.uk@HD">
     <title lang="en">The Desperate Hour</title>
     <desc lang="en">A mother mourning the loss of her husband lives with her teenage son in a small town. As she's on a jog in the woods, she finds her town thrown into chaos as a shooting takes place at her son's school.</desc>
   </programme>
-  <programme start="20261205051500 +0000" stop="20261205054500 +0000" channel="SkyCinemaThriller.uk@HD">
+  <programme start="20261205051500 +0000" stop="20261205064500 +0000" channel="SkyCinemaThriller.uk@HD">
     <title lang="en">The Desperate Hour</title>
     <desc lang="en">A mother mourning the loss of her husband lives with her teenage son in a small town. As she's on a jog in the woods, she finds her town thrown into chaos as a shooting takes place at her son's school.</desc>
   </programme>
@@ -176510,11 +176472,11 @@
   <programme start="20261205020000 +0000" stop="20261205050000 +0000" channel="SkySportNews.uk@HD">
     <title lang="en">Sky Sport News HD: Nightline</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205063000 +0000" channel="SkySportNews.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="SkySportNews.uk@HD">
     <title lang="en">Sky Sport News</title>
     <desc lang="en">Hintergründig und emotional - wir machen Sie in 30 Minuten zum Sport-Insider. Wir geben Einblicke in verborgene Bereiche des Sports. Bei uns packen Stars aus, verraten ihr Geheimrezept, ihre Beweggründe und sprechen erstmals über ihre Zukunftspläne.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="SkySportNews.uk@HD">
+  <programme start="20261205050000 +0000" stop="20261205063000 +0000" channel="SkySportNews.uk@HD">
     <title lang="en">Sky Sport News</title>
     <desc lang="en">Hintergründig und emotional - wir machen Sie in 30 Minuten zum Sport-Insider. Wir geben Einblicke in verborgene Bereiche des Sports. Bei uns packen Stars aus, verraten ihr Geheimrezept, ihre Beweggründe und sprechen erstmals über ihre Zukunftspläne.</desc>
   </programme>
@@ -186087,7 +186049,7 @@
     <image>https://images.metadata.sky.com/pd-image/5d2e476e-69ec-479a-b10d-6e2e53477ab6/16-9/640</image>
   </programme>
   <programme start="20261205224500 +0000" stop="20261205231500 +0000" channel="SkySportsMainEvent.uk@HD">
-    <title lang="en">WDC Preview Show 2026</title>
+    <title lang="en">New: WDC Preview Show 2027</title>
     <desc lang="en">With the opening round set to get underway Friday 11 December, the Sky Sports Darts team preview the 2026-27 PDC World Darts Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640" />
     <episode-num system="xmltv_ns">0.36.0/1</episode-num>
@@ -186095,7 +186057,7 @@
     <image>https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640</image>
   </programme>
   <programme start="20261205224500 +0000" stop="20261205231500 +0000" channel="SkySportsMainEvent.uk@HD">
-    <title lang="en">WDC Preview Show 2026</title>
+    <title lang="en">New: WDC Preview Show 2027</title>
     <desc lang="en">With the opening round set to get underway Friday 11 December, the Sky Sports Darts team preview the 2026-27 PDC World Darts Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640" />
     <episode-num system="xmltv_ns">0.36.0/1</episode-num>
@@ -186103,7 +186065,7 @@
     <image>https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640</image>
   </programme>
   <programme start="20261205224500 +0000" stop="20261205231500 +0000" channel="SkySportsMainEvent.uk@HD">
-    <title lang="en">WDC Preview Show 2026</title>
+    <title lang="en">New: WDC Preview Show 2027</title>
     <desc lang="en">With the opening round set to get underway Friday 11 December, the Sky Sports Darts team preview the 2026-27 PDC World Darts Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640" />
     <episode-num system="xmltv_ns">0.36.0/1</episode-num>
@@ -186575,7 +186537,7 @@
     <image>https://images.metadata.sky.com/pd-image/5d2e476e-69ec-479a-b10d-6e2e53477ab6/16-9/640</image>
   </programme>
   <programme start="20261205224500 +0000" stop="20261205231500 +0000" channel="SkySportsMainEvent.uk@UltraHDR">
-    <title lang="en">WDC Preview Show 2026</title>
+    <title lang="en">New: WDC Preview Show 2027</title>
     <desc lang="en">With the opening round set to get underway Friday 11 December, the Sky Sports Darts team preview the 2026-27 PDC World Darts Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640" />
     <episode-num system="xmltv_ns">0.36.0/1</episode-num>
@@ -186583,7 +186545,7 @@
     <image>https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640</image>
   </programme>
   <programme start="20261205224500 +0000" stop="20261205231500 +0000" channel="SkySportsMainEvent.uk@UltraHDR">
-    <title lang="en">WDC Preview Show 2026</title>
+    <title lang="en">New: WDC Preview Show 2027</title>
     <desc lang="en">With the opening round set to get underway Friday 11 December, the Sky Sports Darts team preview the 2026-27 PDC World Darts Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640" />
     <episode-num system="xmltv_ns">0.36.0/1</episode-num>
@@ -195421,10 +195383,10 @@
   <programme start="20261205015500 +0000" stop="20261205020000 +0000" channel="SPORT1.uk@SD">
     <title lang="en">Die PS Profis - Mehr Power aus dem Pott</title>
   </programme>
-  <programme start="20261205020000 +0000" stop="20261205100000 +0000" channel="SPORT1.uk@SD">
+  <programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="SPORT1.uk@SD">
     <title lang="en">Teleshopping</title>
   </programme>
-  <programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="SPORT1.uk@SD">
+  <programme start="20261205020000 +0000" stop="20261205100000 +0000" channel="SPORT1.uk@SD">
     <title lang="en">Teleshopping</title>
   </programme>
   <programme start="20261205100000 +0000" stop="20261205113000 +0000" channel="SPORT1.uk@SD">
@@ -197355,11 +197317,11 @@
     <title lang="en">How to Clean Up for Cash</title>
     <desc lang="en">Josie and the team are in Essex helping David, who wants rid of his girlfriend Amanda's bargain buys. David has a vintage candy floss business and Amanda runs a retro ice cream parlour, so they're a match made in sugar heaven.</desc>
   </programme>
-  <programme start="20261205045000 +0000" stop="20261205060500 +0000" channel="STV.uk@Plus1">
+  <programme start="20261205045000 +0000" stop="20261205052000 +0000" channel="STV.uk@Plus1">
     <title lang="en">Unwind with STV</title>
     <desc lang="en">Your daily escape designed to calm the mind and encourage relaxation and reflection.</desc>
   </programme>
-  <programme start="20261205045000 +0000" stop="20261205052000 +0000" channel="STV.uk@Plus1">
+  <programme start="20261205045000 +0000" stop="20261205060500 +0000" channel="STV.uk@Plus1">
     <title lang="en">Unwind with STV</title>
     <desc lang="en">Your daily escape designed to calm the mind and encourage relaxation and reflection.</desc>
   </programme>
@@ -198028,11 +197990,11 @@
     <title lang="en">Peppa Pig</title>
     <desc lang="en">Peppa, das kleine Schweinemädchen im roten Kleid, ist neugierig und klug und stürzt sich in fast jedes neue Abenteuer. Sie liebt Schokoladenkuchen, Geburtstag feiern, Kostümfeste, Geheimnisse jeder Art, Fahrrad fahren und picknicken.</desc>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205060500 +0000" channel="SuperRTL.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="SuperRTL.uk@SD">
     <title lang="en">Weihnachtsmann &amp; Co. KG</title>
     <desc lang="en">Andy liebt seinen Plüschhasen Schnüppi über alles. Sein Bruder Frank findet allerdings, dass Kuschelhasen nur etwas für Kleinkinder sind und wirft Schnüppi aus dem Fenster. Während Andy ganz verzweifelt ist, sendet das kleine Kaninchen Notsignale...</desc>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="SuperRTL.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205060500 +0000" channel="SuperRTL.uk@SD">
     <title lang="en">Weihnachtsmann &amp; Co. KG</title>
     <desc lang="en">Andy liebt seinen Plüschhasen Schnüppi über alles. Sein Bruder Frank findet allerdings, dass Kuschelhasen nur etwas für Kleinkinder sind und wirft Schnüppi aus dem Fenster. Während Andy ganz verzweifelt ist, sendet das kleine Kaninchen Notsignale...</desc>
   </programme>
@@ -198360,11 +198322,11 @@
     <title lang="en">SWR Aktuell Baden-Württemberg</title>
     <desc lang="en">Diese Sendung berichtet über aktuelle Neuigkeiten aus Baden-Württemberg und Rheinland-Pfalz.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205065500 +0000" channel="SWRFernsehenBW.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="SWRFernsehenBW.uk@SD">
     <title lang="en">SWR3 FIT</title>
     <desc lang="en">Die Ausgabe ist perfekt für alle, die auch am Wochenende gerne früh aufstehen, zur Arbeit unterwegs sind oder Lust auf Abwechslung haben. Während der Musikstrecken ergänzen aktuelle Nachrichten zum Nachlesen die Livebilder aus dem Studio.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="SWRFernsehenBW.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205065500 +0000" channel="SWRFernsehenBW.uk@SD">
     <title lang="en">SWR3 FIT</title>
     <desc lang="en">Die Ausgabe ist perfekt für alle, die auch am Wochenende gerne früh aufstehen, zur Arbeit unterwegs sind oder Lust auf Abwechslung haben. Während der Musikstrecken ergänzen aktuelle Nachrichten zum Nachlesen die Livebilder aus dem Studio.</desc>
   </programme>
@@ -198604,11 +198566,11 @@
     <title lang="en">SWR Aktuell Baden-Württemberg</title>
     <desc lang="en">Diese Sendung berichtet über aktuelle Neuigkeiten aus Baden-Württemberg und Rheinland-Pfalz.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205065500 +0000" channel="SWRFernsehenRP.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="SWRFernsehenRP.uk@SD">
     <title lang="en">SWR3 FIT</title>
     <desc lang="en">Die Ausgabe ist perfekt für alle, die auch am Wochenende gerne früh aufstehen, zur Arbeit unterwegs sind oder Lust auf Abwechslung haben. Während der Musikstrecken ergänzen aktuelle Nachrichten zum Nachlesen die Livebilder aus dem Studio.</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="SWRFernsehenRP.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205065500 +0000" channel="SWRFernsehenRP.uk@SD">
     <title lang="en">SWR3 FIT</title>
     <desc lang="en">Die Ausgabe ist perfekt für alle, die auch am Wochenende gerne früh aufstehen, zur Arbeit unterwegs sind oder Lust auf Abwechslung haben. Während der Musikstrecken ergänzen aktuelle Nachrichten zum Nachlesen die Livebilder aus dem Studio.</desc>
   </programme>
@@ -198846,11 +198808,11 @@
   <programme start="20261205051700 +0000" stop="20261205053000 +0000" channel="Tagesschau24.uk@SD">
     <title lang="en">Extra</title>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205061500 +0000" channel="Tagesschau24.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="Tagesschau24.uk@SD">
     <title lang="en">MEX. das marktmagazin</title>
     <desc lang="en">Gezeigt wird ein wöchentliches Wirtschaftsmagazin mit diversen Themen und Beiträgen.</desc>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="Tagesschau24.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205061500 +0000" channel="Tagesschau24.uk@SD">
     <title lang="en">MEX. das marktmagazin</title>
     <desc lang="en">Gezeigt wird ein wöchentliches Wirtschaftsmagazin mit diversen Themen und Beiträgen.</desc>
   </programme>
@@ -200113,11 +200075,11 @@
     <title lang="en">Hour of Power</title>
     <desc lang="en">BIBELTV: CHRISTLICH MEISTGESEHEN LEBENSVERÄNDERND Seit über vierzig Jahren ist Hour of Power der meistgesehene Fernsehgottesdienst der Welt. Bobby Schuller ist seit 2012 Pastor dieser Gemeinde. Seine Predigten sind lebensnah und alltagsrelevant.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205120000 +0000" channel="Tele5.uk@SD">
+  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="Tele5.uk@SD">
     <title lang="en">Infomercial</title>
     <desc lang="en">Das TV-Shopping Erlebnis bietet innovative, qualitativ hochwertige Produkte die den Alltag erleichtern zu einem sehr attraktiven Preis. Innovationen aus aller Welt werden zu einem unterhaltsamen Einkaufserlebnis.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="Tele5.uk@SD">
+  <programme start="20261205055500 +0000" stop="20261205120000 +0000" channel="Tele5.uk@SD">
     <title lang="en">Infomercial</title>
     <desc lang="en">Das TV-Shopping Erlebnis bietet innovative, qualitativ hochwertige Produkte die den Alltag erleichtern zu einem sehr attraktiven Preis. Innovationen aus aller Welt werden zu einem unterhaltsamen Einkaufserlebnis.</desc>
   </programme>
@@ -200214,10 +200176,10 @@
   <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="TLMaroc.uk@SD">
     <title lang="en">Télé Maroc</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="TLMaroc.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="TLMaroc.uk@SD">
     <title lang="en">Télé Maroc</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="TLMaroc.uk@SD">
+  <programme start="20261205050000 +0000" stop="20261205090000 +0000" channel="TLMaroc.uk@SD">
     <title lang="en">Télé Maroc</title>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205130000 +0000" channel="TLMaroc.uk@SD">
@@ -201778,9 +201740,9 @@
   </programme>
   <programme start="20261204100000 +0000" stop="20261204130000 +0000" channel="TimesRadio.uk@SD">
     <title lang="en">Ed Vaizey</title>
-    <desc lang="en">Intelligent and entertaining conversation looking back at the week and talking to people shaping our world</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0056d5fb-d003-42ff-aae9-db13a76eac93/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/0056d5fb-d003-42ff-aae9-db13a76eac93/16-9/640</image>
+    <desc lang="en">Lively discussion and debate around today's big stories</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/15e49146-9916-4663-8818-7424c49ea81f/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/15e49146-9916-4663-8818-7424c49ea81f/16-9/640</image>
   </programme>
   <programme start="20261204130000 +0000" stop="20261204160000 +0000" channel="TimesRadio.uk@SD">
     <title lang="en">Ryan Tubridy in for Ayesha Hazarika</title>
@@ -201820,9 +201782,9 @@
   </programme>
   <programme start="20261205100000 +0000" stop="20261205130000 +0000" channel="TimesRadio.uk@SD">
     <title lang="en">Ed Vaizey</title>
-    <desc lang="en">Intelligent and entertaining conversation looking back at the week and talking to people shaping our world</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/37cb377b-70a9-4170-b65e-f6fda7e74bd3/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/37cb377b-70a9-4170-b65e-f6fda7e74bd3/16-9/640</image>
+    <desc lang="en">Lively discussion and debate around today's big stories</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/875448ed-627d-45a3-85c6-5753c57eb06f/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/875448ed-627d-45a3-85c6-5753c57eb06f/16-9/640</image>
   </programme>
   <programme start="20261205130000 +0000" stop="20261205160000 +0000" channel="TimesRadio.uk@SD">
     <title lang="en">Jane Mulkerrins</title>
@@ -203674,10 +203636,10 @@
     <image>https://images.metadata.sky.com/pd-image/2a5a97f6-a690-468d-8354-eb0d0180cfa6/16-9/640</image>
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="TNTSports1.uk@HD">
-    <title lang="en">Alpine Skiing World Cup - Men's</title>
-    <desc lang="en">The first of back-to-back men's downhills on the Birds of Prey course in Beaver Creek, the Bernhard Russi-designed slope built for the 1999 World Championships.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640</image>
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c0d0af35-d06a-469e-ab8f-6ed4346ae16e/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/c0d0af35-d06a-469e-ab8f-6ed4346ae16e/16-9/640</image>
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="TNTSports1.uk@HD">
     <title lang="en">Alpine Skiing World Cup - Men's</title>
@@ -203686,16 +203648,16 @@
     <image>https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640</image>
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="TNTSports1.uk@HD">
-    <title lang="en">Alpine Skiing World Cup - Men's</title>
-    <desc lang="en">The first of back-to-back men's downhills on the Birds of Prey course in Beaver Creek, the Bernhard Russi-designed slope built for the 1999 World Championships.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640</image>
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/767bf976-960b-4030-a040-02290dfc76b6/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/767bf976-960b-4030-a040-02290dfc76b6/16-9/640</image>
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="TNTSports1.uk@HD">
-    <title lang="en">Alpine Skiing World Cup - Men's</title>
-    <desc lang="en">The first of back-to-back men's downhills on the Birds of Prey course in Beaver Creek, the Bernhard Russi-designed slope built for the 1999 World Championships.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640</image>
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/84626e0d-76dc-4dd9-92c7-c3ba3fdcb760/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/84626e0d-76dc-4dd9-92c7-c3ba3fdcb760/16-9/640</image>
   </programme>
   <programme start="20261204120000 +0000" stop="20261204131500 +0000" channel="TNTSports1.uk@HD">
     <title lang="en">Live Skeleton: IBSF World Cup</title>
@@ -204531,7 +204493,7 @@
   </programme>
   <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="TNTSports1.uk@HD">
     <title lang="en">UEL &amp; UECL Magazine</title>
-    <desc lang="en">A round-up of all the latest action and stories from the UEFA Europa League and Conference League.</desc>
+    <desc lang="en">On this week's episode Tony Bloom, Paul Barber and Fabian Hurzeler discuss the evolution of Brighton, Orkun Kokcu, explains why Besiktas is the club of his heart, and much more.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ba053584-847d-4d12-8b05-03c91159adf4/16-9/640" />
     <episode-num system="xmltv_ns">25.5.0/1</episode-num>
     <episode-num system="onscreen">S26E06</episode-num>
@@ -204547,7 +204509,7 @@
   </programme>
   <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="TNTSports1.uk@HD">
     <title lang="en">UEL &amp; UECL Magazine</title>
-    <desc lang="en">A round-up of all the latest action and stories from the UEFA Europa League and Conference League.</desc>
+    <desc lang="en">On this week's episode Tony Bloom, Paul Barber and Fabian Hurzeler discuss the evolution of Brighton, Orkun Kokcu, explains why Besiktas is the club of his heart, and much more.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ba053584-847d-4d12-8b05-03c91159adf4/16-9/640" />
     <episode-num system="xmltv_ns">25.5.0/1</episode-num>
     <episode-num system="onscreen">S26E06</episode-num>
@@ -204555,7 +204517,7 @@
   </programme>
   <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="TNTSports1.uk@HD">
     <title lang="en">UEL &amp; UECL Magazine</title>
-    <desc lang="en">A round-up of all the latest action and stories from the UEFA Europa League and Conference League.</desc>
+    <desc lang="en">On this week's episode Tony Bloom, Paul Barber and Fabian Hurzeler discuss the evolution of Brighton, Orkun Kokcu, explains why Besiktas is the club of his heart, and much more.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ba053584-847d-4d12-8b05-03c91159adf4/16-9/640" />
     <episode-num system="xmltv_ns">25.5.0/1</episode-num>
     <episode-num system="onscreen">S26E06</episode-num>
@@ -205511,7 +205473,7 @@
   </programme>
   <programme start="20261204130000 +0000" stop="20261204163000 +0000" channel="TNTSports3.uk@HD">
     <title lang="en">Live Snooker: UK Championship</title>
-    <desc lang="en">Snooker action from the UK Championship.</desc>
+    <desc lang="en">Eight-time UK champion Ronnie O'Sullivan takes on two-time winner Judd Trump in this irresistible quarter final match-up.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d86c2143-98e0-49a4-bd47-ffe9464f9a20/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/d86c2143-98e0-49a4-bd47-ffe9464f9a20/16-9/640</image>
   </programme>
@@ -205563,7 +205525,7 @@
   </programme>
   <programme start="20261204190000 +0000" stop="20261204223000 +0000" channel="TNTSports3.uk@HD">
     <title lang="en">Live Snooker: UK Championship</title>
-    <desc lang="en">Snooker action from the UK Championship.</desc>
+    <desc lang="en">Following a smooth victory over Barry Hawkins, Shaun Murphy faces world champion Wu Yize after his impressive fight-back in the last 16.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1a6b7069-e3c5-4068-b292-666693b27a96/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/1a6b7069-e3c5-4068-b292-666693b27a96/16-9/640</image>
   </programme>
@@ -205831,7 +205793,7 @@
   </programme>
   <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="TNTSports3.uk@HD">
     <title lang="en">Live: UFC Fight Night Prelims</title>
-    <desc lang="en">Action from the UFC Fight Night prelims at The Venue in Riyadh, Saudi Arabia, ahead of the middleweight bout between Israel Adesanya and Sharabutdin Magomedov.</desc>
+    <desc lang="en">Action from the UFC Fight Night prelims at The Venue in Riyadh, Saudi Arabia, ahead of the middleweight bout between Israel Adesanya and Roman Kopylov.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/db04267d-5498-4a06-bd8f-fd2a849a47d3/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/db04267d-5498-4a06-bd8f-fd2a849a47d3/16-9/640</image>
   </programme>
@@ -205843,7 +205805,7 @@
   </programme>
   <programme start="20261205180000 +0000" stop="20261205213000 +0000" channel="TNTSports3.uk@HD">
     <title lang="en">Live: UFC Fight Night</title>
-    <desc lang="en">Action from UFC Fight Night at The Venue in Riyadh, Saudi Arabia, headlined by the middleweight bout between former champion Israel Adesanya and Russia's Sharabutdin Magomedov.</desc>
+    <desc lang="en">Action from UFC Fight Night at The Venue in Riyadh, Saudi Arabia, headlined by the middleweight bout between former champion Israel Adesanya and Russia's Roman Kopylov.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2bf022e9-3813-4215-bf60-c7cbb2f72e9c/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/2bf022e9-3813-4215-bf60-c7cbb2f72e9c/16-9/640</image>
   </programme>
@@ -208482,11 +208444,11 @@
     <title lang="en">Top Money</title>
     <desc lang="en">Unveiling the spending habits of the viewer's favourite celebrities.</desc>
   </programme>
-  <programme start="20261205041700 +0000" stop="20261205061500 +0000" channel="TraceUrban.uk@SD">
+  <programme start="20261205041700 +0000" stop="20261205044700 +0000" channel="TraceUrban.uk@SD">
     <title lang="en">Playlist</title>
     <desc lang="en">One hundred percent music, videos, and reports.</desc>
   </programme>
-  <programme start="20261205041700 +0000" stop="20261205044700 +0000" channel="TraceUrban.uk@SD">
+  <programme start="20261205041700 +0000" stop="20261205061500 +0000" channel="TraceUrban.uk@SD">
     <title lang="en">Playlist</title>
     <desc lang="en">One hundred percent music, videos, and reports.</desc>
   </programme>
@@ -214512,11 +214474,11 @@
     <title lang="en">Basik</title>
     <desc lang="en">Magazine hebdomadaire de reportages. Chaque semaine, Basik explore des problématiques liées à l'économie, à l'argent, aux énergies, et au quotidien des romand.e.s. Basik met les histoires et les destins personnels en avant.</desc>
   </programme>
-  <programme start="20261205055800 +0000" stop="20261205062600 +0000" channel="TV5MondeEurope.uk@SD">
+  <programme start="20261205055800 +0000" stop="20261205062800 +0000" channel="TV5MondeEurope.uk@SD">
     <title lang="en">Géopolitis</title>
     <desc lang="en">Après l'effondrement d'un pan de glacier au Népal, les scientifiques rappellent qu'à l'heure du dérèglement climatique, les glaciers devenus très vulnérables se font de plus en plus dangereux.</desc>
   </programme>
-  <programme start="20261205055800 +0000" stop="20261205062800 +0000" channel="TV5MondeEurope.uk@SD">
+  <programme start="20261205055800 +0000" stop="20261205062600 +0000" channel="TV5MondeEurope.uk@SD">
     <title lang="en">Géopolitis</title>
     <desc lang="en">Après l'effondrement d'un pan de glacier au Népal, les scientifiques rappellent qu'à l'heure du dérèglement climatique, les glaciers devenus très vulnérables se font de plus en plus dangereux.</desc>
   </programme>
@@ -215747,11 +215709,11 @@
     <title lang="en">Holiday and Cruise</title>
     <desc lang="en">Travel.</desc>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205080000 +0000" channel="TVCruiseChannel.uk@SD">
+  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="TVCruiseChannel.uk@SD">
     <title lang="en">Holiday and Cruise</title>
     <desc lang="en">Travel.</desc>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="TVCruiseChannel.uk@SD">
+  <programme start="20261205040000 +0000" stop="20261205080000 +0000" channel="TVCruiseChannel.uk@SD">
     <title lang="en">Holiday and Cruise</title>
     <desc lang="en">Travel.</desc>
   </programme>
@@ -223999,11 +223961,11 @@
     <title lang="en">How to Clean Up for Cash</title>
     <desc lang="en">Josie and the team are in Essex helping David, who wants rid of his girlfriend Amanda's bargain buys. David has a vintage candy floss business and Amanda runs a retro ice cream parlour, so they're a match made in sugar heaven.</desc>
   </programme>
-  <programme start="20261205045000 +0000" stop="20261205060500 +0000" channel="UTV.uk@Plus1">
+  <programme start="20261205045000 +0000" stop="20261205052000 +0000" channel="UTV.uk@Plus1">
     <title lang="en">Unwind with ITV</title>
     <desc lang="en">A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.</desc>
   </programme>
-  <programme start="20261205045000 +0000" stop="20261205052000 +0000" channel="UTV.uk@Plus1">
+  <programme start="20261205045000 +0000" stop="20261205060500 +0000" channel="UTV.uk@Plus1">
     <title lang="en">Unwind with ITV</title>
     <desc lang="en">A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.</desc>
   </programme>
@@ -227728,11 +227690,11 @@
   <programme start="20261205045500 +0000" stop="20261205054500 +0000" channel="VOX.uk@SD">
     <title lang="en">CSI: New York</title>
   </programme>
-  <programme start="20261205054500 +0000" stop="20261205062500 +0000" channel="VOX.uk@SD">
+  <programme start="20261205054500 +0000" stop="20261205061500 +0000" channel="VOX.uk@SD">
     <title lang="en">Criminal Intent - Verbrechen im Visier</title>
     <desc lang="en">Der Mord an Kerri, die offenbar als Drogenkurier fungierte, bringt Logan und Barek auf die Spuren eines Medizinskandals. Hauptverdächtige ist die Chirurgin Christine Ansel. Sie gibt vor, im Namen ihrer Stiftung Operationen in Guatemala durchzuführen.</desc>
   </programme>
-  <programme start="20261205054500 +0000" stop="20261205061500 +0000" channel="VOX.uk@SD">
+  <programme start="20261205054500 +0000" stop="20261205062500 +0000" channel="VOX.uk@SD">
     <title lang="en">Criminal Intent - Verbrechen im Visier</title>
     <desc lang="en">Der Mord an Kerri, die offenbar als Drogenkurier fungierte, bringt Logan und Barek auf die Spuren eines Medizinskandals. Hauptverdächtige ist die Chirurgin Christine Ansel. Sie gibt vor, im Namen ihrer Stiftung Operationen in Guatemala durchzuführen.</desc>
   </programme>
@@ -227932,11 +227894,11 @@
     <title lang="en">Verklag mich doch!</title>
     <desc lang="en">Dieter Koch kauft seinem Vermieter Thomas Winter eine seiner Ein-Euro-Filialen ab. Allerdings macht er schnell die unliebsame Bekanntschaft mit einer Hehlerbande, die anscheinend über diesen Laden ihre Geschäfte abgewickelt hat.</desc>
   </programme>
-  <programme start="20261205054500 +0000" stop="20261205063500 +0000" channel="Voxup.uk@SD">
+  <programme start="20261205054500 +0000" stop="20261205061500 +0000" channel="Voxup.uk@SD">
     <title lang="en">Verklag mich doch!</title>
     <desc lang="en">Der Bademeister Gerd kann einen Schwimmer gerade noch vor dem Ertrinken retten. Der Mann muss in kritischem Zustand ins Krankenhaus. Seine Frau sieht in Gerd den Schuldigen und unternimmt alles, um seine berufliche Existenz zu zerstören.</desc>
   </programme>
-  <programme start="20261205054500 +0000" stop="20261205061500 +0000" channel="Voxup.uk@SD">
+  <programme start="20261205054500 +0000" stop="20261205063500 +0000" channel="Voxup.uk@SD">
     <title lang="en">Verklag mich doch!</title>
     <desc lang="en">Der Bademeister Gerd kann einen Schwimmer gerade noch vor dem Ertrinken retten. Der Mann muss in kritischem Zustand ins Krankenhaus. Seine Frau sieht in Gerd den Schuldigen und unternimmt alles, um seine berufliche Existenz zu zerstören.</desc>
   </programme>
@@ -230723,10 +230685,10 @@
     <title lang="en">Lost Places</title>
     <desc lang="en">Die Dokumentationsreihe beschäftigt sich mit besonderen Gebäuden, die in ihrer Blütezeit als architektonische Meisterwerke galten. Als sie jedoch im Laufe der Zeit ausgedient haben, wurden sie als verlassene Ruinen ihrem Schicksal überlassen.</desc>
   </programme>
-  <programme start="20261205055900 +0000" stop="20261205061200 +0000" channel="Welt.uk@SD">
+  <programme start="20261205055900 +0000" stop="20261205062900 +0000" channel="Welt.uk@SD">
     <title lang="en">Die Welt am Morgen</title>
   </programme>
-  <programme start="20261205055900 +0000" stop="20261205062900 +0000" channel="Welt.uk@SD">
+  <programme start="20261205055900 +0000" stop="20261205061200 +0000" channel="Welt.uk@SD">
     <title lang="en">Die Welt am Morgen</title>
   </programme>
   <programme start="20261205061200 +0000" stop="20261205062200 +0000" channel="Welt.uk@SD">
@@ -231121,11 +231083,11 @@
     <title lang="en">Safari</title>
     <desc lang="en">Having different chefs from different Arab countries prepare dishes that are famous throughout the region.</desc>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205070000 +0000" channel="WildEarth.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="WildEarth.uk@SD">
     <title lang="en">Escape to Nature</title>
     <desc lang="en">Escape to nature with the sights and sounds of the wilderness.</desc>
   </programme>
-  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="WildEarth.uk@SD">
+  <programme start="20261205053000 +0000" stop="20261205070000 +0000" channel="WildEarth.uk@SD">
     <title lang="en">Escape to Nature</title>
     <desc lang="en">Escape to nature with the sights and sounds of the wilderness.</desc>
   </programme>
@@ -231988,11 +231950,11 @@
     <title lang="en">Dylans Spielkiste</title>
     <desc lang="en">Müllmann Dylan sammelt den Müll der Wiesenbewohner ein. Mit Ozzy und Bitsy räumt er fleißig auf, doch ein gerissener Müllsack sorgt für ein stinkendes Missgeschick.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205060500 +0000" channel="ZDF.uk@HD">
+  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="ZDF.uk@HD">
     <title lang="en">Meine Freundin Conni</title>
     <desc lang="en">Süßer Zimtduft liegt in der Luft, es riecht nach Tannengrün und schmeckt nach Schokolade. Conni liebt die schöne Adventszeit. In diesem Jahr bastelt sie mit Mama den Kranz selbst. Im Kindergarten stellen die Kinder Strohsterne her und Papa dekoriert gemeinsam mit Conni das Haus. Zu Hause basteln Conni und Mama die Advents-Kerzen aus Bienenwachs und Conni darf zum ersten Mal die Kerzen ganz alleine anzünden. Toller erster Advent.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="ZDF.uk@HD">
+  <programme start="20261205055500 +0000" stop="20261205060500 +0000" channel="ZDF.uk@HD">
     <title lang="en">Meine Freundin Conni</title>
     <desc lang="en">Süßer Zimtduft liegt in der Luft, es riecht nach Tannengrün und schmeckt nach Schokolade. Conni liebt die schöne Adventszeit. In diesem Jahr bastelt sie mit Mama den Kranz selbst. Im Kindergarten stellen die Kinder Strohsterne her und Papa dekoriert gemeinsam mit Conni das Haus. Zu Hause basteln Conni und Mama die Advents-Kerzen aus Bienenwachs und Conni darf zum ersten Mal die Kerzen ganz alleine anzünden. Toller erster Advent.</desc>
   </programme>
@@ -232294,11 +232256,11 @@
     <title lang="en">makro</title>
     <desc lang="en">Die 30-minütige Wirtschaftssendung erklärt die Zusammenhänge von Ökonomie und Gesellschaft.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205062000 +0000" channel="Zdfinfo.uk@HD">
+  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="Zdfinfo.uk@HD">
     <title lang="en">Terra X</title>
     <desc lang="en">Gezeigt werden Beiträge zu den Themenbereichen Geschichte, Geografie, Archäologie, Wissenschaft, Natur und Tierwelt. Diese führen an bedeutsame Orte der Menschheitsgeschichte, in exotische Tier- und Pflanzenwelten oder an den Rand des Universums.</desc>
   </programme>
-  <programme start="20261205055500 +0000" stop="20261205062500 +0000" channel="Zdfinfo.uk@HD">
+  <programme start="20261205055500 +0000" stop="20261205062000 +0000" channel="Zdfinfo.uk@HD">
     <title lang="en">Terra X</title>
     <desc lang="en">Gezeigt werden Beiträge zu den Themenbereichen Geschichte, Geografie, Archäologie, Wissenschaft, Natur und Tierwelt. Diese führen an bedeutsame Orte der Menschheitsgeschichte, in exotische Tier- und Pflanzenwelten oder an den Rand des Universums.</desc>
   </programme>
@@ -232541,11 +232503,11 @@
     <title lang="en">Sketch History</title>
     <desc lang="en">In der Sketchcomedy sollen absurde und komische Geschichten hinter historischen Ereignissen gezeigt werden. Die Zuschauer werden auf eine Reise durch die Geschichte der Menschheit genommen, von den Urzeitmenschen bis zur Neuzeit.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205061000 +0000" channel="Zdfneo.uk@HD">
+  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Zdfneo.uk@HD">
     <title lang="en">Die Schwarzwaldklinik</title>
     <desc lang="en">Professor Klaus Brinkmann, ein erfolgreicher Chirurg, wird in seinem Heimatort Chefarzt der Schwarzwaldklinik. Zusammen mit seiner Haushälterin Käti zieht er in sein Geburtshaus ein, in dem auch sein Sohn Udo, ebenfalls Arzt der Klinik, wohnt. Friedhelm Hensle, der riskant fährt und es auch mit der Promillegrenze nicht sehr genau nimmt, prallt schuldhaft auf den Wagen eines Ehepaares. Alle drei werden in die Schwarzwaldklinik eingeliefert.</desc>
   </programme>
-  <programme start="20261205052500 +0000" stop="20261205055500 +0000" channel="Zdfneo.uk@HD">
+  <programme start="20261205052500 +0000" stop="20261205061000 +0000" channel="Zdfneo.uk@HD">
     <title lang="en">Die Schwarzwaldklinik</title>
     <desc lang="en">Professor Klaus Brinkmann, ein erfolgreicher Chirurg, wird in seinem Heimatort Chefarzt der Schwarzwaldklinik. Zusammen mit seiner Haushälterin Käti zieht er in sein Geburtshaus ein, in dem auch sein Sohn Udo, ebenfalls Arzt der Klinik, wohnt. Friedhelm Hensle, der riskant fährt und es auch mit der Promillegrenze nicht sehr genau nimmt, prallt schuldhaft auf den Wagen eines Ehepaares. Alle drei werden in die Schwarzwaldklinik eingeliefert.</desc>
   </programme>
@@ -234181,10 +234143,10 @@
     <image>https://images.metadata.sky.com/pd-image/2a5a97f6-a690-468d-8354-eb0d0180cfa6/16-9/640</image>
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="tntsports1.uk">
-    <title lang="en">Alpine Skiing World Cup - Men's</title>
-    <desc lang="en">The first of back-to-back men's downhills on the Birds of Prey course in Beaver Creek, the Bernhard Russi-designed slope built for the 1999 World Championships.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640</image>
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c0d0af35-d06a-469e-ab8f-6ed4346ae16e/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/c0d0af35-d06a-469e-ab8f-6ed4346ae16e/16-9/640</image>
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="tntsports1.uk">
     <title lang="en">Alpine Skiing World Cup - Men's</title>
@@ -234193,16 +234155,16 @@
     <image>https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640</image>
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="tntsports1.uk">
-    <title lang="en">Alpine Skiing World Cup - Men's</title>
-    <desc lang="en">The first of back-to-back men's downhills on the Birds of Prey course in Beaver Creek, the Bernhard Russi-designed slope built for the 1999 World Championships.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640</image>
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/767bf976-960b-4030-a040-02290dfc76b6/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/767bf976-960b-4030-a040-02290dfc76b6/16-9/640</image>
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="tntsports1.uk">
-    <title lang="en">Alpine Skiing World Cup - Men's</title>
-    <desc lang="en">The first of back-to-back men's downhills on the Birds of Prey course in Beaver Creek, the Bernhard Russi-designed slope built for the 1999 World Championships.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/e380183b-90a4-45f7-8400-b04151fb0169/16-9/640</image>
+    <title lang="en">TNT Sports Reload</title>
+    <desc lang="en">The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/84626e0d-76dc-4dd9-92c7-c3ba3fdcb760/16-9/640" />
+    <image>https://images.metadata.sky.com/pd-image/84626e0d-76dc-4dd9-92c7-c3ba3fdcb760/16-9/640</image>
   </programme>
   <programme start="20261204120000 +0000" stop="20261204131500 +0000" channel="tntsports1.uk">
     <title lang="en">Live Skeleton: IBSF World Cup</title>
@@ -235038,7 +235000,7 @@
   </programme>
   <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="tntsports1.uk">
     <title lang="en">UEL &amp; UECL Magazine</title>
-    <desc lang="en">A round-up of all the latest action and stories from the UEFA Europa League and Conference League.</desc>
+    <desc lang="en">On this week's episode Tony Bloom, Paul Barber and Fabian Hurzeler discuss the evolution of Brighton, Orkun Kokcu, explains why Besiktas is the club of his heart, and much more.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ba053584-847d-4d12-8b05-03c91159adf4/16-9/640" />
     <episode-num system="xmltv_ns">25.5.0/1</episode-num>
     <episode-num system="onscreen">S26E06</episode-num>
@@ -235054,7 +235016,7 @@
   </programme>
   <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="tntsports1.uk">
     <title lang="en">UEL &amp; UECL Magazine</title>
-    <desc lang="en">A round-up of all the latest action and stories from the UEFA Europa League and Conference League.</desc>
+    <desc lang="en">On this week's episode Tony Bloom, Paul Barber and Fabian Hurzeler discuss the evolution of Brighton, Orkun Kokcu, explains why Besiktas is the club of his heart, and much more.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ba053584-847d-4d12-8b05-03c91159adf4/16-9/640" />
     <episode-num system="xmltv_ns">25.5.0/1</episode-num>
     <episode-num system="onscreen">S26E06</episode-num>
@@ -235062,7 +235024,7 @@
   </programme>
   <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="tntsports1.uk">
     <title lang="en">UEL &amp; UECL Magazine</title>
-    <desc lang="en">A round-up of all the latest action and stories from the UEFA Europa League and Conference League.</desc>
+    <desc lang="en">On this week's episode Tony Bloom, Paul Barber and Fabian Hurzeler discuss the evolution of Brighton, Orkun Kokcu, explains why Besiktas is the club of his heart, and much more.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ba053584-847d-4d12-8b05-03c91159adf4/16-9/640" />
     <episode-num system="xmltv_ns">25.5.0/1</episode-num>
     <episode-num system="onscreen">S26E06</episode-num>
@@ -236018,7 +235980,7 @@
   </programme>
   <programme start="20261204130000 +0000" stop="20261204163000 +0000" channel="tntsports3.uk">
     <title lang="en">Live Snooker: UK Championship</title>
-    <desc lang="en">Snooker action from the UK Championship.</desc>
+    <desc lang="en">Eight-time UK champion Ronnie O'Sullivan takes on two-time winner Judd Trump in this irresistible quarter final match-up.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d86c2143-98e0-49a4-bd47-ffe9464f9a20/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/d86c2143-98e0-49a4-bd47-ffe9464f9a20/16-9/640</image>
   </programme>
@@ -236070,7 +236032,7 @@
   </programme>
   <programme start="20261204190000 +0000" stop="20261204223000 +0000" channel="tntsports3.uk">
     <title lang="en">Live Snooker: UK Championship</title>
-    <desc lang="en">Snooker action from the UK Championship.</desc>
+    <desc lang="en">Following a smooth victory over Barry Hawkins, Shaun Murphy faces world champion Wu Yize after his impressive fight-back in the last 16.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1a6b7069-e3c5-4068-b292-666693b27a96/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/1a6b7069-e3c5-4068-b292-666693b27a96/16-9/640</image>
   </programme>
@@ -236338,7 +236300,7 @@
   </programme>
   <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="tntsports3.uk">
     <title lang="en">Live: UFC Fight Night Prelims</title>
-    <desc lang="en">Action from the UFC Fight Night prelims at The Venue in Riyadh, Saudi Arabia, ahead of the middleweight bout between Israel Adesanya and Sharabutdin Magomedov.</desc>
+    <desc lang="en">Action from the UFC Fight Night prelims at The Venue in Riyadh, Saudi Arabia, ahead of the middleweight bout between Israel Adesanya and Roman Kopylov.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/db04267d-5498-4a06-bd8f-fd2a849a47d3/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/db04267d-5498-4a06-bd8f-fd2a849a47d3/16-9/640</image>
   </programme>
@@ -236350,7 +236312,7 @@
   </programme>
   <programme start="20261205180000 +0000" stop="20261205213000 +0000" channel="tntsports3.uk">
     <title lang="en">Live: UFC Fight Night</title>
-    <desc lang="en">Action from UFC Fight Night at The Venue in Riyadh, Saudi Arabia, headlined by the middleweight bout between former champion Israel Adesanya and Russia's Sharabutdin Magomedov.</desc>
+    <desc lang="en">Action from UFC Fight Night at The Venue in Riyadh, Saudi Arabia, headlined by the middleweight bout between former champion Israel Adesanya and Russia's Roman Kopylov.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2bf022e9-3813-4215-bf60-c7cbb2f72e9c/16-9/640" />
     <image>https://images.metadata.sky.com/pd-image/2bf022e9-3813-4215-bf60-c7cbb2f72e9c/16-9/640</image>
   </programme>
@@ -257567,7 +257529,7 @@
   </programme>
   <programme start="20261205233000 +0000" stop="20261206000000 +0000" channel="bbcnews.uk">
     <title lang="en">Talking Business</title>
-    <desc lang="en">Examining the business stories and economic trends that are re-shaping our world. [S] [HD]</desc>
+    <desc lang="en">What does the Nvidia scandal tell us about the US China trade war? [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c9f8c3eb-a0ca-4b34-b20a-487eda4dbc9d/16-9/640" />
     <episode-num system="xmltv_ns">0.42.0/1</episode-num>
     <episode-num system="onscreen">S01E43</episode-num>
@@ -258155,7 +258117,7 @@
   </programme>
   <programme start="20261204185000 +0000" stop="20261204185800 +0000" channel="cbeebies.uk">
     <title lang="en">New: CBeebies Bedtime Stories</title>
-    <desc lang="en">04/12/2026. A different story read each night just before bedtime. [S] [HD]</desc>
+    <desc lang="en">Andy Day - The Pirates Are Coming. Join Andy Day as Long John Silver as he goes on a pirate adventure with a twist you won't see coming! [S] [HD]</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cb41d29a-640a-4526-9360-5857bce78128/16-9/640" />
     <episode-num system="xmltv_ns">0.17.0/1</episode-num>
     <episode-num system="onscreen">S01E18</episode-num>
@@ -261007,13 +260969,17 @@
   <programme start="20261204063200 +0000" stop="20261204063900 +0000" channel="babytv.uk">
     <title lang="en">LaLe Ki LoLu</title>
     <desc lang="en">Lale and Lolu visit the magical world of ancient Egypt with it's hieroglyphics, pyramids and colossal statues all bursting with the playfulness and colorfulness of LaleKiLolu. S1 Ep6</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e2eb21af-b3c7-4de2-9d94-a50e8ffc0b4a/16-9/640" />
-    <image>https://images.metadata.sky.com/pd-image/e2eb21af-b3c7-4de2-9d94-a50e8ffc0b4a/16-9/640</image>
+    <icon src="https://images.metadata.sky.com/pd-image/8b5dab95-ce36-4138-8efe-4d3341587ed3/16-9/640" />
+    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <image>https://images.metadata.sky.com/pd-image/8b5dab95-ce36-4138-8efe-4d3341587ed3/16-9/640</image>
   </programme>
   <programme start="20261204063900 +0000" stop="20261204064300 +0000" channel="babytv.uk">
     <title lang="en">Songs &amp; Rhymes</title>
     <desc lang="en">Draco has fun ice skating with Billy and Bambam, a snowman and a Christmas tree.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6477da2f-3c9b-4017-9ec8-5a65909f311f/16-9/640" />
+    <episode-num system="xmltv_ns">2018.133.0/1</episode-num>
+    <episode-num system="onscreen">S2019E134</episode-num>
     <image>https://images.metadata.sky.com/pd-image/6477da2f-3c9b-4017-9ec8-5a65909f311f/16-9/640</image>
   </programme>
   <programme start="20261204064300 +0000" stop="20261204064700 +0000" channel="babytv.uk">
@@ -274869,11 +274835,11 @@
     <title lang="en">Dead Man's Wire</title>
     <desc lang="en">On Feb. 8, 1977, disgruntled real-estate developer Tony Kiritsis takes mortgage broker Richard Hall hostage, keeping him tied up in his apartment with a sawn-off shotgun pointed at his chest.</desc>
   </programme>
-  <programme start="20261205051500 +0000" stop="20261205064500 +0000" channel="dev.linear.en.100253">
+  <programme start="20261205051500 +0000" stop="20261205054500 +0000" channel="dev.linear.en.100253">
     <title lang="en">The Desperate Hour</title>
     <desc lang="en">A mother mourning the loss of her husband lives with her teenage son in a small town. As she's on a jog in the woods, she finds her town thrown into chaos as a shooting takes place at her son's school.</desc>
   </programme>
-  <programme start="20261205051500 +0000" stop="20261205054500 +0000" channel="dev.linear.en.100253">
+  <programme start="20261205051500 +0000" stop="20261205064500 +0000" channel="dev.linear.en.100253">
     <title lang="en">The Desperate Hour</title>
     <desc lang="en">A mother mourning the loss of her husband lives with her teenage son in a small town. As she's on a jog in the woods, she finds her town thrown into chaos as a shooting takes place at her son's school.</desc>
   </programme>
@@ -274988,11 +274954,11 @@
     <title lang="en">The Pirates! In an Adventure With Scientists</title>
     <desc lang="en">An inept swashbuckler decides to make an attempt to win the Pirate of the Year Award, and beat his rivals Black Bellamy and Cutlass Liz in a race to plunder the most booty. His journey takes him to Victorian London where the Pirate Captain must choose between winning Pirate of the Year, or helping his crew.</desc>
   </programme>
-  <programme start="20261205045500 +0000" stop="20261205063500 +0000" channel="dev.linear.en.100257">
+  <programme start="20261205045500 +0000" stop="20261205052500 +0000" channel="dev.linear.en.100257">
     <title lang="en">Small Foot</title>
     <desc lang="en">Migo is a friendly Yeti who discovers something that he didn't know existed: a human. When his fellow villagers refuse to believe him, Migo embarks on an epic journey to find the mysterious creature that can put him back in good graces.</desc>
   </programme>
-  <programme start="20261205045500 +0000" stop="20261205052500 +0000" channel="dev.linear.en.100257">
+  <programme start="20261205045500 +0000" stop="20261205063500 +0000" channel="dev.linear.en.100257">
     <title lang="en">Small Foot</title>
     <desc lang="en">Migo is a friendly Yeti who discovers something that he didn't know existed: a human. When his fellow villagers refuse to believe him, Migo embarks on an epic journey to find the mysterious creature that can put him back in good graces.</desc>
   </programme>
@@ -275412,11 +275378,11 @@
     <title lang="en">Talladega Nights: The Ballad of Ricky Bobby</title>
     <desc lang="en">A champion NASCAR driver's cosy position alongside his best friend at the top of the championship is threatened by a flamboyant French newcomer. With his confidence shattered, the driver draws on the help of his father and some eccentric training techniques to claw his way back to the top.</desc>
   </programme>
-  <programme start="20261205054000 +0000" stop="20261205072500 +0000" channel="dev.linear.en.100261">
+  <programme start="20261205054000 +0000" stop="20261205061000 +0000" channel="dev.linear.en.100261">
     <title lang="en">The Phoenician Scheme</title>
     <desc lang="en">Wealthy businessman, Zsa-zsa Korda appoints his only daughter, a nun, as sole heir to his estate. As Korda embarks on a new enterprise, they soon become the target of scheming tycoons, foreign terrorists, and determined assassins.</desc>
   </programme>
-  <programme start="20261205054000 +0000" stop="20261205061000 +0000" channel="dev.linear.en.100261">
+  <programme start="20261205054000 +0000" stop="20261205072500 +0000" channel="dev.linear.en.100261">
     <title lang="en">The Phoenician Scheme</title>
     <desc lang="en">Wealthy businessman, Zsa-zsa Korda appoints his only daughter, a nun, as sole heir to his estate. As Korda embarks on a new enterprise, they soon become the target of scheming tycoons, foreign terrorists, and determined assassins.</desc>
   </programme>
@@ -275618,11 +275584,11 @@
     <title lang="en">Sky Cinema Preview</title>
     <desc lang="en">Previews of the great films now playing on Sky Cinema, plus other highlights showing on Sky.</desc>
   </programme>
-  <programme start="20261205042000 +0000" stop="20261205070500 +0000" channel="dev.linear.en.100263">
+  <programme start="20261205042000 +0000" stop="20261205045000 +0000" channel="dev.linear.en.100263">
     <title lang="en">Transformers: Age of Extinction</title>
     <desc lang="en">As humanity picks up the pieces after an epic battle, a shadowy group emerges to gain control of history. Meanwhile, a powerful new menace sets its sights on Earth.</desc>
   </programme>
-  <programme start="20261205042000 +0000" stop="20261205045000 +0000" channel="dev.linear.en.100263">
+  <programme start="20261205042000 +0000" stop="20261205070500 +0000" channel="dev.linear.en.100263">
     <title lang="en">Transformers: Age of Extinction</title>
     <desc lang="en">As humanity picks up the pieces after an epic battle, a shadowy group emerges to gain control of history. Meanwhile, a powerful new menace sets its sights on Earth.</desc>
   </programme>
@@ -298756,7 +298722,7 @@
     <image>https://images.metadata.sky.com/pd-image/5d2e476e-69ec-479a-b10d-6e2e53477ab6/16-9/640</image>
   </programme>
   <programme start="20261205224500 +0000" stop="20261205231500 +0000" channel="skysportsmainevent.uk">
-    <title lang="en">WDC Preview Show 2026</title>
+    <title lang="en">New: WDC Preview Show 2027</title>
     <desc lang="en">With the opening round set to get underway Friday 11 December, the Sky Sports Darts team preview the 2026-27 PDC World Darts Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640" />
     <episode-num system="xmltv_ns">0.36.0/1</episode-num>
@@ -298764,7 +298730,7 @@
     <image>https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640</image>
   </programme>
   <programme start="20261205224500 +0000" stop="20261205231500 +0000" channel="skysportsmainevent.uk">
-    <title lang="en">WDC Preview Show 2026</title>
+    <title lang="en">New: WDC Preview Show 2027</title>
     <desc lang="en">With the opening round set to get underway Friday 11 December, the Sky Sports Darts team preview the 2026-27 PDC World Darts Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640" />
     <episode-num system="xmltv_ns">0.36.0/1</episode-num>
@@ -298772,7 +298738,7 @@
     <image>https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640</image>
   </programme>
   <programme start="20261205224500 +0000" stop="20261205231500 +0000" channel="skysportsmainevent.uk">
-    <title lang="en">WDC Preview Show 2026</title>
+    <title lang="en">New: WDC Preview Show 2027</title>
     <desc lang="en">With the opening round set to get underway Friday 11 December, the Sky Sports Darts team preview the 2026-27 PDC World Darts Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/22cd5c2b-2cf5-4b9b-8be6-59b3cac21a2d/16-9/640" />
     <episode-num system="xmltv_ns">0.36.0/1</episode-num>
