@@ -46,22 +46,15 @@ def write_guide(path, channels, programmes):
 
 
 class TurkishIdentityTests(unittest.TestCase):
-    def test_confirmed_previous_channels_are_retained_without_stale_programmes(self):
+    def test_previous_channels_are_retained_without_catalogs_or_stale_programmes(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             current = root / "current.xml"
             previous = root / "previous.xml"
             output = root / "merged.xml"
-            retained_ids = tr_epg.configured_retained_channel_ids()
-            expected = {
-                "BirTV.tr@SD",
-                "BursaTvon6.tr@SD",
-                "OlayTurk.tr@SD",
-                "TAYTV.tr@SD",
-                "TV1.tr@SD",
-                "TV2.tr@SD",
-            }
-            self.assertEqual(retained_ids, expected)
+            returned = root / "returned.xml"
+            recovered = root / "recovered.xml"
+            expected = {"CocukSmart.tr@SD", "Telenews.tr@SD"}
             write_guide(
                 current,
                 [("ATV.tr@SD", "ATV")],
@@ -69,8 +62,11 @@ class TurkishIdentityTests(unittest.TestCase):
             )
             write_guide(
                 previous,
-                [(channel_id, channel_id) for channel_id in sorted(expected)],
-                [(channel_id, "Old programme", "20261128000000 +0300") for channel_id in sorted(expected)],
+                [("ATV.tr@SD", "ATV"), ("CocukSmart.tr@SD", "Çocuk Smart"), ("Telenews.tr@SD", "Telenews")],
+                [
+                    (channel_id, "Expired programme", "20261128090000 +0300")
+                    for channel_id in sorted(expected)
+                ] + [("ATV.tr@SD", "Old news", "20261128090000 +0300")],
             )
             tr_epg.write_merged(
                 [("dsmart", current, None)], output, set(), previous_guides=[previous]
@@ -80,6 +76,29 @@ class TurkishIdentityTests(unittest.TestCase):
             self.assertTrue(expected <= channels)
             programmes = merged.findall("programme")
             self.assertEqual([programme.get("channel") for programme in programmes], ["ATV.tr@SD"])
+            for channel_id in expected:
+                self.assertIsNotNone(merged.find(f"channel[@id='{channel_id}']"))
+                self.assertFalse(merged.findall(f"programme[@channel='{channel_id}']"))
+
+            write_guide(
+                returned,
+                [("source-1", "Çocuk Smart"), ("source-2", "Telenews")],
+                [
+                    ("source-1", "New children programme", "20261204110000 +0300"),
+                    ("source-2", "New news programme", "20261204110000 +0300"),
+                ],
+            )
+            tr_epg.write_merged(
+                [("dsmart", returned, None)], recovered, set(), previous_guides=[previous]
+            )
+            restored = ET.parse(recovered).getroot()
+            for channel_id in expected:
+                self.assertEqual(
+                    len(restored.findall(f"programme[@channel='{channel_id}']")), 1
+                )
+            self.assertEqual(
+                {p.get("channel") for p in restored.findall("programme")}, expected
+            )
 
     def test_turkish_letters_quality_and_distinct_feeds(self):
         self.assertEqual(tr_epg.identity_key("TRT ÇOCUK"), tr_epg.identity_key("TR TRT COCUK HD"))
@@ -486,7 +505,7 @@ class TurkishIdentityTests(unittest.TestCase):
             self.assertEqual([programme.get("channel") for programme in programmes], ["ATV.tr@SD"])
             self.assertEqual([programme.findtext("title") for programme in programmes], ["haber nuevo"])
 
-    def test_channel_missing_from_every_catalog_is_dropped(self):
+    def test_channel_missing_from_every_catalog_is_retained_empty(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             previous = root / "guide-tr.xml"
@@ -508,8 +527,65 @@ class TurkishIdentityTests(unittest.TestCase):
                 [("ATV.tr@SD", "haber nuevo", "20261120090000 +0300")],
             )
             tr_epg.write_merged([("dsmart", current, catalog)], output, set(), [previous])
-            ids = {channel.get("id") for channel in ET.parse(output).getroot().findall("channel")}
-            self.assertEqual(ids, {"ATV.tr@SD"})
+            merged = ET.parse(output).getroot()
+            ids = {channel.get("id") for channel in merged.findall("channel")}
+            self.assertEqual(ids, {"ATV.tr@SD", "Gone.tr@SD"})
+            self.assertFalse(merged.findall("programme[@channel='Gone.tr@SD']"))
+
+    def test_empty_retained_channels_do_not_count_as_programmed_coverage(self):
+        national = load_module(
+            "national_publish_validate_tr", ROOT / "scripts" / "national_publish_validate.py"
+        )
+        turkish = load_module("tr_publish_validate_coverage", ROOT / "scripts" / "tr_publish_validate.py")
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            previous = root / "previous.xml"
+            temporary_loss = root / "temporary-loss.xml"
+            mass_loss = root / "mass-loss.xml"
+            channel_ids = [f"Channel{i:03}.tr@SD" for i in range(100)]
+
+            def write_coverage(path, programmed_ids):
+                guide = ET.Element("tv")
+                for channel_id in channel_ids:
+                    channel = ET.SubElement(guide, "channel", id=channel_id)
+                    ET.SubElement(channel, "display-name").text = channel_id
+                for channel_id in programmed_ids:
+                    for index in range(22):
+                        programme = ET.SubElement(
+                            guide,
+                            "programme",
+                            channel=channel_id,
+                            start=f"20261204{index % 24:02}0000 +0300",
+                            stop=f"20261204{index % 24:02}3000 +0300",
+                        )
+                        ET.SubElement(programme, "title").text = "Current programme"
+                ET.ElementTree(guide).write(path, encoding="utf-8", xml_declaration=True)
+
+            write_coverage(previous, channel_ids)
+            write_coverage(temporary_loss, channel_ids[1:])
+            write_coverage(mass_loss, channel_ids[30:])
+
+            for generated in (temporary_loss, mass_loss):
+                self.assertEqual(
+                    turkish.validate(
+                        generated,
+                        previous,
+                        root / "missing-aliases.json",
+                        root / "missing-clones.json",
+                    ),
+                    [],
+                )
+
+            temporary_report = national.programmed_coverage_report(previous, temporary_loss)
+            self.assertEqual(temporary_report["new_programmed"], 99)
+            self.assertEqual(temporary_report["lost_real"], [channel_ids[0]])
+            national.enforce_programmed_coverage(temporary_report, region="Turkish")
+
+            mass_report = national.programmed_coverage_report(previous, mass_loss)
+            self.assertEqual(mass_report["new_programmed"], 70)
+            self.assertTrue(mass_report["exceeds_threshold"])
+            with self.assertRaises(SystemExit):
+                national.enforce_programmed_coverage(mass_report, region="Turkish")
 
     def test_validator_still_rejects_a_missing_previous_channel(self):
         validator = load_module("tr_publish_validate", ROOT / "scripts" / "tr_publish_validate.py")

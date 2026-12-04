@@ -160,6 +160,7 @@ jobs:
             exit 1
           }
           python3 scripts/tr_publish_validate.py "$GENERATED_GUIDE" guides/guide-tr.xml
+          python3 scripts/national_publish_validate.py "$GENERATED_GUIDE" guides/guide-tr.xml --region Turkish
           install -m 644 "$GENERATED_GUIDE" guides/.guide-tr.xml.tmp
           mv -f guides/.guide-tr.xml.tmp guides/guide-tr.xml
           bash scripts/ci/publish-xmltv.sh "chore(epg): update Turkish national guide" guides/guide-tr.xml

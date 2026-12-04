@@ -8,16 +8,6 @@
     "movistardcine.es",
     "movistarestrenos.es"
   ],
-  "retained_previous_channel_ids": {
-    "tr": [
-      "BirTV.tr@SD",
-      "BursaTvon6.tr@SD",
-      "OlayTurk.tr@SD",
-      "TAYTV.tr@SD",
-      "TV1.tr@SD",
-      "TV2.tr@SD"
-    ]
-  },
   "invalid_display_names_by_channel": {
     "de": {
       "BabyTV.de@SD": ["Baby TV"],
