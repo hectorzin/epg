@@ -71,6 +71,39 @@ class NationalGuideMergeTests(unittest.TestCase):
             {'mindi', 'cima.es.indie', 'tvg2'},
         )
 
+    def test_global_policy_removes_german_generic_names_but_keeps_de_aliases(self):
+        root = ET.Element('tv')
+        for channel_id, names in (
+            ('BabyTV.de@SD', ['Baby TV', 'DE baby', 'DE Baby TV']),
+            ('DiscoveryChannel.de@SD', ['Discovery Channel', 'DE Discovery Channel']),
+        ):
+            channel = ET.SubElement(root, 'channel', id=channel_id)
+            for name in names:
+                ET.SubElement(channel, 'display-name').text = name
+            programme = ET.SubElement(
+                root,
+                'programme',
+                channel=channel_id,
+                start='20261117010000 +0000',
+                stop='20261117020000 +0000',
+            )
+            ET.SubElement(programme, 'title').text = 'Current schedule'
+
+        module.apply_global_channel_policy(root)
+        channels = {node.get('id'): node for node in root.findall('channel')}
+        self.assertEqual(
+            [node.text for node in channels['BabyTV.de@SD'].findall('display-name')],
+            ['DE baby', 'DE Baby TV'],
+        )
+        self.assertEqual(
+            [node.text for node in channels['DiscoveryChannel.de@SD'].findall('display-name')],
+            ['DE Discovery Channel'],
+        )
+        self.assertEqual(
+            {node.get('channel') for node in root.findall('programme')},
+            {'BabyTV.de@SD', 'DiscoveryChannel.de@SD'},
+        )
+
     def test_discover_national_guides_ignores_global_and_empty_files(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)

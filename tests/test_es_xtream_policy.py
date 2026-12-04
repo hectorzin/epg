@@ -75,6 +75,22 @@ class EsXtreamPolicyTests(unittest.TestCase):
         self.assertEqual(removed, 2)
         self.assertFalse(root.findall("channel/display-name"))
 
+    def test_profile_scoped_invalid_names_load_from_global_policy(self):
+        original = policy.load_global_xtream_policy
+        try:
+            policy.load_global_xtream_policy = lambda: {
+                "invalid_display_names_by_channel": {
+                    "de": {"BabyTV.de@SD": ["Baby TV"]},
+                }
+            }
+            self.assertEqual(
+                policy.profile_invalid_display_names_by_channel("de"),
+                {"BabyTV.de@SD": frozenset({"Baby TV"})},
+            )
+            self.assertEqual(policy.profile_invalid_display_names_by_channel("fr"), {})
+        finally:
+            policy.load_global_xtream_policy = original
+
     def test_denied_clones_absent_from_xtream_json(self):
         xtream = json.loads((ROOT / "epg" / "xtream-aliases.json").read_text(encoding="utf-8"))
         denied = policy.denied_xtream_clone_ids()

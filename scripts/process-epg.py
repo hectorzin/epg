@@ -27,7 +27,7 @@ from es_xtream_policy import (  # noqa: E402
     epg_empty_channel_ids,
     filter_denied_xtream_aliases,
     invalid_display_names,
-    invalid_display_names_by_channel,
+    profile_invalid_display_names_by_channel,
     loop_panel_display_names,
     merge_curated_display_aliases,
     prune_loop_panel_display_names,
@@ -782,13 +782,20 @@ def main() -> int:
             prune_invalid_display_names(
                 source_root,
                 invalid_display_names(),
-                invalid_display_names_by_channel(),
+                profile_invalid_display_names_by_channel(profile),
                 aliases,
             )
             empty_ids = epg_empty_channel_ids()
             if empty_ids:
                 purge_channel_programmes(source_root, empty_ids)
             add_informational_channels(source_root, incorrect_channels)
+        else:
+            prune_invalid_display_names(
+                source_root,
+                frozenset(),
+                profile_invalid_display_names_by_channel(profile),
+                aliases,
+            )
         source = ET.tostring(source_root, encoding="utf-8", xml_declaration=True) + b"\n"
         auto_region = {
             "es": "ES",

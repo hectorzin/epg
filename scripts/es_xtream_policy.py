@@ -81,6 +81,11 @@ def invalid_display_names() -> frozenset[str]:
     return frozenset(str(x) for x in raw)
 
 
+def profile_invalid_display_names(profile: str) -> frozenset[str]:
+    """Global invalid names are intentionally restricted to the Spanish profile."""
+    return invalid_display_names() if profile == "es" else frozenset()
+
+
 def validate_invalid_display_names_by_channel(raw: object) -> dict[str, frozenset[str]]:
     """Validate configured invalid display names scoped to XMLTV channel IDs."""
     if not isinstance(raw, dict):
@@ -114,9 +119,20 @@ def validate_invalid_display_names_by_channel(raw: object) -> dict[str, frozense
 
 
 def invalid_display_names_by_channel() -> dict[str, frozenset[str]]:
-    """Load optional channel-scoped invalid display names, validating their structure."""
+    """Load Spanish channel-scoped invalid display names for backwards compatibility."""
     raw = load_es_xtream_policy().get("invalid_display_names_by_channel", {})
     return validate_invalid_display_names_by_channel(raw)
+
+
+def profile_invalid_display_names_by_channel(profile: str) -> dict[str, frozenset[str]]:
+    """Load channel-scoped invalid display names for any configured profile."""
+    if profile == "es":
+        return invalid_display_names_by_channel()
+    raw = load_global_xtream_policy().get("invalid_display_names_by_channel", {})
+    if not isinstance(raw, dict):
+        raise ValueError("invalid_display_names_by_channel must be an object by profile")
+    configured = raw.get(profile, {})
+    return validate_invalid_display_names_by_channel(configured)
 
 
 def purge_denied_epg_resolve_channels(root, denied: frozenset[str]) -> int:

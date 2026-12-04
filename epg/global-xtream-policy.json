@@ -18,6 +18,12 @@
       "TV2.tr@SD"
     ]
   },
+  "invalid_display_names_by_channel": {
+    "de": {
+      "BabyTV.de@SD": ["Baby TV"],
+      "DiscoveryChannel.de@SD": ["Discovery Channel"]
+    }
+  },
   "forbidden_alias_tokens": [
     "",
     "NULL",

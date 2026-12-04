@@ -23,6 +23,8 @@ from es_xtream_policy import (  # noqa: E402
     channel_renames,
     denied_xtream_clone_ids,
     invalid_display_names,
+    profile_invalid_display_names,
+    profile_invalid_display_names_by_channel,
     prune_invalid_display_names,
     purge_denied_clone_channels,
 )
@@ -255,7 +257,14 @@ def apply_global_channel_policy(root: ET.Element, *, today=None) -> None:
     """Apply stable ID corrections and remove aliases without proven identity."""
     apply_channel_id_renames(root, channel_renames())
     purge_denied_clone_channels(root, denied_xtream_clone_ids())
-    prune_invalid_display_names(root, invalid_display_names())
+    prune_invalid_display_names(
+        root,
+        profile_invalid_display_names("es"),
+        {
+            **profile_invalid_display_names_by_channel("es"),
+            **profile_invalid_display_names_by_channel("de"),
+        },
+    )
     # A national input may contain a colliding provider ID; restore the configured
     # informational identity after all guides have been merged so no real schedule leaks in.
     incorrect_channels = load_incorrect_channels()
