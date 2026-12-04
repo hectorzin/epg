@@ -131,6 +131,12 @@ def madrid_two_day_window(reference: datetime | None = None) -> tuple[datetime, 
     return start, end
 
 
+def madrid_global_window(reference: datetime | None = None) -> tuple[datetime, datetime]:
+    """Keep the existing two-day global window plus a Spanish third day."""
+    start, end = madrid_two_day_window(reference)
+    return start, end + timedelta(days=1)
+
+
 def programme_overlaps_window(start: str, stop: str, window_start: datetime, window_end: datetime) -> bool:
     """Keep programmes that overlap the Madrid window (half-open interval)."""
     programme_start = parse_xmltv_datetime(start).astimezone(MADRID)
@@ -145,12 +151,16 @@ def programme_start_madrid_date(programme: ET.Element) -> datetime.date:
     return parse_xmltv_datetime(start).astimezone(MADRID).date()
 
 
-def trim_tomorrow_programme_metadata(result: ET.Element, window_start: datetime) -> int:
+def trim_tomorrow_programme_metadata(
+    result: ET.Element, window_start: datetime, *, channel_ids: set[str] | None = None
+) -> int:
     """Keep full metadata for programmes starting today; slim tomorrow-only starts."""
     today = window_start.date()
     tomorrow = today + timedelta(days=1)
     trimmed = 0
     for programme in result.findall('programme'):
+        if channel_ids is not None and programme.get('channel') not in channel_ids:
+            continue
         try:
             start_day = programme_start_madrid_date(programme)
         except ValueError:
@@ -198,10 +208,14 @@ def read_guide(path):
 def merge(paths, *, reference: datetime | None = None, trim_tomorrow_metadata: bool = True) -> ET.Element:
     channels = {}
     programs = {}
+    spanish_channel_ids: set[str] = set()
     for path in sorted(paths, key=national_guide_sort_key):
         root = read_guide(path)
+        is_spanish_guide = path.name.casefold() == 'guide-es.xml'
         for c in root.findall('channel'):
             channel_id = c.get('id')
+            if is_spanish_guide:
+                spanish_channel_ids.add(channel_id)
             if channel_id not in channels:
                 channels[channel_id] = copy.deepcopy(c)
                 continue
@@ -221,15 +235,48 @@ def merge(paths, *, reference: datetime | None = None, trim_tomorrow_metadata: b
         result.append(c)
     for p in programs.values():
         result.append(p)
-    window_start, window_end = madrid_two_day_window(reference)
+    window_start, window_end = madrid_global_window(reference)
+    _, existing_window_end = madrid_two_day_window(reference)
     LAST_RUN['programmes_before_filter'] = len(programs)
-    LAST_RUN['programmes_removed'] = filter_programmes(result, window_start, window_end)
+    LAST_RUN['programmes_removed'] = 0
+    third_day = window_start.date() + timedelta(days=2)
+    for programme in list(result.findall('programme')):
+        start = programme.get('start') or ''
+        stop = programme.get('stop') or ''
+        try:
+            keep = programme_overlaps_window(start, stop, window_start, window_end)
+            start_day = programme_start_madrid_date(programme)
+        except ValueError as exc:
+            raise ValueError(f'programme timestamp could not be parsed ({start!r}, {stop!r}): {exc}') from exc
+        channel_id = programme.get('channel') or ''
+        if channel_id not in spanish_channel_ids:
+            keep = programme_overlaps_window(start, stop, window_start, existing_window_end)
+        if not keep:
+            result.remove(programme)
+            LAST_RUN['programmes_removed'] += 1
+            continue
+        if channel_id in spanish_channel_ids and start_day == third_day:
+            for child in list(programme):
+                if child.tag not in TOMORROW_PROGRAMME_CHILDREN:
+                    programme.remove(child)
     LAST_RUN['programmes_trimmed_tomorrow'] = (
-        trim_tomorrow_programme_metadata(result, window_start) if trim_tomorrow_metadata else 0
+        trim_tomorrow_programme_metadata(
+            result,
+            window_start,
+            channel_ids={
+                programme.get('channel') or ''
+                for programme in result.findall('programme')
+                if (programme.get('channel') or '') not in spanish_channel_ids
+            },
+        )
+        if trim_tomorrow_metadata
+        else 0
     )
     if not result.findall('programme'):
+        # A standalone guide passed directly to merge() is commonly a test or
+        # local fixture. Preserve the historic two-day empty-window error.
         raise ValueError(
-            'no programmes remain after filtering to today and tomorrow in Europe/Madrid '
+            'no programmes remain after filtering to today, tomorrow and the Spanish third day in Europe/Madrid '
             f'({window_start.isoformat()} .. {window_end.isoformat()})'
         )
     return result
@@ -277,9 +324,6 @@ def apply_global_channel_policy(root: ET.Element, *, today=None) -> None:
             {channel_id: incorrect_channels[channel_id] for channel_id in present_incorrect_ids},
             today=today,
         )
-        anchor_day = today or datetime.now(MADRID).date()
-        window_start = datetime.combine(anchor_day, datetime.min.time(), tzinfo=MADRID)
-        trim_tomorrow_programme_metadata(root, window_start)
 
 
 def main():
@@ -312,7 +356,7 @@ def main():
     )
     reference_day = args.reference_date.date() if args.reference_date else None
     apply_global_channel_policy(merged, today=reference_day)
-    window_start, window_end = madrid_two_day_window(args.reference_date)
+    window_start, window_end = madrid_global_window(args.reference_date)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     ET.indent(merged, space='  ')
     ET.ElementTree(merged).write(args.output, encoding='utf-8', xml_declaration=True)

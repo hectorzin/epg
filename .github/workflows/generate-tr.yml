@@ -68,7 +68,7 @@ jobs:
             echo "$name: $count uncovered channels selected"
             if [[ "$count" == "0" ]]; then return 0; fi
             set +e
-            npm run grab -- --channels="$selected" --days=2 --maxConnections=3 --timeout=20000 "--output=$guide" 2>&1 | tee "$OUTPUT_DIR/$name.log"
+            npm run grab -- --channels="$selected" --days=7 --maxConnections=3 --timeout=20000 "--output=$guide" 2>&1 | tee "$OUTPUT_DIR/$name.log"
             status=${PIPESTATUS[0]}
             set -e
             echo "$status" > "$OUTPUT_DIR/$name.status"
@@ -79,7 +79,7 @@ jobs:
               echo "$name: upstream grabber had no programmes; trying the public API"
               channels_file="$catalog"
               if [[ "$name" == "tvplus" ]]; then channels_file="$selected"; fi
-              python3 "$WORKSPACE/scripts/grab_tr_public.py" --site "$name" --channels "$channels_file" --days=2 --output "$guide" || true
+              python3 "$WORKSPACE/scripts/grab_tr_public.py" --site "$name" --channels "$channels_file" --days=7 --output "$guide" || true
             fi
             if valid_guide "$guide"
             then
@@ -100,7 +100,7 @@ jobs:
             run_source "$name" "$catalog"
           done
           set +e
-          python3 "$WORKSPACE/scripts/grab_epgshare.py" --tag TR1 --days=2 --output="$OUTPUT_DIR/epgshare.xml"
+          python3 "$WORKSPACE/scripts/grab_epgshare.py" --tag TR1 --days=7 --output="$OUTPUT_DIR/epgshare.xml"
           epgshare_status=$?
           set -e
           if [[ "$epgshare_status" -eq 0 ]] && [[ -s "$OUTPUT_DIR/epgshare.xml" ]]

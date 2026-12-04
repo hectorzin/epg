@@ -78,7 +78,7 @@ jobs:
           run_grab() {
             local name="$1" channels="$2"
             set +e
-            npm run grab -- --channels="$channels" --days=2 --maxConnections=3 --timeout=15000 --output="output/$name.xml" 2>&1 | tee "output/$name.log"
+            npm run grab -- --channels="$channels" --days=7 --maxConnections=3 --timeout=15000 --output="output/$name.xml" 2>&1 | tee "output/$name.log"
             local status=${PIPESTATUS[0]}
             set -e
             echo "$status" > "output/$name.status"

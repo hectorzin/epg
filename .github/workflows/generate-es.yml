@@ -39,24 +39,24 @@ jobs:
       - name: Run Movistar grabber
         run: |
           mkdir -p "$RUNNER_TEMP/epg-output"
-          npm run grab -- --channels=sites/movistarplus.es/movistarplus.es.channels.xml --discover-channels --maxConnections=3 --days=2 --timeout=10000 --output="$RUNNER_TEMP/epg-output/movistar.xml"
+          npm run grab -- --channels=sites/movistarplus.es/movistarplus.es.channels.xml --discover-channels --maxConnections=3 --days=7 --timeout=10000 --output="$RUNNER_TEMP/epg-output/movistar.xml"
           test -s "$RUNNER_TEMP/epg-output/movistar.xml"
 
       - name: Run selected Orange grabber
         continue-on-error: true
         run: |
-          node scripts/commands/epg/grab-orange.cjs --channels=sites/orangetv.orange.es/orange-selected.channels.xml --days=2 --output="$RUNNER_TEMP/epg-output/orange.xml"
+          node scripts/commands/epg/grab-orange.cjs --channels=sites/orangetv.orange.es/orange-selected.channels.xml --days=7 --output="$RUNNER_TEMP/epg-output/orange.xml"
           test -s "$RUNNER_TEMP/epg-output/orange.xml"
 
       - name: Run selected El País grabber
         continue-on-error: true
         run: |
-          npm run grab -- --channels=sites/programacion-tv.elpais.com/elpais-selected.channels.xml --maxConnections=3 --days=2 --timeout=10000 --output="$RUNNER_TEMP/epg-output/elpais.xml"
+          npm run grab -- --channels=sites/programacion-tv.elpais.com/elpais-selected.channels.xml --maxConnections=3 --days=7 --timeout=10000 --output="$RUNNER_TEMP/epg-output/elpais.xml"
           test -s "$RUNNER_TEMP/epg-output/elpais.xml"
 
       - name: Run EPGShare Rally.TV grabber
         run: |
-          python scripts/grab_epgshare.py --channels=epg/epgshare-rally.channels.xml --days=2 --output="$RUNNER_TEMP/epg-output/epgshare.xml"
+          python scripts/grab_epgshare.py --channels=epg/epgshare-rally.channels.xml --days=7 --output="$RUNNER_TEMP/epg-output/epgshare.xml"
           test -s "$RUNNER_TEMP/epg-output/epgshare.xml"
 
       - name: Run FAST grabber (Pluto, Samsung ES, Rakuten, Atrescine)

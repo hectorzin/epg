@@ -77,13 +77,13 @@ jobs:
             if [[ "$name" == "canalplus" ]]; then
               python3 "$WORKSPACE/scripts/grab_canalplus_afrique.py" \
                 --channels "$selected" \
-                --days 2 \
+                --days 7 \
                 --delay 1 \
                 --min-programmes 400 \
                 --output "$guide"
               status=$?
             else
-              npm run grab -- --channels="$selected" --days=2 --maxConnections=1 --timeout=20000 "--output=$guide" 2>&1 | tee "$OUTPUT_DIR/$name.log"
+              npm run grab -- --channels="$selected" --days=7 --maxConnections=1 --timeout=20000 "--output=$guide" 2>&1 | tee "$OUTPUT_DIR/$name.log"
               status=${PIPESTATUS[0]}
             fi
             set -e

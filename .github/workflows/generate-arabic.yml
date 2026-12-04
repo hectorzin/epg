@@ -83,9 +83,9 @@ jobs:
             count=$(python "$HELPER" "${args[@]}") || return 0
             echo "$name: $count uncovered Arabic channels selected"
             if [[ "$count" == "0" ]]; then return 0; fi
-            local grab_args=(run grab -- "--channels=$selected" --days=2 --maxConnections=3 --timeout=15000 "--output=$guide")
+            local grab_args=(run grab -- "--channels=$selected" --days=7 --maxConnections=3 --timeout=15000 "--output=$guide")
             if [[ "$name" == "elcinema" ]]; then
-              grab_args=(run grab -- "--channels=$selected" --days=2 --maxConnections=1 --delay=1000 --timeout=15000 "--output=$guide")
+              grab_args=(run grab -- "--channels=$selected" --days=7 --maxConnections=1 --delay=1000 --timeout=15000 "--output=$guide")
             fi
             set +e
             npm "${grab_args[@]}" 2>&1 | tee "$OUTPUT_DIR/$name.log"
@@ -122,7 +122,7 @@ jobs:
           python3 "$WORKSPACE/scripts/grab_snrt.py" \
             --channels "$WORKSPACE/epg/snrt-ma.channels.xml" \
             --aliases "$WORKSPACE/epg/aliases-arabic.json" \
-            --days 2 \
+            --days 7 \
             --output "$OUTPUT_DIR/snrt.xml" \
             --append-to "$OUTPUT_DIR/guide-arabic.xml" \
             "${occupied[@]}"

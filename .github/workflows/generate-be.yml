@@ -79,7 +79,7 @@ jobs:
             # Télé Câble Sat returns 503 when several channels are fetched at once.
             local connections=3
             if [[ "$name" == "telecablesat" ]]; then connections=1; fi
-            npm run grab -- --channels="$selected" --days=2 --maxConnections="$connections" --timeout=20000 "--output=$guide" 2>&1 | tee "$OUTPUT_DIR/$name.log"
+            npm run grab -- --channels="$selected" --days=7 --maxConnections="$connections" --timeout=20000 "--output=$guide" 2>&1 | tee "$OUTPUT_DIR/$name.log"
             local status=${PIPESTATUS[0]}
             set -e
             echo "$status" > "$OUTPUT_DIR/$name.status"

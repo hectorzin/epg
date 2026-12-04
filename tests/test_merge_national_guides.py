@@ -339,6 +339,75 @@ class MadridProgrammeWindowTests(unittest.TestCase):
             )
         )
 
+    def test_global_window_adds_third_day(self):
+        start, end = module.madrid_global_window(TEST_REFERENCE)
+        self.assertEqual(start.isoformat(), '2026-11-17T00:00:00+01:00')
+        self.assertEqual(end.isoformat(), '2026-11-20T00:00:00+01:00')
+
+    def test_third_day_keeps_title_and_category_for_spanish_guide(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / 'guide-es.xml'
+            root = ET.Element('tv')
+            channel = ET.SubElement(root, 'channel', id='es-channel')
+            ET.SubElement(channel, 'display-name').text = 'Spanish'
+            p = ET.SubElement(root, 'programme', channel='es-channel', start='20261119010000 +0000', stop='20261119020000 +0000')
+            ET.SubElement(p, 'title').text = 'Third day'
+            ET.SubElement(p, 'desc').text = 'Long description'
+            ET.SubElement(p, 'category').text = 'News'
+            ET.ElementTree(root).write(path, encoding='utf-8', xml_declaration=True)
+            merged = module.merge([path], reference=TEST_REFERENCE)
+            programme = merged.find('programme')
+            self.assertEqual([node.tag for node in programme], ['title', 'category'])
+
+    def test_second_day_metadata_is_trimmed_only_for_non_spanish_channels(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            spanish_path = root / 'guide-es.xml'
+            other_path = root / 'guide-fr.xml'
+            spanish = ET.Element('tv')
+            spanish_channel = ET.SubElement(spanish, 'channel', id='es-channel')
+            ET.SubElement(spanish_channel, 'display-name').text = 'Spanish'
+            french = ET.Element('tv')
+            french_channel = ET.SubElement(french, 'channel', id='fr-channel')
+            ET.SubElement(french_channel, 'display-name').text = 'French'
+            for guide, channel_id, title in (
+                (spanish, 'es-channel', 'Spanish tomorrow'),
+                (french, 'fr-channel', 'French tomorrow'),
+            ):
+                programme = ET.SubElement(
+                    guide,
+                    'programme',
+                    channel=channel_id,
+                    start='20261118010000 +0000',
+                    stop='20261118020000 +0000',
+                )
+                ET.SubElement(programme, 'title').text = title
+                ET.SubElement(programme, 'desc').text = 'Description'
+                ET.SubElement(programme, 'category').text = 'News'
+            ET.ElementTree(spanish).write(spanish_path, encoding='utf-8', xml_declaration=True)
+            ET.ElementTree(french).write(other_path, encoding='utf-8', xml_declaration=True)
+
+            merged = module.merge([spanish_path, other_path], reference=TEST_REFERENCE)
+            self.assertEqual(
+                merged.find("programme[@channel='es-channel']/desc").text,
+                'Description',
+            )
+            self.assertIsNone(merged.find("programme[@channel='fr-channel']/desc"))
+
+    def test_non_spanish_guide_stays_two_days(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / 'guide-fr.xml'
+            root = ET.Element('tv')
+            channel = ET.SubElement(root, 'channel', id='fr-channel')
+            ET.SubElement(channel, 'display-name').text = 'French'
+            p = ET.SubElement(root, 'programme', channel='fr-channel', start='20261119010000 +0000', stop='20261119020000 +0000')
+            ET.SubElement(p, 'title').text = 'Third day'
+            ET.SubElement(p, 'desc').text = 'Description'
+            today = ET.SubElement(root, 'programme', channel='fr-channel', start='20261117010000 +0000', stop='20261117020000 +0000')
+            ET.SubElement(today, 'title').text = 'Today'
+            ET.ElementTree(root).write(path, encoding='utf-8', xml_declaration=True)
+            merged = module.merge([path], reference=TEST_REFERENCE)
+            self.assertEqual([p.findtext('title') for p in merged.findall('programme')], ['Today'])
     def test_merge_drops_outside_window_but_keeps_channels(self):
         with tempfile.TemporaryDirectory() as d:
             root = ET.Element('tv')
@@ -347,7 +416,7 @@ class MadridProgrammeWindowTests(unittest.TestCase):
             for start, stop, title in (
                 ('20261110010000 +0000', '20261110020000 +0000', 'Too early'),
                 ('20261117010000 +0000', '20261117020000 +0000', 'Inside'),
-                ('20261119010000 +0000', '20261119020000 +0000', 'Too late'),
+                ('20261120010000 +0000', '20261120020000 +0000', 'Too late'),
             ):
                 programme = ET.SubElement(root, 'programme', channel='ch', start=start, stop=stop)
                 ET.SubElement(programme, 'title').text = title
@@ -380,7 +449,7 @@ class TomorrowMetadataTrimTests(unittest.TestCase):
 
     def test_tomorrow_start_drops_secondary_metadata(self):
         with tempfile.TemporaryDirectory() as d:
-            path = Path(d) / 'guide-es.xml'
+            path = Path(d) / 'guide-fr.xml'
             # 2026-11-18 02:00 Madrid = 20261118010000 +0000
             self._write_guide(
                 path,

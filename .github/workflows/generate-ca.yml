@@ -69,7 +69,7 @@ jobs:
             echo "$name: $count uncovered channels selected"
             if [[ "$count" == "0" ]]; then return 0; fi
             set +e
-            npm run grab -- --channels="$selected" --days=2 --maxConnections=1 --timeout=20000 "--output=$guide" 2>&1 | tee "$OUTPUT_DIR/$name.log"
+            npm run grab -- --channels="$selected" --days=7 --maxConnections=1 --timeout=20000 "--output=$guide" 2>&1 | tee "$OUTPUT_DIR/$name.log"
             local status=${PIPESTATUS[0]}
             set -e
             echo "$status" > "$OUTPUT_DIR/$name.status"
@@ -97,9 +97,9 @@ jobs:
             if [[ "$count" == "0" ]]; then return 0; fi
             set +e
             if [[ "$name" == "epgshare" ]]; then
-              python3 "$WORKSPACE/scripts/grab_epgshare.py" --channels="$selected" --days=2 --output="$guide"
+              python3 "$WORKSPACE/scripts/grab_epgshare.py" --channels="$selected" --days=7 --output="$guide"
             else
-              python3 "$HELPER" grab-openepg --channels="$selected" --days=2 --output="$guide"
+              python3 "$HELPER" grab-openepg --channels="$selected" --days=7 --output="$guide"
             fi
             local status=$?
             set -e

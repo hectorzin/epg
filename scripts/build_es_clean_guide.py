@@ -57,7 +57,7 @@ def main() -> int:
                 "--channels=sites/movistarplus.es/movistarplus.es.channels.xml",
                 "--discover-channels",
                 "--maxConnections=3",
-                "--days=2",
+                "--days=7",
                 "--timeout=10000",
                 f"--output={movistar}",
             ],
@@ -75,7 +75,7 @@ def main() -> int:
                     "node",
                     "scripts/commands/epg/grab-orange.cjs",
                     "--channels=sites/orangetv.orange.es/orange-selected.channels.xml",
-                    "--days=2",
+                    "--days=7",
                     f"--output={orange}",
                 ]
             )
@@ -92,7 +92,7 @@ def main() -> int:
                     "--",
                     "--channels=sites/programacion-tv.elpais.com/elpais-selected.channels.xml",
                     "--maxConnections=3",
-                    "--days=2",
+                    "--days=7",
                     "--timeout=10000",
                     f"--output={elpais}",
                 ],
@@ -109,7 +109,7 @@ def main() -> int:
                 sys.executable,
                 str(SCRIPTS / "grab_epgshare.py"),
                 "--channels=epg/epgshare-rally.channels.xml",
-                "--days=2",
+                "--days=7",
                 f"--output={epgshare}",
             ]
         )
