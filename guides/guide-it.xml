@@ -749,28 +749,46 @@
     <episode-num system="onscreen">S04E19</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F009537704001901/epg/media/4/4/bfb5386f-5443-4c48-8ac5-a2a24aa5a8ae/0ff68edf-fb17-458c-99bb-7c622b32c9f9.jpg</image>
   </programme>
-  <programme start="20261205041900 +0000" stop="20261205050400 +0000" channel="20.it@SD">
+  <programme start="20261205041900 +0000" stop="20261205050000 +0000" channel="20.it@SD">
     <title lang="it">Distretto di Polizia</title>
     <episode-num system="xmltv_ns">3.19.0/1</episode-num>
     <episode-num system="onscreen">S04E20</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F009537704002001/epg/media/21/85/5c129a31-0ffa-40e8-a90b-76a2e8c9e896/46c4fc2b-a860-4667-ad42-0f372e1c21a9.jpg</image>
   </programme>
-  <programme start="20261205050400 +0000" stop="20261205054400 +0000" channel="20.it@SD">
+  <programme start="20261205050000 +0000" stop="20261205053500 +0000" channel="20.it@SD">
     <title lang="it">Show reel</title>
   </programme>
-  <programme start="20261205054400 +0000" stop="20261205062600 +0000" channel="20.it@SD">
+  <programme start="20261205053500 +0000" stop="20261205061500 +0000" channel="20.it@SD">
     <title lang="it">Distretto di Polizia</title>
-    <episode-num system="xmltv_ns">2.17.0/1</episode-num>
-    <episode-num system="onscreen">S03E18</episode-num>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F009498705001801/epg/media/26/90/a30a15f9-8636-41e5-97ef-a373fd1f8c59/cc3afce0-2689-4786-9846-32d6aa2b4215.jpg</image>
+    <episode-num system="xmltv_ns">3.20.0/1</episode-num>
+    <episode-num system="onscreen">S04E21</episode-num>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F009537704002101/epg/media/19/83/e796b78c-fa08-4696-a699-ad6bcec66ad8/a0217eb6-c108-4f76-9d2d-e4f5ca7923cb.jpg</image>
   </programme>
-  <programme start="20261205062600 +0000" stop="20261205071300 +0000" channel="20.it@SD">
+  <programme start="20261205061500 +0000" stop="20261205065600 +0000" channel="20.it@SD">
     <title lang="it">Distretto di Polizia</title>
-    <episode-num system="xmltv_ns">2.18.0/1</episode-num>
-    <episode-num system="onscreen">S03E19</episode-num>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F009498705001901/epg/media/5/5/fca02e0d-5b53-4dcc-8db4-184e6f940243/94a0837b-6d21-49d4-a753-61713e64a13e.jpg</image>
+    <episode-num system="xmltv_ns">3.21.0/1</episode-num>
+    <episode-num system="onscreen">S04E22</episode-num>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F009537704002201/epg/media/16/80/6d313232-6deb-4619-9eed-102cd8a518b7/4129e209-06e9-4ecd-be52-fcd03f448c0e.jpg</image>
   </programme>
-  <programme start="20261205071300 +0000" stop="20261205081100 +0000" channel="20.it@SD">
+  <programme start="20261205065600 +0000" stop="20261205074200 +0000" channel="20.it@SD">
+    <title lang="it">Forever</title>
+    <episode-num system="xmltv_ns">0.11.0/1</episode-num>
+    <episode-num system="onscreen">S01E12</episode-num>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F306588701001203/epg/media/16/80/622fa1b6-2e38-4333-b77f-32787768fa6b/f7a88123-7a7c-4bc6-9c29-48b0f72bf1ae.jpg</image>
+  </programme>
+  <programme start="20261205074200 +0000" stop="20261205083100 +0000" channel="20.it@SD">
+    <title lang="it">Forever</title>
+    <episode-num system="xmltv_ns">0.12.0/1</episode-num>
+    <episode-num system="onscreen">S01E13</episode-num>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F306588701001303/epg/media/7/7/cf007087-b190-4917-96d6-2db4d7d9c9f2/18142a7b-5ca7-40c3-a31d-896853ed056d.jpg</image>
+  </programme>
+  <programme start="20261205083100 +0000" stop="20261205091600 +0000" channel="20.it@SD">
+    <title lang="it">Forever</title>
+    <episode-num system="xmltv_ns">0.13.0/1</episode-num>
+    <episode-num system="onscreen">S01E14</episode-num>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F306588701001403/epg/media/25/89/b569f066-9d47-4bd9-9c50-0b12be235e12/6bcf6dc6-d790-4315-9bd4-603d2ff507fe.jpg</image>
+  </programme>
+  <programme start="20261205091600 +0000" stop="20261205100400 +0000" channel="20.it@SD">
     <title lang="it">Legacies</title>
     <desc lang="it">Hope ritrova Landon nel Limbo e può finalmente riabbracciare il suo grande amore; Ken chiede aiuto ad Aurora per poter uccidere il Tribrido.</desc>
     <category lang="it">Intrattenimento</category>
@@ -778,7 +796,7 @@
     <episode-num system="onscreen">S04E17</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F311384501001304/epg/media/7/7/416d87eb-0498-48c0-9d8c-abaaa4e8f2fb/5c261985-6675-4a5f-a43a-e4b736715427.jpg</image>
   </programme>
-  <programme start="20261205081100 +0000" stop="20261205090300 +0000" channel="20.it@SD">
+  <programme start="20261205100400 +0000" stop="20261205105400 +0000" channel="20.it@SD">
     <title lang="it">Legacies</title>
     <desc lang="it">Cleo scopre che Ken ha in mente di attaccare la scuola e gli studenti cominciano a prepararsi alla battaglia.</desc>
     <category lang="it">Intrattenimento</category>
@@ -786,7 +804,7 @@
     <episode-num system="onscreen">S04E18</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F311384501001404/epg/media/14/14/82772bee-30d8-4852-b120-7e07b0b0f81e/f5db3286-07d3-4c03-89f7-7bb879c1231c.jpg</image>
   </programme>
-  <programme start="20261205090300 +0000" stop="20261205100600 +0000" channel="20.it@SD">
+  <programme start="20261205105400 +0000" stop="20261205114000 +0000" channel="20.it@SD">
     <title lang="it">Legacies</title>
     <desc lang="it">Dopo che Hope ha sfidato a duello Ken, alla Scuola Salvatore tutti si preparano allo scontro finale che deciderà le sorti di tutti.</desc>
     <category lang="it">Intrattenimento</category>
@@ -794,7 +812,7 @@
     <episode-num system="onscreen">S04E19</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F311384501001504/epg/media/18/82/75478476-0bba-41bb-b709-80e7a54822eb/7126a1b6-50f3-4cd8-ad4d-d19dfda24807.jpg</image>
   </programme>
-  <programme start="20261205100600 +0000" stop="20261205110400 +0000" channel="20.it@SD">
+  <programme start="20261205114000 +0000" stop="20261205123000 +0000" channel="20.it@SD">
     <title lang="it">Legacies</title>
     <desc lang="it">Dopo la morte di Ethan, Alaric prende l'amara decisione di chiudere la Scuola Salvatore, gettando nello sconforto tutti gli studenti, in particolare Hope.</desc>
     <category lang="it">Intrattenimento</category>
@@ -802,7 +820,7 @@
     <episode-num system="onscreen">S04E20</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F311384501001604/epg/media/20/84/c260646c-2bd4-4c9a-a717-be3cb19ed54d/7b2abf0c-f10e-426e-82f9-74ba14993981.jpg</image>
   </programme>
-  <programme start="20261205110400 +0000" stop="20261205120200 +0000" channel="20.it@SD">
+  <programme start="20261205123000 +0000" stop="20261205131700 +0000" channel="20.it@SD">
     <title lang="it">Superman &amp; Lois</title>
     <sub-title lang="it">Ep. 1 - Più vicini</sub-title>
     <desc lang="it">Clark e Lois lavorano insieme alla Smallville Gazette e si godono la vita della piccola città, ma la felicità dei Kent evidenzia quanto possa essere isolante "il segreto".</desc>
@@ -811,7 +829,7 @@
     <episode-num system="onscreen">S03E01</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F312201701000102/epg/media/4/4/3b6416cb-6771-4e81-a070-1ee059d54ade/7d916cfb-65b8-4516-8ffa-f7316056aebc.jpg</image>
   </programme>
-  <programme start="20261205120200 +0000" stop="20261205125900 +0000" channel="20.it@SD">
+  <programme start="20261205131700 +0000" stop="20261205140400 +0000" channel="20.it@SD">
     <title lang="it">Superman &amp; Lois</title>
     <sub-title lang="it">Ep. 2 - Forze incontrollabili</sub-title>
     <desc lang="it">Clark e Chrissy notano entrambi una piccola crepa nella faccia da gioco di Lois. Nel frattempo, Sarah e Jordan hanno un incontro imbarazzante.</desc>
@@ -820,7 +838,7 @@
     <episode-num system="onscreen">S03E02</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F312201701000202/epg/media/5/5/b6bd37a2-76ce-4092-943f-5daa07082adc/7c92f3e5-5beb-455d-8f04-7a12cdf25c26.jpg</image>
   </programme>
-  <programme start="20261205125900 +0000" stop="20261205135700 +0000" channel="20.it@SD">
+  <programme start="20261205140400 +0000" stop="20261205145400 +0000" channel="20.it@SD">
     <title lang="it">Superman &amp; Lois</title>
     <sub-title lang="it">Ep. 3 - A sangue freddo</sub-title>
     <desc lang="it">Lois e Chrissy seguono una nuova pista nell'indagine di Mannheim contro la volontà di Clark. Lana, Sarah e Kyle si adattano alla loro nuova normalità.</desc>
@@ -829,7 +847,7 @@
     <episode-num system="onscreen">S03E03</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F312201701000302/epg/media/22/86/e77c994f-99be-410f-9666-79b8f482926c/af6a04dc-1510-4cf4-851b-536fcec57720.jpg</image>
   </programme>
-  <programme start="20261205135700 +0000" stop="20261205145500 +0000" channel="20.it@SD">
+  <programme start="20261205145400 +0000" stop="20261205154100 +0000" channel="20.it@SD">
     <title lang="it">Superman &amp; Lois</title>
     <sub-title lang="it">Ep. 4 - Tentativo di pace</sub-title>
     <desc lang="it">Lois interrompe un'intensa conversazione tra Clark e John Henry. Nel frattempo, Kyle cerca di interferire tra Sarah e Lana.</desc>
@@ -838,7 +856,7 @@
     <episode-num system="onscreen">S03E04</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F312201701000402/epg/media/18/82/508ed5ac-7c2b-4f57-8163-860a276d009d/7ef4ca28-fef4-4c98-aa86-30b4a02703a1.jpg</image>
   </programme>
-  <programme start="20261205145500 +0000" stop="20261205155300 +0000" channel="20.it@SD">
+  <programme start="20261205154100 +0000" stop="20261205163100 +0000" channel="20.it@SD">
     <title lang="it">Superman &amp; Lois</title>
     <sub-title lang="it">Ep. 5 - Il ballo della scuola</sub-title>
     <desc lang="it">Clark e il Generale Lane hanno entrambi difficoltà a dare a Lois lo spazio per prendere le proprie decisioni. Lana e Sarah hanno un incontro con un vecchio amico.</desc>
@@ -847,7 +865,7 @@
     <episode-num system="onscreen">S03E05</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F312201701000502/epg/media/6/6/e88f615d-d01f-453f-901b-10ae50248a3f/cecbc070-aec6-4189-b48e-d6925d8fc742.jpg</image>
   </programme>
-  <programme start="20261205155300 +0000" stop="20261205165100 +0000" channel="20.it@SD">
+  <programme start="20261205163100 +0000" stop="20261205171700 +0000" channel="20.it@SD">
     <title lang="it">Superman &amp; Lois</title>
     <sub-title lang="it">Ep. 6 - Vulnerabilità</sub-title>
     <desc lang="it">Clark si trova in un territorio inesplorato e Lois stringe un legame con una nuova amica. Nel frattempo, Superman fa una visita a sorpresa a Bruno Mannheim.</desc>
@@ -856,7 +874,7 @@
     <episode-num system="onscreen">S03E06</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F312201701000602/epg/media/14/14/4cdfb135-ce90-4d63-b4c8-61fc8edbf312/8632b3e4-d7f3-433e-8847-a4c1133b46a2.jpg</image>
   </programme>
-  <programme start="20261205165100 +0000" stop="20261205175000 +0000" channel="20.it@SD">
+  <programme start="20261205171700 +0000" stop="20261205180800 +0000" channel="20.it@SD">
     <title lang="it">Superman &amp; Lois</title>
     <sub-title lang="it">Ep. 7 - Dall'inizio e per sempre</sub-title>
     <desc lang="it">Lois e Clark approfondiscono il caso di Bruno Mannheim, mentre Jonathan e Jordan sono in preda al panico a casa per la terribile diagnosi di Lois.</desc>
@@ -865,19 +883,19 @@
     <episode-num system="onscreen">S03E07</episode-num>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F312201701000702/epg/media/1/1/13ddf492-7de8-42c4-a856-07f5312d3364/fc3a658b-7ed4-41bc-8880-590577f34c4d.jpg</image>
   </programme>
-  <programme start="20261205175000 +0000" stop="20261205201000 +0000" channel="20.it@SD">
+  <programme start="20261205180800 +0000" stop="20261205201000 +0000" channel="20.it@SD">
     <title lang="it">Run All Night - Una notte per sopravvivere</title>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F306637501000102/epg/media/29/93/45986455-a768-4fed-82a5-ef372aa138d9/0dd7e128-8730-4629-b498-b63833e04de8.jpg</image>
   </programme>
-  <programme start="20261205201000 +0000" stop="20261205222400 +0000" channel="20.it@SD">
+  <programme start="20261205201000 +0000" stop="20261205220200 +0000" channel="20.it@SD">
     <title lang="it">Ferite mortali</title>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F010873101000102/epg/media/18/82/64244d5d-4bac-4c60-8da6-b424d1d50bd8/d79c059f-2969-41a4-abb5-6d155d7f2437.jpg</image>
   </programme>
-  <programme start="20261205222400 +0000" stop="20261206003800 +0000" channel="20.it@SD">
+  <programme start="20261205220200 +0000" stop="20261205235500 +0000" channel="20.it@SD">
     <title lang="it">The Bourne Supremacy</title>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F011675701000102/epg/media/17/81/ae4ee32e-b1d4-45af-817e-332a31e4b687/6e7fb74a-39d0-46c5-b3a0-9d3fed687327.jpg</image>
   </programme>
-  <programme start="20261206003800 +0000" stop="20261206022700 +0000" channel="20.it@SD">
+  <programme start="20261205235500 +0000" stop="20261206013900 +0000" channel="20.it@SD">
     <title lang="it">Run All Night - Una notte per sopravvivere</title>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F306637501000102/epg/media/29/93/45986455-a768-4fed-82a5-ef372aa138d9/0dd7e128-8730-4629-b498-b63833e04de8.jpg</image>
   </programme>
@@ -3235,7 +3253,7 @@
   </programme>
   <programme start="20261205155000 +0000" stop="20261205161500 +0000" channel="Boing.it@SD">
     <title lang="it">Armorsaurs</title>
-    <sub-title lang="it">Ep. 1 - Arrivano gli armorsaurs - i parte</sub-title>
+    <sub-title lang="it">Arrivano gli Armorsaurs - Parte 1</sub-title>
     <desc lang="it">Un gruppo di cinque adolescenti, legati telepaticamente a dinosauri clonati e corazzati, si uniscono per difendere la Terra da una minaccia aliena ostile.</desc>
     <category lang="it">Intrattenimento</category>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314666601000101/media/23/87/d2f5b67b-f17a-47dd-be18-929f23c16c68/c794bbeb-1760-4681-bd9a-9de8ac815a04.jpg</image>
@@ -7784,7 +7802,7 @@
     <image>https://guidatv.sky.it/uuid/d42f6aaa-6e91-4560-8903-af9325a8676b/cover?territory=IT&amp;md5ChecksumParam=d0b14796d33cf0c9e73f509356bd2fd5</image>
   </programme>
   <programme start="20261204150649 +0000" stop="20261204152449 +0000" channel="Canale5.it@HD">
-    <title lang="it">Ep. 115 - Tutto per la mia famiglia ii, 178</title>
+    <title lang="it">Episodio 115</title>
     <desc lang="it">S2 Ep115 - Sengul, accecata dalla gelosia, raggiunge Orhan e Gonul al ristorante e fa una scenata davanti a tutti. I figli cercano poi di convincerla a lasciarsi alle spalle il marito.</desc>
     <category lang="it">Intrattenimento/Soap Opera</category>
     <url>https://guidatv.sky.it/serie-tv/tutto-per-la-mia-famiglia/stagione-2/episodio-115/79cdda69-dc4c-4aaa-b494-ca2c25621946</url>
@@ -8055,7 +8073,7 @@
     <image>https://guidatv.sky.it/uuid/be8ff254-8417-4a7f-88e8-c2487353e49b/cover?territory=IT&amp;md5ChecksumParam=6a6bd0eabc3961709187d4a7682e9f40</image>
   </programme>
   <programme start="20261205132414 +0000" stop="20261205134114 +0000" channel="Canale5.it@HD">
-    <title lang="it">Ep. 115 - Tutto per la mia famiglia ii, 178</title>
+    <title lang="it">Episodio 115</title>
     <desc lang="it">S2 Ep115 - Sengul, accecata dalla gelosia, raggiunge Orhan e Gonul al ristorante e fa una scenata davanti a tutti. I figli cercano poi di convincerla a lasciarsi alle spalle il marito.</desc>
     <category lang="it">Intrattenimento/Soap Opera</category>
     <url>https://guidatv.sky.it/serie-tv/tutto-per-la-mia-famiglia/stagione-2/episodio-115/79cdda69-dc4c-4aaa-b494-ca2c25621946</url>
@@ -8231,10 +8249,10 @@
   </programme>
   <programme start="20261204074200 +0000" stop="20261204094900 +0000" channel="Canale5.it@SD">
     <title lang="it">Mattino Cinque News</title>
-    <sub-title lang="it">Mattino cinque 26/27, 60</sub-title>
+    <sub-title lang="it">Venerdì 4 dicembre</sub-title>
     <desc lang="it">In diretta con i fatti di cronaca, politica, spettacolo e gossip. Conducono Francesco Vecchi e Federica Panicucci.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314717401006001/media/30/94/6973b83f-9b88-43b9-a21c-3106ebc2e813/fb6158f1-a12c-4a1e-b4e1-6f0d138ee5c5.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314717401006001/media/19/83/734f06d2-47cb-4de7-a26d-27c721af2496/e32792bc-f49b-45db-b8ca-1ef884dc63e4.jpg</image>
   </programme>
   <programme start="20261204094900 +0000" stop="20261204095600 +0000" channel="Canale5.it@SD">
     <title lang="it">Tg5 ore 10</title>
@@ -8295,7 +8313,10 @@
   </programme>
   <programme start="20261204174500 +0000" stop="20261204185400 +0000" channel="Canale5.it@SD">
     <title lang="it">Caduta libera - aut.</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/epg/media/11/11/c424ba78-1bf2-4ad0-af65-07c54039bad4/42d56b01-8252-4f88-b9cd-da2f82f6adae.jpg</image>
+    <sub-title lang="it">Caduta libera '26 - aut., 88</sub-title>
+    <desc lang="it">Max Giusti conduce la nuova edizione insieme a Isobel Kinnear: studio rinnovato, band dal vivo, nuova prova finale e un montepremi che può raggiungere i 500.000 euro.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/media/12/12/34e26d02-f281-44de-8a59-150677fe81f1/ec2138ba-74be-49e8-a4cf-c6ad098f1a05.jpg</image>
   </programme>
   <programme start="20261204185400 +0000" stop="20261204190000 +0000" channel="Canale5.it@SD">
     <title lang="it">Tg5 Prima Pagina</title>
@@ -8331,7 +8352,10 @@
   </programme>
   <programme start="20261205001300 +0000" stop="20261205011400 +0000" channel="Canale5.it@SD">
     <title lang="it">Caduta libera - aut.</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/epg/media/11/11/c424ba78-1bf2-4ad0-af65-07c54039bad4/42d56b01-8252-4f88-b9cd-da2f82f6adae.jpg</image>
+    <sub-title lang="it">Caduta libera '26 - aut., 88</sub-title>
+    <desc lang="it">Max Giusti conduce la nuova edizione insieme a Isobel Kinnear: studio rinnovato, band dal vivo, nuova prova finale e un montepremi che può raggiungere i 500.000 euro.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/media/12/12/34e26d02-f281-44de-8a59-150677fe81f1/ec2138ba-74be-49e8-a4cf-c6ad098f1a05.jpg</image>
   </programme>
   <programme start="20261205011400 +0000" stop="20261205022000 +0000" channel="Canale5.it@SD">
     <title lang="it">Uomini e donne</title>
@@ -8398,7 +8422,7 @@
   </programme>
   <programme start="20261205074900 +0000" stop="20261205091700 +0000" channel="Canale5.it@SD">
     <title lang="it">Dinastie</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314605102000101/epg/media/4/4/1e81c8f4-a065-47e4-9632-02fe38e2b10c/94f166bd-d426-439c-8b10-c53b07364615.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314605102000101/epg/media/23/87/00773af1-2e0d-4a76-8a8f-fd87b138f0c9/cc9dc521-e152-4533-bcf2-e98f1c7184ab.jpg</image>
   </programme>
   <programme start="20261205091700 +0000" stop="20261205095100 +0000" channel="Canale5.it@SD">
     <title lang="it">X- Style</title>
@@ -32919,7 +32943,10 @@
   </programme>
   <programme start="20261205143200 +0000" stop="20261205154000 +0000" channel="MediasetExtra.it@SD">
     <title lang="it">Caduta libera - aut.</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/epg/media/11/11/c424ba78-1bf2-4ad0-af65-07c54039bad4/42d56b01-8252-4f88-b9cd-da2f82f6adae.jpg</image>
+    <sub-title lang="it">Caduta libera '26 - aut., 88</sub-title>
+    <desc lang="it">Max Giusti conduce la nuova edizione insieme a Isobel Kinnear: studio rinnovato, band dal vivo, nuova prova finale e un montepremi che può raggiungere i 500.000 euro.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/media/12/12/34e26d02-f281-44de-8a59-150677fe81f1/ec2138ba-74be-49e8-a4cf-c6ad098f1a05.jpg</image>
   </programme>
   <programme start="20261205154000 +0000" stop="20261205175200 +0000" channel="MediasetExtra.it@SD">
     <title lang="it">Zelig - editing</title>
@@ -38165,7 +38192,7 @@
     <sub-title lang="it">Puntata del 03/12/2026</sub-title>
     <desc lang="it">Giunto alla trentunesima edizione, il programma di Bruno Vespa offre al pubblico grandi novità, pur confermando la linea editoriale legata agli avvenimenti della politica, come ai grandi fatti di cronaca e alle mutazioni della società.</desc>
     <url>https://www.raiplay.it/dirette/rai1/Porta-a-Porta---Puntata-del-03122026-aab83c76-fdf2-4524-9048-7ced9d7234d6.html</url>
-    <image>https://www.raiplay.it/dl/img/2026/11/24/1795515934261_1677587721371_2048x1152_porta_a-porta.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796381265372_1796381172736.png</image>
   </programme>
   <programme start="20261204002500 +0000" stop="20261204012000 +0000" channel="RAI1.it@SD">
     <title lang="it">La Nottatanza - Puntata del 03/12/2026</title>
@@ -38234,7 +38261,7 @@
     <sub-title lang="it">Puntata del 04/12/2026</sub-title>
     <desc lang="it">Il programma della mattina di Rai1 che racconta l'attualità italiana ed estera celebra quest'anno il quarantesimo anniversario della sua nascita. Cronaca, politica, cultura, spettacolo, medicina, economia, senza tralasciare l'approfondimento degli argomenti dell'agenda sociale, reportage e speciali. Conducono Massimiliano Ossini e Daniela Ferolla.</desc>
     <url>https://www.raiplay.it/dirette/rai1/UnoMattina---Puntata-del-04122026-2430db77-2b9f-421a-aae1-6215da7b64b1.html</url>
-    <image>https://www.raiplay.it/dl/img/2026/09/07/1788796298664_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796382017922_1796381990025.png</image>
   </programme>
   <programme start="20261204075500 +0000" stop="20261204080000 +0000" channel="RAI1.it@SD">
     <title lang="it">Rai Parlamento Telegiornale</title>
@@ -38251,7 +38278,7 @@
     <sub-title lang="it">Puntata del 04/12/2026</sub-title>
     <desc lang="it">Il programma della mattina di Rai1 che racconta l'attualità italiana ed estera celebra quest'anno il quarantesimo anniversario della sua nascita. Cronaca, politica, cultura, spettacolo, medicina, economia, senza tralasciare l'approfondimento degli argomenti dell'agenda sociale, reportage e speciali. Conducono Massimiliano Ossini e Daniela Ferolla.</desc>
     <url>https://www.raiplay.it/dirette/rai1/UnoMattina---Puntata-del-04122026-8bdc3c43-cf59-4ad1-b875-dc34dcbb3c36.html</url>
-    <image>https://www.raiplay.it/dl/img/2026/09/07/1788796298664_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796382017922_1796381990025.png</image>
   </programme>
   <programme start="20261204085000 +0000" stop="20261204105500 +0000" channel="RAI1.it@SD">
     <title lang="it">Storie italiane - Puntata del 04/12/2026</title>
@@ -39817,15 +39844,17 @@
     <image>https://guidatv.sky.it/uuid/DTT_Cover_aylSk7oKf.png</image>
   </programme>
   <programme start="20261204220000 +0000" stop="20261204224500 +0000" channel="Rai3.it@Italy">
-    <title lang="it">O anche no</title>
-    <desc lang="it">RUBRICA. - Regia Gabriele Mammarella</desc>
-    <url>https://www.raiplay.it/dirette/rai3/O-anche-no-6d9ff63e-eccf-4631-a339-5b25b45211b5.html</url>
+    <title lang="it">O anche no - Puntata del 04/12/2026</title>
+    <sub-title lang="it">Puntata del 04/12/2026</sub-title>
+    <desc lang="it">In occasione della Giornata internazionale delle persone con disabilità, "O anche no" dedica una puntata alla disabilità visiva. La puntata prende il via allo stadio di San Siro, dove Daniele Cassioli ci accompagna sugli spalti per Inter-Genoa. Mentre il pubblico segue la partita, i tifosi ciechi e ipovedenti possono ascoltare sul proprio smartphone l'audiodescrizione in diretta. È da questa esperienza che nasce la domanda al centro della puntata dedicata: che cosa permette a ciascuno di partecipare in prima persona ai momenti della vita collettiva? L'ironia di Stefano Disegni accompagna il racconto e in chiusura, la musica dei Ladri di Carrozzelle con "Stravedo per la vita".</desc>
+    <url>https://www.raiplay.it/dirette/rai3/O-anche-no---Puntata-del-04122026-6d9ff63e-eccf-4631-a339-5b25b45211b5.html</url>
     <image>https://www.raiplay.it/dl/img/2023/09/05/1693905098556_2048x1152.jpg</image>
   </programme>
   <programme start="20261204224500 +0000" stop="20261204230000 +0000" channel="Rai3.it@Italy">
-    <title lang="it">Blob</title>
-    <desc lang="it">INTRATTENIMENTO.</desc>
-    <url>https://www.raiplay.it/dirette/rai3/Blob-ce278783-aa63-4638-a104-7d02141b7eed.html</url>
+    <title lang="it">Blob - Puntata del 04/12/2026</title>
+    <sub-title lang="it">Puntata del 04/12/2026</sub-title>
+    <desc lang="it">Venti minuti di "surrogato televisivo". La tv smontata, rimontata e messa a nudo attraverso il montaggio per svelare cosa il video e i suoi protagonisti di tutti i giorni ci dicono in realtà.</desc>
+    <url>https://www.raiplay.it/dirette/rai3/Blob---Puntata-del-04122026-ce278783-aa63-4638-a104-7d02141b7eed.html</url>
     <image>https://www.raiplay.it/dl/img/2019/11/13/1573642200950_Blob%202048x1152.jpg</image>
   </programme>
   <programme start="20261204230000 +0000" stop="20261205000000 +0000" channel="Rai3.it@Italy">
@@ -44735,12 +44764,6 @@
     <url>https://guidatv.sky.it/programmi-tv/intrattenimento/tiro-a-segno/ded2a286-0d38-4e4e-ada3-6e99d745d098</url>
     <image>https://guidatv.sky.it/uuid/SportCalcio_Cover_JgZRMKTlp.png</image>
   </programme>
-  <programme start="20261204154500 +0000" stop="20261204170000 +0000" channel="RaiSport.it@SD">
-    <title lang="it">Tiro a Segno. Finali Coppa del Mondo Rom</title>
-    <desc lang="it">Tiro a Segno. Finali Coppa del Mondo Roma: 10m Pistola - Uomini</desc>
-    <url>https://www.raiplay.it/dirette/raisport/Tiro-a-Segno-Finali-Coppa-del-Mondo-Rom-6efd3018-ba95-4d6b-adee-6e3cd948ee5a.html</url>
-    <image>https://www.raiplay.it/dl/img/2024/06/13/1718293468712_tiro-a-segno-16.jpg</image>
-  </programme>
   <programme start="20261204155000 +0000" stop="20261204170000 +0000" channel="RaiSport.it@SD">
     <title lang="it">Tiro a segno</title>
     <desc lang="it">Coppa del Mondo - Finali: Carabina 10 mt - Uomini</desc>
@@ -44809,12 +44832,6 @@
     <category lang="it">Intrattenimento/Intrattenimento</category>
     <url>https://guidatv.sky.it/programmi-tv/intrattenimento/tiro-a-segno/ded2a286-0d38-4e4e-ada3-6e99d745d098</url>
     <image>https://guidatv.sky.it/uuid/SportCalcio_Cover_JgZRMKTlp.png</image>
-  </programme>
-  <programme start="20261205001000 +0000" stop="20261205013000 +0000" channel="RaiSport.it@SD">
-    <title lang="it">Tiro a segno. Finali Coppa del Mondo Rom</title>
-    <desc lang="it">Tiro a segno. Finali Coppa del Mondo Roma: Carabina 10m - Uomini</desc>
-    <url>https://www.raiplay.it/dirette/raisport/Tiro-a-segno-Finali-Coppa-del-Mondo-Rom-d8c9c90d-62db-4131-bbea-32081975ae03.html</url>
-    <image>https://www.raiplay.it/dl/img/2024/06/13/1718293468712_tiro-a-segno-16.jpg</image>
   </programme>
   <programme start="20261205001500 +0000" stop="20261205013000 +0000" channel="RaiSport.it@SD">
     <title lang="it">Tiro a segno</title>
@@ -49366,7 +49383,9 @@
   </programme>
   <programme start="20261204111900 +0000" stop="20261204120100 +0000" channel="Rete4.it@SD">
     <title lang="it">Ore 11</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/epg/media/0/0/be9ddb8a-7f39-4655-a149-efa11580c34a/27e643a7-7c10-4b1b-a7c9-9127e359c605.jpg</image>
+    <desc lang="it">Il nuovo programma incentrato sull'attualità e sulla cronaca, condotto da Milo Infante.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/media/24/88/db8de198-bc3e-4758-b2f3-45d2bab6b5a5/eb470de7-0608-4179-a11d-7576cddeda7f.jpg</image>
   </programme>
   <programme start="20261204120100 +0000" stop="20261204130000 +0000" channel="Rete4.it@SD">
     <title lang="it">La signora in giallo</title>
@@ -49584,35 +49603,35 @@
     <url>https://guidatv.sky.it/programmi-tv/notiziario/rtv-news/94398247-ab97-4c12-95ed-f13d28d3ec7c</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204073000 +0000" stop="20261204093000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204073000 +0000" stop="20261204093200 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Breakfast San Marino</title>
     <desc lang="it">Approfondimento attualita'</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/breakfast-san-marino/c33ced92-6949-4c78-b0d6-96881dafb904</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204093000 +0000" stop="20261204100000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204093200 +0000" stop="20261204100000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Un posto al sole</title>
     <desc lang="it">Un posto al sole UNDICESIMA stagione</desc>
     <category lang="it">Intrattenimento/Fiction</category>
     <url>https://guidatv.sky.it/programmi-tv/fiction/un-posto-al-sole/59fa2e98-4a59-44bd-a2f2-8cb28045b5d0</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204100000 +0000" stop="20261204110000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204100000 +0000" stop="20261204105700 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Il Colibri' - Spazio di Liberta'</title>
     <desc lang="it">Talk show. Ogni puntata prevede un unico ospite intervistato in profondita', seguita da tre spazi tematici (cronaca, politica, attualita'). A cura di Giovanni Terzi, firmato con Simona Ventura.</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/il-colibri-spazio-di-liberta/da2e5cea-1365-43a8-ba9e-4eed91ebbc54</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204110000 +0000" stop="20261204113000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204105700 +0000" stop="20261204111700 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Attenti a quei due</title>
     <desc lang="it">Un mix di eccellenza gastronomica e comicita' che esalta ingredienti semplici, preparazioni di qualita' e sapori di casa. Protagonisti lo chef e attore Andy Luotto e lo chef stellato Marcello Leoni.</desc>
     <category lang="it">Mondo e Tendenze/Cucina</category>
     <url>https://guidatv.sky.it/programmi-tv/cucina/attenti-a-quei-due/0032c75d-27e1-42c3-821a-a0f08d78b2e6</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204113000 +0000" stop="20261204120500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204111700 +0000" stop="20261204120500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">00Verde Story</title>
     <desc lang="it">Un format itinerante che si snoda tra immagini suggestive e inedite della Repubblica e dei territori limitrofi, interviste ad esperti e personaggi del territorio</desc>
     <category lang="it">Mondo e Tendenze/Documentario</category>
@@ -49640,49 +49659,42 @@
     <url>https://guidatv.sky.it/programmi-tv/notiziario/tg-san-marino/267ac77a-f0f0-44d2-98de-92cce21a4fdd</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204131500 +0000" stop="20261204134500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204131500 +0000" stop="20261204134700 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Un posto al sole</title>
     <desc lang="it">Un posto al sole UNDICESIMA stagione</desc>
     <category lang="it">Intrattenimento/Fiction</category>
     <url>https://guidatv.sky.it/programmi-tv/fiction/un-posto-al-sole/59fa2e98-4a59-44bd-a2f2-8cb28045b5d0</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204134500 +0000" stop="20261204144500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204134700 +0000" stop="20261204145500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Rivediamoli</title>
     <desc lang="it">Marco Carrara ci porta indietro nel tempo con un viaggio nostalgico nello sterminato archivio delle nostre teche del Titano. Protagonista del primo ciclo il grande Pippo Baudo.</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/rivediamoli/56160430-317f-487f-a150-f9a928beeaa4</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204144500 +0000" stop="20261204154500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204145500 +0000" stop="20261204160700 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Palazzo Pubblico</title>
     <desc lang="it">Attualita' politica sammarinese</desc>
     <category lang="it">Mondo e Tendenze/Politica</category>
     <url>https://guidatv.sky.it/programmi-tv/politica/palazzo-pubblico/e08decc0-54df-42f4-8788-219df2c1802a</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204154500 +0000" stop="20261204161500 +0000" channel="SanMarinoRTV.sm@SD">
-    <title lang="it">True Italian Experience</title>
-    <desc lang="it">Esperienze autentiche in Italia, viaggi originali, storie uniche e luoghi incantati.</desc>
-    <category lang="it">Mondo e Tendenze/Documentario</category>
-    <url>https://guidatv.sky.it/programmi-tv/documentario/true-italian-experience/89ef3b88-46b1-4ea2-89e9-56804155f07b</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
-  </programme>
-  <programme start="20261204161500 +0000" stop="20261204164500 +0000" channel="SanMarinoRTV.sm@SD">
-    <title lang="it">I tesori dell' Etna</title>
+  <programme start="20261204160700 +0000" stop="20261204164200 +0000" channel="SanMarinoRTV.sm@SD">
+    <title lang="it">In Viaggio</title>
     <desc lang="it">Documentario</desc>
     <category lang="it">Mondo e Tendenze/Documentario</category>
-    <url>https://guidatv.sky.it/programmi-tv/documentario/i-tesori-dell-etna/dc7814f9-6765-4b3c-b2d3-6dc9bbad3586</url>
+    <url>https://guidatv.sky.it/programmi-tv/documentario/in-viaggio/92ad483f-4fd0-4ecc-9cc3-ff3825ab4c04</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204164500 +0000" stop="20261204171000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204164200 +0000" stop="20261204171500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">L'intelligenza del futuro</title>
     <desc lang="it">Un format-approfondimento di San Marino RTV dedicato all'impatto dell'intelligenza artificiale, dell'innovazione tecnologica e della trasformazione digitale su imprese, economia e societa'</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/lintelligenza-del-futuro/6df8c770-8ce8-49a8-a466-d56ec33e6ea2</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204171000 +0000" stop="20261204181500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204171500 +0000" stop="20261204181500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Bellissima</title>
     <desc lang="it">a cura di Federico Fashion Style</desc>
     <category lang="it">Altri Programmi/Altri</category>
@@ -49696,133 +49708,140 @@
     <url>https://guidatv.sky.it/programmi-tv/notiziario/tg-sport/a7dbfc4a-6a7d-4025-84f6-7a48e0d16d7e</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204183000 +0000" stop="20261204185500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204183000 +0000" stop="20261204190000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">TG SAN MARINO</title>
     <desc lang="it">Notizie sammarinesi e dal mondo</desc>
     <category lang="it">Informazione/Notiziario</category>
     <url>https://guidatv.sky.it/programmi-tv/notiziario/tg-san-marino/267ac77a-f0f0-44d2-98de-92cce21a4fdd</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204185500 +0000" stop="20261204190000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204190000 +0000" stop="20261204190500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Meteo Rtv</title>
     <desc lang="it">3BMeteo</desc>
     <category lang="it">Informazione/Meteo</category>
     <url>https://guidatv.sky.it/programmi-tv/meteo/meteo-rtv/89a101dd-092c-4e6e-bf62-798bab327540</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204190000 +0000" stop="20261204190500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204190500 +0000" stop="20261204190700 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Dire l'amore</title>
     <desc lang="it">Claudia Coli legge i versi piu' celebri, con le fotografie di Andrea Varani e con Ludmilla Voronkina Bozzetti</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/dire-lamore/5b6a81a3-47db-4b7c-aa8d-01e8d431ecf5</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204190500 +0000" stop="20261204200000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204190700 +0000" stop="20261204200000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Il paradiso delle signore Daily 6</title>
     <desc lang="it">Con Alessandro Tersigni, Vanessa Gravina, Roberto Farnesi, Emanuel Caserio, Gloria Radulescu, Chiara Baschetti, Giuseppe Zeno</desc>
     <category lang="it">Intrattenimento/Fiction</category>
     <url>https://guidatv.sky.it/programmi-tv/fiction/il-paradiso-delle-signore-daily-6/eba2157b-824c-4ed2-ae66-e5d003ca250a</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204200000 +0000" stop="20261204211000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Myrta Confidential</title>
     <desc lang="it">Il nuovo talk di San Marino RTV propone due faccia a faccia senza filtri con leader, imprenditori, economisti, scienziati, intellettuali e protagonisti delle istituzioni. A cura di Myrta Merlino</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/myrta-confidential/a9ce2e3e-6144-470b-9826-4fccdfa23f33</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204210000 +0000" stop="20261204223000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204211000 +0000" stop="20261204221000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Qualcosa di personale</title>
     <desc lang="it">Cosa sognano, chi amano, come vivono persone note per il loro ruolo in politica, nello sport, ma di cui ignoriamo aspetti piu' intimi e piccole fragilita'? Conduce Monica Fabbri.</desc>
     <category lang="it">Intrattenimento/Talk Show</category>
     <url>https://guidatv.sky.it/programmi-tv/talk-show/qualcosa-di-personale/871c4853-40c5-4dd2-b306-4933e353e109</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204223000 +0000" stop="20261204225500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204221000 +0000" stop="20261204223000 +0000" channel="SanMarinoRTV.sm@SD">
+    <title lang="it">SM RTV Story</title>
+    <desc lang="it">Rubrica</desc>
+    <category lang="it">Altri Programmi/Altri</category>
+    <url>https://guidatv.sky.it/programmi-tv/altri/sm-rtv-story/8419b22c-691c-4bba-8f16-c6629f21e7d3</url>
+    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
+  </programme>
+  <programme start="20261204223000 +0000" stop="20261204230000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">TG SAN MARINO</title>
     <desc lang="it">Notizie sammarinesi e dal mondo</desc>
     <category lang="it">Informazione/Notiziario</category>
     <url>https://guidatv.sky.it/programmi-tv/notiziario/tg-san-marino/267ac77a-f0f0-44d2-98de-92cce21a4fdd</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204225500 +0000" stop="20261204230000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204230000 +0000" stop="20261204230200 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Meteo Rtv</title>
     <desc lang="it">3BMeteo</desc>
     <category lang="it">Informazione/Meteo</category>
     <url>https://guidatv.sky.it/programmi-tv/meteo/meteo-rtv/89a101dd-092c-4e6e-bf62-798bab327540</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204230000 +0000" stop="20261204232500 +0000" channel="SanMarinoRTV.sm@SD">
-    <title lang="it">True Italian Experience</title>
+  <programme start="20261204230200 +0000" stop="20261204233000 +0000" channel="SanMarinoRTV.sm@SD">
+    <title lang="it">In Viaggio</title>
     <desc lang="it">Esperienze autentiche in Italia, viaggi originali, storie uniche e luoghi incantati.</desc>
     <category lang="it">Mondo e Tendenze/Documentario</category>
-    <url>https://guidatv.sky.it/programmi-tv/documentario/true-italian-experience/89ef3b88-46b1-4ea2-89e9-56804155f07b</url>
+    <url>https://guidatv.sky.it/programmi-tv/documentario/in-viaggio/92ad483f-4fd0-4ecc-9cc3-ff3825ab4c04</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261204232500 +0000" stop="20261205000000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204233000 +0000" stop="20261204235700 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Un posto al sole</title>
     <desc lang="it">Un posto al sole UNDICESIMA stagione</desc>
     <category lang="it">Intrattenimento/Fiction</category>
     <url>https://guidatv.sky.it/programmi-tv/fiction/un-posto-al-sole/59fa2e98-4a59-44bd-a2f2-8cb28045b5d0</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205000000 +0000" stop="20261205004000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261204235700 +0000" stop="20261205004000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Il paradiso delle signore Daily 6</title>
     <desc lang="it">Con Alessandro Tersigni, Vanessa Gravina, Roberto Farnesi, Emanuel Caserio, Gloria Radulescu, Chiara Baschetti, Giuseppe Zeno</desc>
     <category lang="it">Intrattenimento/Fiction</category>
     <url>https://guidatv.sky.it/programmi-tv/fiction/il-paradiso-delle-signore-daily-6/eba2157b-824c-4ed2-ae66-e5d003ca250a</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205004000 +0000" stop="20261205014000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205004000 +0000" stop="20261205014500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Rivediamoli</title>
     <desc lang="it">Marco Carrara ci porta indietro nel tempo con un viaggio nostalgico nello sterminato archivio delle nostre teche del Titano. Protagonista del primo ciclo il grande Pippo Baudo.</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/rivediamoli/56160430-317f-487f-a150-f9a928beeaa4</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205014000 +0000" stop="20261205061500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205014500 +0000" stop="20261205061500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">SMRTV Notte</title>
     <desc lang="it">Il meglio dei programmi della giornata</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/smrtv-notte/53f664e2-a2c9-4fba-a975-eed03d4922bc</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205061500 +0000" stop="20261205062000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205061500 +0000" stop="20261205062300 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Bakugan</title>
     <desc lang="it">Cartoni Animati</desc>
     <category lang="it">Ragazzi e Musica/Cartoni Animati</category>
     <url>https://guidatv.sky.it/programmi-tv/cartoni-animati/bakugan/8587b063-da67-4739-8463-eacbfd0897fb</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205062000 +0000" stop="20261205093000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205062300 +0000" stop="20261205092700 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Roxy Bar 2025</title>
     <desc lang="it">Red Ronnie riporta il suo iconico, nuovo Roxy Bar negli studi di San Marino RTV. Musica dal vivo, autenticita' e spazio alle nuove voci.</desc>
     <category lang="it">Ragazzi e Musica/Musica</category>
     <url>https://guidatv.sky.it/programmi-tv/musica/roxy-bar-2025/450cd7b4-c8e9-4802-82c3-02546a8feb7b</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205093000 +0000" stop="20261205100000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205092700 +0000" stop="20261205100000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Nessun segno addosso</title>
     <desc lang="it">Programma condotto da Vittoriana Abate, in collaborazione con l' Universita' di San Marino, dedicato alla prevenzione della violenza e alla capacita' di riconoscerne i segnali prima che sia troppo tardi.</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/nessun-segno-addosso/3a3ac0bf-124b-4af9-8088-0ade6b265a77</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205100000 +0000" stop="20261205110500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205100000 +0000" stop="20261205111500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Myrta Confidential</title>
     <desc lang="it">Il nuovo talk di San Marino RTV propone due faccia a faccia senza filtri con leader, imprenditori, economisti, scienziati, intellettuali e protagonisti delle istituzioni. A cura di Myrta Merlino</desc>
     <category lang="it">Altri Programmi/Altri</category>
     <url>https://guidatv.sky.it/programmi-tv/altri/myrta-confidential/a9ce2e3e-6144-470b-9826-4fccdfa23f33</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205110500 +0000" stop="20261205114500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205111500 +0000" stop="20261205114200 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Attenti a quei due</title>
     <desc lang="it">Un mix di eccellenza gastronomica e comicita' che esalta ingredienti semplici, preparazioni di qualita' e sapori di casa. Protagonisti lo chef e attore Andy Luotto e lo chef stellato Marcello Leoni.</desc>
     <category lang="it">Mondo e Tendenze/Cucina</category>
     <url>https://guidatv.sky.it/programmi-tv/cucina/attenti-a-quei-due/0032c75d-27e1-42c3-821a-a0f08d78b2e6</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205114500 +0000" stop="20261205125000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205114200 +0000" stop="20261205125000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">A tutto Gas 2026</title>
     <desc lang="it">Magazine automobilistico dedicato ai Campionati Italiani Rally Storico, regolarita'</desc>
     <category lang="it">Sport/Motori</category>
@@ -49850,91 +49869,77 @@
     <url>https://guidatv.sky.it/sport/motori/a-tutto-gas-historic-2026/f5cd3686-41e1-449c-85ff-0122d34094f8</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205135500 +0000" stop="20261205155500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205135500 +0000" stop="20261205155700 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Libertas - Pennarossa</title>
     <desc lang="it">Diretta Calcio Campionato Sammarinese 2026/27</desc>
     <category lang="it">Sport/Calcio</category>
     <url>https://guidatv.sky.it/sport/calcio/libertas-pennarossa/3718394a-89f1-4767-8540-1887fe86f106</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205155500 +0000" stop="20261205163000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205155700 +0000" stop="20261205162000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Bakugan</title>
     <desc lang="it">Cartoni Animati</desc>
     <category lang="it">Ragazzi e Musica/Cartoni Animati</category>
     <url>https://guidatv.sky.it/programmi-tv/cartoni-animati/bakugan/8587b063-da67-4739-8463-eacbfd0897fb</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205163000 +0000" stop="20261205171000 +0000" channel="SanMarinoRTV.sm@SD">
-    <title lang="it">Stadium</title>
-    <desc lang="it">Luoghi, storie e persone attraverso lo sport di base, quello degli oratori, delle piccole societa' sportive di paese e di periferia.</desc>
-    <category lang="it">Mondo e Tendenze/Attualita</category>
-    <url>https://guidatv.sky.it/programmi-tv/attualita/stadium/c426e02e-bf3d-43ec-ab73-1b0b2e8cce5f</url>
+  <programme start="20261205162000 +0000" stop="20261205183000 +0000" channel="SanMarinoRTV.sm@SD">
+    <title lang="it">San Marino - Gibilterra</title>
+    <desc lang="it">Diretta calcio femminile amichevole 2026</desc>
+    <category lang="it">Sport/Calcio</category>
+    <url>https://guidatv.sky.it/sport/calcio/san-marino-gibilterra/fc41888e-f6eb-43b1-97dd-761d086c4a76</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205171000 +0000" stop="20261205181500 +0000" channel="SanMarinoRTV.sm@SD">
-    <title lang="it">Qualcosa di personale</title>
-    <desc lang="it">Cosa sognano, chi amano, come vivono persone note per il loro ruolo in politica, nello sport, ma di cui ignoriamo aspetti piu' intimi e piccole fragilita'? Conduce Monica Fabbri.</desc>
-    <category lang="it">Intrattenimento/Talk Show</category>
-    <url>https://guidatv.sky.it/programmi-tv/talk-show/qualcosa-di-personale/871c4853-40c5-4dd2-b306-4933e353e109</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
-  </programme>
-  <programme start="20261205181500 +0000" stop="20261205183000 +0000" channel="SanMarinoRTV.sm@SD">
-    <title lang="it">TG SPORT</title>
-    <desc lang="it">Notizie sportive</desc>
-    <category lang="it">Informazione/Notiziario</category>
-    <url>https://guidatv.sky.it/programmi-tv/notiziario/tg-sport/a7dbfc4a-6a7d-4025-84f6-7a48e0d16d7e</url>
-    <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
-  </programme>
-  <programme start="20261205183000 +0000" stop="20261205185500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205183000 +0000" stop="20261205190000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">TG SAN MARINO</title>
     <desc lang="it">Notizie sammarinesi e dal mondo</desc>
     <category lang="it">Informazione/Notiziario</category>
     <url>https://guidatv.sky.it/programmi-tv/notiziario/tg-san-marino/267ac77a-f0f0-44d2-98de-92cce21a4fdd</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205185500 +0000" stop="20261205190000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205190000 +0000" stop="20261205190500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Meteo Rtv</title>
     <desc lang="it">3BMeteo</desc>
     <category lang="it">Informazione/Meteo</category>
     <url>https://guidatv.sky.it/programmi-tv/meteo/meteo-rtv/89a101dd-092c-4e6e-bf62-798bab327540</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205194500 +0000" channel="SanMarinoRTV.sm@SD">
-    <title lang="it">Nuove tecnologie</title>
-    <desc lang="it">Magazine</desc>
+  <programme start="20261205190500 +0000" stop="20261205195000 +0000" channel="SanMarinoRTV.sm@SD">
+    <title lang="it">Evolution Forum Day 2026</title>
+    <desc lang="it">Speciale Evolution Forum Day 2026</desc>
     <category lang="it">Altri Programmi/Altri</category>
-    <url>https://guidatv.sky.it/programmi-tv/altri/nuove-tecnologie/2e503216-ed38-4162-836b-9199c7167c24</url>
+    <url>https://guidatv.sky.it/programmi-tv/altri/evolution-forum-day-2026/69113789-8b01-452d-b664-6fbe81e1bdba</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205194500 +0000" stop="20261205213000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205195000 +0000" stop="20261205212500 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Balamondo TV</title>
     <desc lang="it">La musica e il ballo al centro di tutto: musica popolare, etnica, tradizionale e internazionale. Mirko Casadei e la sua orchestra insieme a Roberto Chiesa presentano la contaminazione tra varie musicalita' con ospiti illustri.</desc>
     <category lang="it">Intrattenimento/Spettacolo</category>
     <url>https://guidatv.sky.it/programmi-tv/spettacolo/balamondo-tv/795295d9-02c1-4d2c-8d52-164bf328d51c</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205213000 +0000" stop="20261205223000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205212500 +0000" stop="20261205223000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Il Grande Gioco</title>
     <desc lang="it">Il programma della San Marino RTV che si occupa delle vicende di geopolitica attuali. A cura di Gianmarco Morosini con Dario Fabbri.</desc>
     <category lang="it">Mondo e Tendenze/Documentario</category>
     <url>https://guidatv.sky.it/programmi-tv/documentario/il-grande-gioco/69798d83-37bc-445f-b948-89329ad2e366</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205223000 +0000" stop="20261205225500 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205223000 +0000" stop="20261205230000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">TG SAN MARINO</title>
     <desc lang="it">Notizie sammarinesi e dal mondo</desc>
     <category lang="it">Informazione/Notiziario</category>
     <url>https://guidatv.sky.it/programmi-tv/notiziario/tg-san-marino/267ac77a-f0f0-44d2-98de-92cce21a4fdd</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205225500 +0000" stop="20261205230000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205230000 +0000" stop="20261205230200 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Meteo Rtv</title>
     <desc lang="it">3BMeteo</desc>
     <category lang="it">Informazione/Meteo</category>
     <url>https://guidatv.sky.it/programmi-tv/meteo/meteo-rtv/89a101dd-092c-4e6e-bf62-798bab327540</url>
     <image>https://guidatv.sky.it/uuid/News_Cover_HavWCIHQw.png</image>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="SanMarinoRTV.sm@SD">
+  <programme start="20261205230200 +0000" stop="20261206000000 +0000" channel="SanMarinoRTV.sm@SD">
     <title lang="it">Il Colibri' - Spazio di Liberta'</title>
     <desc lang="it">Talk show. Ogni puntata prevede un unico ospite intervistato in profondita', seguita da tre spazi tematici (cronaca, politica, attualita'). A cura di Giovanni Terzi, firmato con Simona Ventura.</desc>
     <category lang="it">Altri Programmi/Altri</category>
@@ -51603,7 +51608,7 @@
     <desc lang="it">Una redattrice di New York accetta un incarico come responsabile di una libreria nel Maine. In lotta con il figlio dei proprietari, scopre la sua passione per la creativita' (CAN 2024)</desc>
     <category lang="it">Film/Romantico</category>
     <url>https://guidatv.sky.it/film/romantico/un-libro-sotto-lalbero/98030e42-1b68-46ca-8b85-6a94e5f3f205</url>
-    <image>https://guidatv.sky.it/uuid/98030e42-1b68-46ca-8b85-6a94e5f3f205/COVER_TITLE_TALL?territory=IT&amp;version=13ce6a8a-b4f6-3a97-b6b3-ea6979ac58f1&amp;w=600&amp;h=800&amp;md5ChecksumParam=139ee4ada0e2bcbb53565d81375a02ee</image>
+    <image>https://guidatv.sky.it/uuid/98030e42-1b68-46ca-8b85-6a94e5f3f205/COVER_TITLE_TALL?territory=IT&amp;version=adcbcf18-9632-381d-bc3e-add75795f203&amp;w=600&amp;h=800&amp;md5ChecksumParam=a226e250067fac575a3ed7d0a18e3fd4</image>
   </programme>
   <programme start="20261204101000 +0000" stop="20261204114000 +0000" channel="SkyCinemaCollection.it@SD">
     <title lang="it">Natale a Maple Valley</title>
@@ -58049,7 +58054,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <image>https://guidatv.sky.it/uuid/29c68296-38b6-4a4e-86f7-007025075fab/COVER_TITLE_TALL?territory=IT&amp;version=5dc76db0-6f70-339d-a7cb-c41867e34ded&amp;w=600&amp;h=800&amp;md5ChecksumParam=4375423d7dcc087ffb884e15409bbeca</image>
   </programme>
-  <programme start="20261204125000 +0000" stop="20261204143500 +0000" channel="SkySportArena.it@SD">
+  <programme start="20261204125000 +0000" stop="20261204141500 +0000" channel="SkySportArena.it@SD">
     <title lang="it">Obrenovac - Scandicci</title>
     <desc lang="it">... League Femminile. - Trasferta serba per Scandicci che nella 2^giornata fa visita al Tent Obrenovac. Tc Palermo-Sangiuliano</desc>
     <category lang="it">Sport/Volley</category>
@@ -58057,6 +58062,15 @@
     <episode-num system="xmltv_ns">0.6.0/1</episode-num>
     <episode-num system="onscreen">S01E07</episode-num>
     <image>https://guidatv.sky.it/uuid/c1627722-3965-43e5-a40d-07f08a655aec/cover?territory=IT&amp;md5ChecksumParam=bd80cfe45d9ab01e767442058bcc0eda</image>
+  </programme>
+  <programme start="20261204141500 +0000" stop="20261204143500 +0000" channel="SkySportArena.it@SD">
+    <title lang="it">Guido Meda</title>
+    <desc lang="it">Guido Meda apre il suo armadietto personale mostrando oggetti legati alla sua storia e alle sue passioni, tra cui il pistone di Marco Simoncelli e la cloche legata ad Ambrogio Fogar.</desc>
+    <category lang="it">Sport/Altri</category>
+    <url>https://guidatv.sky.it/sport/back-in-the-game/guido-meda/188884c0-2248-4e24-8b2a-e1ff3dc1387d</url>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <episode-num system="onscreen">S02E07</episode-num>
+    <image>https://guidatv.sky.it/uuid/188884c0-2248-4e24-8b2a-e1ff3dc1387d/cover?territory=IT&amp;md5ChecksumParam=aef5f3578e661ccf952fba759a7885ec</image>
   </programme>
   <programme start="20261204143500 +0000" stop="20261204150500 +0000" channel="SkySportArena.it@SD">
     <title lang="it">Icarus Ultra 2026/2027 Ep.5 30/11/2026</title>
@@ -60424,7 +60438,7 @@
     <episode-num system="onscreen">S01E16</episode-num>
     <image>https://guidatv.sky.it/uuid/91251690-1571-4549-b2c7-e4e3a7a53bf1/cover?territory=IT&amp;md5ChecksumParam=f58088ae03dae68a4490ea38b1fd2c0f</image>
   </programme>
-  <programme start="20261204222500 +0000" stop="20261205001000 +0000" channel="SkySportMax.it@SD">
+  <programme start="20261204222500 +0000" stop="20261204235000 +0000" channel="SkySportMax.it@SD">
     <title lang="it">Obrenovac - Scandicci</title>
     <desc lang="it">... League Femminile. - Trasferta serba per Scandicci che nella 2^giornata fa visita al Tent Obrenovac. Tc Palermo-Sangiuliano</desc>
     <category lang="it">Sport/Volley</category>
@@ -60432,6 +60446,15 @@
     <episode-num system="xmltv_ns">0.6.0/1</episode-num>
     <episode-num system="onscreen">S01E07</episode-num>
     <image>https://guidatv.sky.it/uuid/c1627722-3965-43e5-a40d-07f08a655aec/cover?territory=IT&amp;md5ChecksumParam=bd80cfe45d9ab01e767442058bcc0eda</image>
+  </programme>
+  <programme start="20261204235000 +0000" stop="20261205001000 +0000" channel="SkySportMax.it@SD">
+    <title lang="it">Guido Meda</title>
+    <desc lang="it">Guido Meda apre il suo armadietto personale mostrando oggetti legati alla sua storia e alle sue passioni, tra cui il pistone di Marco Simoncelli e la cloche legata ad Ambrogio Fogar.</desc>
+    <category lang="it">Sport/Altri</category>
+    <url>https://guidatv.sky.it/sport/back-in-the-game/guido-meda/188884c0-2248-4e24-8b2a-e1ff3dc1387d</url>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <episode-num system="onscreen">S02E07</episode-num>
+    <image>https://guidatv.sky.it/uuid/188884c0-2248-4e24-8b2a-e1ff3dc1387d/cover?territory=IT&amp;md5ChecksumParam=aef5f3578e661ccf952fba759a7885ec</image>
   </programme>
   <programme start="20261205001000 +0000" stop="20261205010500 +0000" channel="SkySportMax.it@SD">
     <title lang="it">Hl Sail Gp 2025/2026 Dubai 27/11/2026</title>
@@ -60822,7 +60845,7 @@
     <episode-num system="onscreen">S01E09</episode-num>
     <image>https://guidatv.sky.it/uuid/69f66c6d-1f3a-444e-9643-b5eb9b70c0d7/cover?territory=IT&amp;md5ChecksumParam=ef678d1ca6df28057ad31281d411ce2b</image>
   </programme>
-  <programme start="20261204233000 +0000" stop="20261205013000 +0000" channel="SkySportMix.it@SD">
+  <programme start="20261204233000 +0000" stop="20261205015000 +0000" channel="SkySportMix.it@SD">
     <title lang="it">Virtus Bologna - Partizan Belgrado</title>
     <desc lang="it">... Eurolega. - Nella notte di Ale Pajola, per la prima volta a Bologna da avversario, la Virtus cerca di proseguire la sua rincorsa alle zone calde della classifica. Telecronaca di Geri De Rosa e Andrea Meneghin.</desc>
     <category lang="it">Sport/Basket</category>
@@ -60831,7 +60854,7 @@
     <episode-num system="onscreen">S01E53</episode-num>
     <image>https://guidatv.sky.it/uuid/c56ba648-82e8-4018-a7b5-ea6dbdadd036/cover?territory=IT&amp;md5ChecksumParam=8c1f4d412802e5e972cef47f865f83cf</image>
   </programme>
-  <programme start="20261205013000 +0000" stop="20261205030000 +0000" channel="SkySportMix.it@SD">
+  <programme start="20261205015000 +0000" stop="20261205030500 +0000" channel="SkySportMix.it@SD">
     <title lang="it">Oradea - Pro Recco</title>
     <desc lang="it">... League 5ga Oradea/ Pro Recco 02/12/2026 Pallanuoto Len Champions League. - Pallanuoto Len Champions League.</desc>
     <category lang="it">Sport/Altri</category>
@@ -60840,7 +60863,7 @@
     <episode-num system="onscreen">S01E08</episode-num>
     <image>https://guidatv.sky.it/uuid/39faa0a2-5b58-4c1f-8928-8b40dc998142/cover?territory=IT&amp;md5ChecksumParam=878d13fade7c421900baffcf79f551b3</image>
   </programme>
-  <programme start="20261205030000 +0000" stop="20261205050000 +0000" channel="SkySportMix.it@SD">
+  <programme start="20261205030500 +0000" stop="20261205050000 +0000" channel="SkySportMix.it@SD">
     <title lang="it">Italia - Fiji</title>
     <desc lang="it">6a giornata del torneo che unisce i test di luglio e novembre. A Udine Italia e Fiji alla caccia del primo successo nella competizione. Telecronaca Pierantozzi-De Rossi</desc>
     <category lang="it">Sport/Rugby</category>
@@ -64089,7 +64112,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://guidatv.sky.it/uuid/SportCalcio_Cover_JgZRMKTlp.png</image>
   </programme>
-  <programme start="20261204050500 +0000" stop="20261204055500 +0000" channel="SuperTennis.it@HD">
+  <programme start="20261204050500 +0000" stop="20261204075500 +0000" channel="SuperTennis.it@HD">
     <title lang="it">Davis Cup Finals 2026 - ITA vs KOR - Ep. 1 - Lorenzo Musetti vs Seongchan Hong ITA vs KOR Davis Cup Final 8 2026 # 5</title>
     <desc lang="it">Lorenzo Musetti vs Seongchan Hong ITA vs KOR Davis Cup Final 8 2026</desc>
     <category lang="it">Sport/Tennis</category>
@@ -64098,11 +64121,11 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <image>https://guidatv.sky.it/uuid/SportCalcio_Cover_JgZRMKTlp.png</image>
   </programme>
-  <programme start="20261204055500 +0000" stop="20261204083000 +0000" channel="SuperTennis.it@HD">
-    <title lang="it">United Cup 2026 - ITA vs SUI - Stag. 2024 Ep. 2 - Flavio Cobolli vs Stan Wawrinka ITA vs SUI United Cup 2026 # 2</title>
+  <programme start="20261204075500 +0000" stop="20261204083000 +0000" channel="SuperTennis.it@HD">
+    <title lang="it">United Cup 2026 - ITA vs SUI - Stag. 2024 Ep. 2 - Flavio Cobolli vs Stan Wawrinka ITA vs SUI United Cup 2026 # 10</title>
     <desc lang="it">Flavio Cobolli vs Stan Wawrinka ITA vs SUI United Cup 2026</desc>
     <category lang="it">Sport/Tennis</category>
-    <url>https://guidatv.sky.it/programmi-tv/tennis/united-cup-2026-ita-vs-sui-stag-2024-ep-2-flavio-cobolli-vs-stan-wawrinka-ita-vs-sui-united-cup-2026-2/ce2e66f4-6026-48b7-a331-7fb097048879</url>
+    <url>https://guidatv.sky.it/programmi-tv/tennis/united-cup-2026-ita-vs-sui-stag-2024-ep-2-flavio-cobolli-vs-stan-wawrinka-ita-vs-sui-united-cup-2026-10/b71dc41d-151a-41eb-b390-1b0a2affd2e0</url>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
     <image>https://guidatv.sky.it/uuid/SportCalcio_Cover_JgZRMKTlp.png</image>
@@ -64801,17 +64824,17 @@
   </programme>
   <programme start="20261204074100 +0000" stop="20261204082600 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Mattino Cinque News</title>
-    <sub-title lang="it">Mattino cinque 26/27, 60</sub-title>
+    <sub-title lang="it">Venerdì 4 dicembre</sub-title>
     <desc lang="it">In diretta con i fatti di cronaca, politica, spettacolo e gossip. Conducono Francesco Vecchi e Federica Panicucci.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314717401006001/media/30/94/6973b83f-9b88-43b9-a21c-3106ebc2e813/fb6158f1-a12c-4a1e-b4e1-6f0d138ee5c5.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314717401006001/media/19/83/734f06d2-47cb-4de7-a26d-27c721af2496/e32792bc-f49b-45db-b8ca-1ef884dc63e4.jpg</image>
   </programme>
   <programme start="20261204082600 +0000" stop="20261204084400 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Mattino Cinque News</title>
-    <sub-title lang="it">Mattino cinque 26/27, 60</sub-title>
+    <sub-title lang="it">Venerdì 4 dicembre</sub-title>
     <desc lang="it">In diretta con i fatti di cronaca, politica, spettacolo e gossip. Conducono Francesco Vecchi e Federica Panicucci.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314717401006001/media/30/94/6973b83f-9b88-43b9-a21c-3106ebc2e813/fb6158f1-a12c-4a1e-b4e1-6f0d138ee5c5.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314717401006001/media/19/83/734f06d2-47cb-4de7-a26d-27c721af2496/e32792bc-f49b-45db-b8ca-1ef884dc63e4.jpg</image>
   </programme>
   <programme start="20261204084400 +0000" stop="20261204094500 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Tgcom24 diretta roma 2026</title>
@@ -64822,11 +64845,15 @@
   </programme>
   <programme start="20261204095400 +0000" stop="20261204102500 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Ore 11</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/epg/media/0/0/be9ddb8a-7f39-4655-a149-efa11580c34a/27e643a7-7c10-4b1b-a7c9-9127e359c605.jpg</image>
+    <desc lang="it">Il nuovo programma incentrato sull'attualità e sulla cronaca, condotto da Milo Infante.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/media/24/88/db8de198-bc3e-4758-b2f3-45d2bab6b5a5/eb470de7-0608-4179-a11d-7576cddeda7f.jpg</image>
   </programme>
   <programme start="20261204102500 +0000" stop="20261204110000 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Ore 11</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/epg/media/0/0/be9ddb8a-7f39-4655-a149-efa11580c34a/27e643a7-7c10-4b1b-a7c9-9127e359c605.jpg</image>
+    <desc lang="it">Il nuovo programma incentrato sull'attualità e sulla cronaca, condotto da Milo Infante.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/media/24/88/db8de198-bc3e-4758-b2f3-45d2bab6b5a5/eb470de7-0608-4179-a11d-7576cddeda7f.jpg</image>
   </programme>
   <programme start="20261204110000 +0000" stop="20261204112500 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Tg4</title>
