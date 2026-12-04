@@ -60,6 +60,7 @@
     "DE Deluxe Music HD"
   ],
   "DiscoveryChannel.de@SD": [
+    "DE Discovery Channel",
     "DE Discovery Channel 4K",
     "DE Discovery Channel HD"
   ],
@@ -365,7 +366,8 @@
     "DE TAGESSCHAU 24"
   ],
   "BabyTV.de@SD": [
-    "DE baby"
+    "DE baby",
+    "DE Baby TV"
   ],
   "MDRFernsehenSachsen.de@SD": [
     "DE MDR SACHSEN HD"

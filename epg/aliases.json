@@ -2,7 +2,8 @@
   "24h": [
     "24 HORAS FULL HD",
     "Canal 24 Horas",
-    "Canal 24 Horas 2"
+    "Canal 24 Horas 2",
+    "Canal 24 Horas Internacional"
   ],
   "a3": [
     "ANTENA 3 FULL HD",
@@ -21,8 +22,13 @@
     "AXN 2"
   ],
   "baby": [
+    "BABY TV FULL",
     "BABY TV FULL HD",
     "Baby TV"
+  ],
+  "MovistarPlus.squi": [
+    "DISNEY CH FULL HD",
+    "Disney Junior 2"
   ],
   "bemad": [
     "BE MAD FULL HD",

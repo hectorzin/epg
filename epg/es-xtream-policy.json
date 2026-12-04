@@ -3,6 +3,9 @@
     "CanalSur.es": "csurOrange",
     "24Horas.es@SD": "ch24hIntl"
   },
+  "denied_xtream_epg_resolve_ids": [
+    "ch24hIntl"
+  ],
   "denied_xtream_clone_ids": [
     "01tv.fr",
     "13tv.es",

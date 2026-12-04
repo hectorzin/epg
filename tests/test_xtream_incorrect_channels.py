@@ -34,16 +34,12 @@ class IncorrectXtreamChannelsTests(unittest.TestCase):
         )
         incorrect.add_informational_channels(root, entries, today=date(2026, 12, 2))
         channels = {node.get("id"): node for node in root.findall("channel")}
-        self.assertEqual(len(channels), 5)
+        self.assertEqual(len(channels), 3)
         self.assertEqual(channels["cpdep"].findtext("display-name"), "M+ Deportes")
         self.assertEqual(set(entries), {
             "cima.es.genre.sport",
             "cima.es.genre.documentaires",
-            "disneychannel.es",
-            "disneyjunior.es",
         })
-        self.assertEqual(entries["disneychannel.es"]["observed_content"], "Squirrel")
-        self.assertEqual(entries["disneyjunior.es"]["observed_content"], "Squirrel")
         for channel_id, entry in entries.items():
             self.assertIn(channel_id, channels)
             self.assertIn(channel_id, channels[channel_id].findtext("display-name"))
@@ -224,6 +220,55 @@ class IncorrectXtreamChannelsTests(unittest.TestCase):
                 programmes = collision_global.findall(f"programme[@channel='{channel_id}']")
                 self.assertEqual(len(programmes), 2)
                 self.assertFalse(any("Unrelated national schedule" in p.findtext("title") for p in programmes))
+
+    def test_disney_provider_ids_clone_squirrel_programming(self):
+        configured = json.loads((ROOT / "epg" / "xtream-aliases.json").read_text(encoding="utf-8"))
+        self.assertEqual(configured["disneychannel.es"], "MovistarPlus.squi")
+        self.assertEqual(configured["disneyjunior.es"], "MovistarPlus.squi")
+        self.assertNotIn("dev.yt.85059.es", configured)
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            source = base / "source.xml"
+            output = base / "output.xml"
+            clones = base / "clones.json"
+            clones.write_text(json.dumps({
+                "disneychannel.es": "MovistarPlus.squi",
+                "disneyjunior.es": "MovistarPlus.squi",
+            }), encoding="utf-8")
+            source.write_text(
+                "<?xml version='1.0'?><tv>"
+                "<channel id='MovistarPlus.squi'><display-name>Squirrel</display-name></channel>"
+                "<programme start='20261202090000 +0100' stop='20261202100000 +0100' "
+                "channel='MovistarPlus.squi'><title>Squirrel morning</title></programme>"
+                "</tv>",
+                encoding="utf-8",
+            )
+            result = __import__("subprocess").run(
+                [sys.executable, str(ROOT / "scripts" / "process-epg.py"),
+                 "--input", str(source), "--output", str(output),
+                 "--xtream-aliases", str(clones),
+                 "--min-channels", "0", "--min-programmes", "0"],
+                capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            root = ET.parse(output).getroot()
+            expected_ids = {
+                "MovistarPlus.squi",
+                "disneychannel.es",
+                "disneyjunior.es",
+            }
+            channels = {node.get("id") for node in root.findall("channel")}
+            self.assertTrue(expected_ids <= channels)
+            expected_programme = [("20261202090000 +0100", "20261202100000 +0100", "Squirrel morning")]
+            for channel_id in expected_ids:
+                actual = [
+                    (p.get("start"), p.get("stop"), p.findtext("title"))
+                    for p in root.findall(f"programme[@channel='{channel_id}']")
+                ]
+                self.assertEqual(actual, expected_programme)
+            self.assertNotIn("Disney Junior España", [
+                node.text for node in root.findall("channel/display-name")
+            ])
 
     def test_catalog_presence_is_reported_without_claiming_correction(self):
         entries = incorrect.load_incorrect_channels()

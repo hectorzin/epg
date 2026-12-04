@@ -695,6 +695,7 @@ class GermanAliasFileTests(unittest.TestCase):
         }
         for channel_id, title in curated.items():
             self.assertIn(title, aliases[channel_id])
+        self.assertIn("DE Baby TV", aliases["BabyTV.de@SD"])
         self.assertEqual(clones["weltderwunder.de"], "WeltderWunderTV.de@SD")
         self.assertEqual(clones["babytv.de"], "BabyTV.de@SD")
         self.assertEqual(clones["wdr.de"], "WDR.de@SD")

@@ -187,13 +187,23 @@ class EsXtreamPolicyTests(unittest.TestCase):
         guide = ROOT / "guides" / "guide-es.xml"
         if not guide.is_file():
             self.skipTest("guide-es.xml not present locally")
+        source_root = ET.parse(guide).getroot()
+        for channel_id in ("disneychannel.es", "disneyjunior.es"):
+            for channel in list(source_root.findall("channel")):
+                if channel.get("id") == channel_id:
+                    source_root.remove(channel)
+            for programme in list(source_root.findall("programme")):
+                if programme.get("channel") == channel_id:
+                    source_root.remove(programme)
+        source = ROOT / "temp" / "guide-es.policy-test-input.xml"
+        ET.ElementTree(source_root).write(source, encoding="utf-8", xml_declaration=True)
         out = ROOT / "temp" / "guide-es.after.xml"
         rc = subprocess.run(
             [
                 sys.executable,
                 str(SCRIPTS / "process-epg.py"),
                 "--input",
-                str(guide),
+                str(source),
                 "--output",
                 str(out),
             ],
