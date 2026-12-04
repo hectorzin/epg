@@ -7771,22 +7771,20 @@
   </programme>
   <programme start="20261205095900 +0000" stop="20261205102900 +0000" channel="AnixePlus.de@SD">
     <title lang="de">Getragen von Gnade mit Erich Engler - Verzehrendes Feuer 2/2</title>
-    <sub-title lang="de">Getragen von Gnade</sub-title>
-    <desc lang="de">In dieser religiösen Sendung dreht sich alles rund um das Thema "Getragen von Gnade".</desc>
-    <date>20180101</date>
+    <sub-title lang="de">Getragen von Gnade mit Erich Engler</sub-title>
+    <desc lang="de">Pastor Erich Engler bringt in seinen Predigten das Evangelium der Gnade auf den Punkt.</desc>
+    <date>20210101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Gesellschaft</category>
-    <category lang="de">Dokumentation</category>
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205102900 +0000" stop="20261205105800 +0000" channel="AnixePlus.de@SD">
     <title lang="de">Der Missionsdienst von David Hathaway - Ein Herz nach dem Herzen Gottes</title>
     <sub-title lang="de">Der Missionsdienst von David Hathaway</sub-title>
-    <desc lang="de">David Hathaway predigt seit über 70 Jahren das Evangelium in ganz Russland, Europa und Israel.</desc>
+    <desc lang="de">David Hathaway wurde mehrfach von Krebs geheilt, wie durch ein Wunder aus einem kommunistischen Gefängnis befreit und mehrfach durch Gottes Hand vor dem Tod gerettet. Seit 60 Jahren glaubt er an den Herrn und verbreitet sein Wort und seine Lehren.</desc>
     <date>20200101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Gesellschaft</category>
-    <country lang="de">US</country>
   </programme>
   <programme start="20261205105800 +0000" stop="20261205115900 +0000" channel="AnixePlus.de@SD">
     <title lang="de">Infomercial</title>
@@ -22669,11 +22667,11 @@
     <category lang="de">200-Serie</category>
     <category lang="de">Verschiedenes</category>
   </programme>
-  <programme start="20261204125800 +0000" stop="20261204131100 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204125800 +0000" stop="20261204131000 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
     <date>20180101</date>
   </programme>
-  <programme start="20261204131100 +0000" stop="20261204134200 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204131000 +0000" stop="20261204134100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Sudaki İzler: Masmavi S1 B2</title>
     <sub-title lang="de">Sudakİ İzler</sub-title>
     <desc lang="de">Deneyimli dalgiç Savas Karakas, suyun bizden gizlediklerinin izini derinliklerde bizler için sürüyor.</desc>
@@ -22682,10 +22680,10 @@
     <category lang="de">Dokumentation</category>
     <country lang="de">TR</country>
   </programme>
-  <programme start="20261204134200 +0000" stop="20261204135100 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204134100 +0000" stop="20261204135000 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261204135100 +0000" stop="20261204141900 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204135000 +0000" stop="20261204141900 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Orman Yolu S1 B11</title>
     <sub-title lang="de">Orman Yolu</sub-title>
     <desc lang="de">Türkiye'nin ormanlari, ve farkli özellikleri Orman Mühendisi Prof. Dr. Erdogan Atmis ile kesfediliyor.</desc>
@@ -22717,16 +22715,16 @@
   <programme start="20261204154400 +0000" stop="20261204155500 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261204155500 +0000" stop="20261204162100 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204155500 +0000" stop="20261204162200 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Yiğit'in Yolu S1 B1</title>
     <sub-title lang="de">YİĞİt'İn Yolu</sub-title>
     <desc lang="de">YİĞİT ALPMAN, DÜNYA'NIN VE TÜRKİYE'NİN ÇEŞİTLİ ŞEHİRLERİNDE FARKLI KÜLTÜRLERİN TECRÜBE EDİLECEĞİ VE DOSTLUKLARIN PEKİŞTİRİLECEĞİ BİR YOLCULUĞA ÇIKIYOR.</desc>
     <date>20220101</date>
   </programme>
-  <programme start="20261204162100 +0000" stop="20261204163500 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204162200 +0000" stop="20261204163500 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261204163500 +0000" stop="20261204170100 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204163500 +0000" stop="20261204170200 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Yolun Bittiği Yer S1 B6</title>
     <sub-title lang="de">Yolun Bittiği Yer</sub-title>
     <desc lang="de">"Yolun Bittiği Yer", her bölümde Umut Kurt'un arkadaşlarıyla bir araya gelerek bambaşka bir ekstrem spor deneyimine atıldığı, eğlenceli ve sürprizlerle dolu bir yolculuk sunuyor.</desc>
@@ -22734,7 +22732,7 @@
     <category lang="de">300-Sport</category>
     <category lang="de">Dokumentation</category>
   </programme>
-  <programme start="20261204170100 +0000" stop="20261204171100 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204170200 +0000" stop="20261204171100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
     <date>20210101</date>
   </programme>
@@ -22766,26 +22764,26 @@
     <category lang="de">200-Serie</category>
     <category lang="de">Verschiedenes</category>
   </programme>
-  <programme start="20261204190600 +0000" stop="20261204191500 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204190600 +0000" stop="20261204191600 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261204191500 +0000" stop="20261204194100 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204191600 +0000" stop="20261204194100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Mimarların Evleri:Avrupa S2 B8</title>
     <desc lang="de">Mimarlığın bir yaşam biçimi olduğunu ortaya koyan belgesel serisi ''Mimarların Evleri'' bu sezon, Avrupa'nın farklı şehirlerine uzanarak, çağdaş mimarların kendi yaşam alanlarını mercek altına alıyor.</desc>
   </programme>
   <programme start="20261204194100 +0000" stop="20261204195100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261204195100 +0000" stop="20261204201100 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204195100 +0000" stop="20261204201200 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Gece Müzeciliği S1 B4</title>
     <sub-title lang="de">Gece Müzeciliği</sub-title>
     <desc lang="de">Türkiye'nin toplumsal hafızasını oluşturan müzeler ve arkeolojik alanlar, "Gece Müzeciliği" ile ekrana geliyor.</desc>
     <date>20260101</date>
   </programme>
-  <programme start="20261204201100 +0000" stop="20261204202000 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204201200 +0000" stop="20261204202100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261204202000 +0000" stop="20261204204700 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204202100 +0000" stop="20261204204700 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Şehirli Köylüler S4 B2</title>
     <sub-title lang="de">Şehirli Köylüler</sub-title>
     <desc lang="de">Şehir hayatının karmaşasını geride bırakarak rotasını doğaya çevirenlerin ilham verici yolculuğu ve gerçek yaşam mücadeleleri ekrana geliyor.</desc>
@@ -22793,16 +22791,16 @@
     <category lang="de">200-Serie</category>
     <category lang="de">Verschiedenes</category>
   </programme>
-  <programme start="20261204204700 +0000" stop="20261204205500 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204204700 +0000" stop="20261204205600 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261204205500 +0000" stop="20261204213000 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204205600 +0000" stop="20261204213100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Kesişen Kültürler S3 B8</title>
     <sub-title lang="de">Kesİşen Kültürler</sub-title>
     <desc lang="de">Deedra Aynaz Özlen farklı coğrafyalarda rengarenk kültürleri keşfe devam ediyor. Bu sezonda, doğası, sanatı, yemeği ve neşeli insanlarıyla latin kültürünü ekranlara taşıyor.</desc>
     <date>20210101</date>
   </programme>
-  <programme start="20261204213000 +0000" stop="20261204214600 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261204213100 +0000" stop="20261204214600 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
   <programme start="20261204214600 +0000" stop="20261204221100 +0000" channel="BeINIZ.de@SD">
@@ -22859,16 +22857,16 @@
     <category lang="de">Dokumentation</category>
     <country lang="de">TR</country>
   </programme>
-  <programme start="20261205011400 +0000" stop="20261205012000 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205011400 +0000" stop="20261205012100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261205012000 +0000" stop="20261205015500 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205012100 +0000" stop="20261205015500 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Farklı Rotalar S1 B9</title>
   </programme>
-  <programme start="20261205015500 +0000" stop="20261205020000 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205015500 +0000" stop="20261205020100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261205020000 +0000" stop="20261205022500 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205020100 +0000" stop="20261205022500 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Bir Varmış Bir Yokmuş Anadolu</title>
     <sub-title lang="de">Bİr VarmiŞ Bİr YokmuŞ Anadolu</sub-title>
     <desc lang="de">FERMAN AKGÜL, ŞAHMARAN'IN İZİNDE MARDİN'E GİDİYOR. BÖLÜMÜN KAPANIŞI İSE BELÇİM BİLGİN'İN SESLENDİRMESİYLE MASALIN ANİMASYONLU BİR ŞEKİLDE ANLATIMIYLA GERÇEKLEŞİYOR.</desc>
@@ -22876,17 +22874,17 @@
     <category lang="de">200-Serie</category>
     <category lang="de">Verschiedenes</category>
   </programme>
-  <programme start="20261205022500 +0000" stop="20261205023000 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205022500 +0000" stop="20261205023100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261205023000 +0000" stop="20261205025800 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205023100 +0000" stop="20261205025800 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Hafıza Durakları S2 B4</title>
     <desc lang="de">Bu sezonda, Cumhuriyet ile kimliğine bürünmüş bizzat Mustafa Kemal Atatürk'ün eseri ve önderliğinde inşa edilen Ankara'nın bellek yapıları ekrana geliyor.</desc>
   </programme>
-  <programme start="20261205025800 +0000" stop="20261205030000 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205025800 +0000" stop="20261205030100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261205030000 +0000" stop="20261205032600 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205030100 +0000" stop="20261205032600 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Şehre Umut Verenler S1 B7</title>
     <sub-title lang="de">Şehre Umut Verenler</sub-title>
     <desc lang="de">Türkiye'nin dört bir yanından, yaşadıkları şehre değer katan insanların hikâyelerini anlatan ''Şehre Umut Verenler'' küçük adımların büyük değişimlere nasıl öncülük ettiğini gözler önüne seriyor.</desc>
@@ -22906,20 +22904,20 @@
     <category lang="de">Dokumentation</category>
     <country lang="de">TR</country>
   </programme>
-  <programme start="20261205040700 +0000" stop="20261205041500 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205040700 +0000" stop="20261205041600 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
     <date>20210101</date>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205044500 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205041600 +0000" stop="20261205044500 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Kesişen Kültürler S3 B2</title>
     <sub-title lang="de">Kesİşen Kültürler</sub-title>
     <desc lang="de">Farklı coğrafyalarda rengarenk kültürleri keşfe devam ediyor. Bu sezonda, doğası, sanatı, yemeği ve neşeli insanlarıyla latin kültürünü ekranlara taşıyor.</desc>
     <date>20210101</date>
   </programme>
-  <programme start="20261205044500 +0000" stop="20261205045000 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205044500 +0000" stop="20261205045100 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
-  <programme start="20261205045000 +0000" stop="20261205051700 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205045100 +0000" stop="20261205051800 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Okudukça Dünya S1 B2</title>
     <sub-title lang="de">Okudukça Dünya</sub-title>
     <desc lang="de">Sunuculuğunu Eylül Görmüş'ün üstlendiği seri, dünyanın farklı kentlerini, o şehirlerle özdeşleşmiş yazarların yaşamları ve eserleri üzerinden ele alıyor.</desc>
@@ -22927,7 +22925,7 @@
     <category lang="de">200-Serie</category>
     <category lang="de">Verschiedenes</category>
   </programme>
-  <programme start="20261205051700 +0000" stop="20261205052500 +0000" channel="BeINIZ.de@SD">
+  <programme start="20261205051800 +0000" stop="20261205052500 +0000" channel="BeINIZ.de@SD">
     <title lang="de">Az sonra...</title>
   </programme>
   <programme start="20261205052500 +0000" stop="20261205055000 +0000" channel="BeINIZ.de@SD">
@@ -43656,13 +43654,20 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">US</country>
   </programme>
-  <programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="CNNInternational.de@SD">
+  <programme start="20261204160000 +0000" stop="20261204163000 +0000" channel="CNNInternational.de@SD">
     <title lang="de">One World With Zain Asher</title>
     <desc lang="de">A fresh and inclusive take on the top stories from Africa, Europe and beyond, giving every continent an equal voice.</desc>
     <date>20230101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Nachrichten</category>
     <country lang="de">US</country>
+  </programme>
+  <programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="CNNInternational.de@SD">
+    <title lang="de">CNN Creators</title>
+    <desc lang="de">A team of digital-native storytellers navigate the stories that matter most, with a focus on tech, art, culture, sport, and social trends.</desc>
+    <date>20260101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
   </programme>
   <programme start="20261204170000 +0000" stop="20261204174500 +0000" channel="CNNInternational.de@SD">
     <title lang="de">One World With Zain Asher</title>
@@ -48080,7 +48085,7 @@
   </programme>
   <programme start="20261204040000 +0000" stop="20261204043000 +0000" channel="DasErste.de@Germany">
     <title lang="de">Kontraste</title>
-    <desc lang="de">Das Politmagazin informiert über politische Entwicklungen, Ereignisse und Verhältnisse in Deutschland. Mit Neugierde und sorgfältiger Recherche bezieht das Magazin Stellung, bringt Gegensätze auf den Punkt und deckt Hintergründe auf.</desc>
+    <desc lang="de">Die Themen sind "Immer jünger und hemmungsloser: Jugendgewalt und die Frage nach der Herkunft der Tatverdächtigen", "Die AfD und ihr Bundespräsidenten-Kandidat: Weltmeister der Verschwörungsideologen" und "Die Erzählung vom großen Austausch".</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Politik</category>
@@ -58972,7 +58977,7 @@
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="Eurosport2.de@SD">
+  <programme start="20261204163000 +0000" stop="20261204165900 +0000" channel="Eurosport2.de@SD">
     <title lang="de">FIS Skilanglauf Weltcup</title>
     <sub-title lang="de">Trondheim: 10km Frauen klassisch</sub-title>
     <desc lang="de">Aktuelle Skilanglauf Wettbewerbe, die durch den internationalen Skiverband FIS ausgerichtet werden.</desc>
@@ -58980,7 +58985,7 @@
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="Eurosport2.de@SD">
+  <programme start="20261204165900 +0000" stop="20261204172700 +0000" channel="Eurosport2.de@SD">
     <title lang="de">FIS Skilanglauf Weltcup</title>
     <sub-title lang="de">Trondheim: 10km Männer klassisch</sub-title>
     <desc lang="de">Aktuelle Skilanglauf Wettbewerbe, die durch den internationalen Skiverband FIS ausgerichtet werden.</desc>
@@ -58988,7 +58993,7 @@
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204173000 +0000" stop="20261204183000 +0000" channel="Eurosport2.de@SD">
+  <programme start="20261204172700 +0000" stop="20261204183000 +0000" channel="Eurosport2.de@SD">
     <title lang="de">IBU Biathlon Weltcup</title>
     <sub-title lang="de">Hochfilzen: Sprint Frauen</sub-title>
     <desc lang="de">Die Übertragung der aktuellen Wettkämpfe des IBU Biathlon Weltcups.</desc>
@@ -60828,7 +60833,6 @@
   </programme>
   <programme start="20261204010000 +0000" stop="20261204012500 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -60839,7 +60843,6 @@
   </programme>
   <programme start="20261204012500 +0000" stop="20261204015000 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -60850,7 +60853,6 @@
   </programme>
   <programme start="20261204015000 +0000" stop="20261204021500 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -60861,7 +60863,6 @@
   </programme>
   <programme start="20261204021500 +0000" stop="20261204024500 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -61357,7 +61358,6 @@
   </programme>
   <programme start="20261204190100 +0000" stop="20261204192600 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -61368,7 +61368,6 @@
   </programme>
   <programme start="20261204192600 +0000" stop="20261204195100 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -61379,7 +61378,6 @@
   </programme>
   <programme start="20261204195100 +0000" stop="20261204201600 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -61390,7 +61388,6 @@
   </programme>
   <programme start="20261204201600 +0000" stop="20261204204600 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -61508,7 +61505,6 @@
   </programme>
   <programme start="20261205010000 +0000" stop="20261205012500 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -61519,7 +61515,6 @@
   </programme>
   <programme start="20261205012500 +0000" stop="20261205015000 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -61530,7 +61525,6 @@
   </programme>
   <programme start="20261205015000 +0000" stop="20261205021500 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -61541,7 +61535,6 @@
   </programme>
   <programme start="20261205021500 +0000" stop="20261205024500 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -62037,7 +62030,6 @@
   </programme>
   <programme start="20261205190100 +0000" stop="20261205192600 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -62048,7 +62040,6 @@
   </programme>
   <programme start="20261205192600 +0000" stop="20261205195100 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -62059,7 +62050,6 @@
   </programme>
   <programme start="20261205195100 +0000" stop="20261205201600 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -62070,7 +62060,6 @@
   </programme>
   <programme start="20261205201600 +0000" stop="20261205204600 +0000" channel="FixFoxiTV.de@SD">
     <title lang="de">The Tribe</title>
-    <sub-title lang="de">The Tribe - Eine Welt ohne Erwachsene</sub-title>
     <desc lang="de">Ein Virus, das die Erwachsenen auslöscht, stürzt die Menschheit in eine Pandemie. Während die jugendlichen Überlebenden in dieser Welt ohne Erwachsenen klarkommen müssen und nach einem Gegenmittel suchen, entstehen verfeindete Gruppen.</desc>
     <date>19990101</date>
     <category lang="de">700-Kinder</category>
@@ -62936,11 +62925,8 @@
   </programme>
   <programme start="20261204193500 +0000" stop="20261204195500 +0000" channel="France2.de@SD">
     <title lang="de">20h30 le vendredi</title>
-    <desc lang="de">Pour rendre hommage à l'acteur Michel Blanc, Laurent Delahousse retrace son parcours.</desc>
+    <desc lang="de">Un regard décalé sur un sujet d'actualité, illustré par des reportages tournés sur le terrain.</desc>
     <date>20240101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Magazin</category>
-    <country lang="de">FR</country>
   </programme>
   <programme start="20261204195500 +0000" stop="20261204195700 +0000" channel="France2.de@SD">
     <title lang="de">Journal Météo climat</title>
@@ -97285,8 +97271,8 @@
     <episode-num system="onscreen">S01E06</episode-num>
   </programme>
   <programme start="20261205102100 +0000" stop="20261205111400 +0000" channel="N24Doku.de@SD">
-    <title lang="de">Lastwagen im Minutentakt - Das größte LKW-Werk der Welt</title>
-    <sub-title lang="de">Faszination LKW</sub-title>
+    <title lang="de">Faszination LKW - Einsatz in Polen</title>
+    <sub-title lang="de">Lastwagen im Minutentakt - Das größte LKW-Werk der Welt</sub-title>
     <desc lang="de">Mit über 11.000 Mitarbeitern ist das Mercedes-Benz-Werk in Wörth die größte Lkw-Fabrik der Welt. Jeden Tag laufen hier mehr als 400 voll fahrtüchtige Lastkraftwagen vom Band. Von Wörth am Rhein aus werden sie in die ganze Welt exportiert.</desc>
     <category lang="de">500-Information</category>
     <category lang="de">Dokumentation</category>
@@ -97310,7 +97296,7 @@
     <category lang="de">Dokumentation</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261205130800 +0000" stop="20261205140100 +0000" channel="N24Doku.de@SD">
+  <programme start="20261205130800 +0000" stop="20261205140000 +0000" channel="N24Doku.de@SD">
     <title lang="de">Traumzüge: Seven Stars</title>
     <sub-title lang="de">Seven Stars</sub-title>
     <desc lang="de">Die Sendung zeigt eine Reise an Bord einer der teuersten und begehrtesten Zugfahrten der Welt.</desc>
@@ -97322,7 +97308,7 @@
     <episode-num system="xmltv_ns">3.2.0/1</episode-num>
     <episode-num system="onscreen">S04E03</episode-num>
   </programme>
-  <programme start="20261205140100 +0000" stop="20261205145400 +0000" channel="N24Doku.de@SD">
+  <programme start="20261205140000 +0000" stop="20261205145300 +0000" channel="N24Doku.de@SD">
     <title lang="de">Traumzüge: Frecciarossa und Italo EVO</title>
     <sub-title lang="de">Frecciarossa und Italo EVO</sub-title>
     <desc lang="de">Die Dokumentation stellt zwei italienische Highspeed-Züge vor. Der staatliche Frecciarossa 1000 und der privat betriebene Italo EVO konkurrieren auf den gleichen Bahnhöfen und Strecken um Kunden. Sie zeichnen sich durch Technik und Eleganz aus.</desc>
@@ -97334,7 +97320,7 @@
     <episode-num system="xmltv_ns">2.5.0/1</episode-num>
     <episode-num system="onscreen">S03E06</episode-num>
   </programme>
-  <programme start="20261205145400 +0000" stop="20261205152000 +0000" channel="N24Doku.de@SD">
+  <programme start="20261205145300 +0000" stop="20261205152000 +0000" channel="N24Doku.de@SD">
     <title lang="de">Border Patrol Neuseeland: Ominöse Brettspiele</title>
     <sub-title lang="de">Ominöse Brettspiele</sub-title>
     <desc lang="de">Eine Frau aus Hongkong wird verdächtigt, da sie zur Besichtigung eines zerstörten Hauses anreist.</desc>
@@ -97394,7 +97380,7 @@
     <episode-num system="xmltv_ns">10.2.0/1</episode-num>
     <episode-num system="onscreen">S11E03</episode-num>
   </programme>
-  <programme start="20261205170100 +0000" stop="20261205173000 +0000" channel="N24Doku.de@SD">
+  <programme start="20261205170100 +0000" stop="20261205172900 +0000" channel="N24Doku.de@SD">
     <title lang="de">Border Patrol Neuseeland: Katzenjammer</title>
     <sub-title lang="de">Katzenjammer</sub-title>
     <desc lang="de">In dieser Folge entdecken die Beamten eine lebende Katze im Handgepäck einer Touristin. Außerdem wird ein unscheinbares Plüschtier als Drogenversteck entlarvt und die Einsatzkräfte müssen zwei Einheimische auf dem Wasser wieder zur Vernunft bringen.</desc>
@@ -97406,7 +97392,7 @@
     <episode-num system="xmltv_ns">10.3.0/1</episode-num>
     <episode-num system="onscreen">S11E04</episode-num>
   </programme>
-  <programme start="20261205173000 +0000" stop="20261205182300 +0000" channel="N24Doku.de@SD">
+  <programme start="20261205172900 +0000" stop="20261205182300 +0000" channel="N24Doku.de@SD">
     <title lang="de">Der Löschgigant - Hightech am Flughafen</title>
     <sub-title lang="de">Spezialfahrzeuge</sub-title>
     <desc lang="de">Am Flughafen Berlin-Brandenburg befindet sich eine der modernsten Feuerwachen Deutschlands. Ein wichtiges Arbeitsinstrument dabei ist ein spezielles Hightech-Löschfahrzeug - entwickelt im baden-württembergischen Giengen.</desc>
@@ -109890,6 +109876,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -110084,6 +110071,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -110437,6 +110425,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -110819,6 +110808,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -119150,11 +119140,16 @@
   </programme>
   <programme start="20261204050000 +0000" stop="20261204050300 +0000" channel="OK4.de@SD">
     <title lang="de">lokal gern sehen</title>
-    <desc lang="de">Was ist Steampunk? Wir berichten von der "Maker Faire" in der Sayner Hütte und der "Zeitreise im Lichterglanz" in Remagen und bringen somit buntes Licht ins Dunkel. Produzent: Timo Fledie, 56330 Kobern-Gondorf</desc>
+    <desc lang="de">Bewegte Bilder aus der Region.</desc>
+    <date>20260101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Unterhaltung</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204050300 +0000" stop="20261204060000 +0000" channel="OK4.de@SD">
     <title lang="de">Fait gaffe</title>
-    <desc lang="de">In Kooperation mit der Gleichstellungsbeauftragten Haßlochs,Verena Schmitt,hat das WWP-Theater ein Stück entwickelt,das sich einem Thema widmet,das oft verborgen bleibt: GEWALT AN FRAUEN. Dabei werden nicht nur offensichtliche Formen von Gewalt gezeigt, sondern auch deren Anfänge :subtil,schleichend,oft unsichbar für Außenstehende und manchmal sogar für die Betroffenen selbst Produzent: Verena Schmitt, 67454 Haßloch</desc>
+    <desc lang="de">Bean to bar-Franka Rössel, Gründerin und Inhaberin der Schokoladenmanufaktur Cahua in Koblenz berichtet über den Prozess der Schokoladenherstellung.</desc>
+    <date>20260101</date>
   </programme>
   <programme start="20261204060000 +0000" stop="20261204063900 +0000" channel="OK4.de@SD">
     <title lang="de">Welt im Krieg - Europa brennt Teil 2</title>
@@ -119162,19 +119157,39 @@
   </programme>
   <programme start="20261204063900 +0000" stop="20261204071000 +0000" channel="OK4.de@SD">
     <title lang="de">MADZ- Die Kochshow #40</title>
-    <desc lang="de">Jugendkochshow- heute: Walnuß-Sauerkirschen- Karotten- Kuchen Produzent: Marc De Zordo, 67346 Speyer</desc>
+    <sub-title lang="de">MADZ-die Kochshow</sub-title>
+    <desc lang="de">Marc Andre De Zordo zeigt in der Kochshow, wie verschiedene Gerichte gekocht werden.</desc>
+    <date>20220101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Unterhaltung</category>
+    <category lang="de">Kochen</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204071000 +0000" stop="20261204071900 +0000" channel="OK4.de@SD">
     <title lang="de">Short Stories Part 7</title>
-    <desc lang="de">Music Clip Produzent: Peter Uhlich, 56564 Neuwied</desc>
+    <sub-title lang="de">Short Stories</sub-title>
+    <desc lang="de">Kurze Kulturfilme, unabhängige Dokumentarfilme und lokale Videobeiträge stehen im Fokus.</desc>
+    <date>20260101</date>
+    <category lang="de">200-Serie</category>
+    <category lang="de">Drama</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204071900 +0000" stop="20261204075700 +0000" channel="OK4.de@SD">
     <title lang="de">GRENZENLOS Ausgabe 4/2026</title>
-    <desc lang="de">- Bald ein neuer TramTrain auf den Schienen der Saarbahn - Schulung am neuen grenzüberschreitenden TramTrain - Linie 30: Eine Busverbindung zwischen Frankreich und Deutschland - Grenzüberschreitende Busse: Linien, die den Alltag verbinden - Qualität, Tarife, Fahrgastzahlen: Die Saarbahn aus Sicht der Gäste - Entdeckenswertes: Echtes traditionelles Schuhhandwerk Produzent: Peter Münch, 76846 Hauenstein</desc>
+    <desc lang="de">In dieser Sendung geht es unter anderem um die "Bibliotheka Bipontina" in Zweibrücken im Rheinland und eine Deutsch-französische Ausbildung zum Mediengestalter Bild und Ton. Außerdem wird von einem Workspace auf dem Wasser berichtet.</desc>
+    <date>20200101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204075700 +0000" stop="20261204080000 +0000" channel="OK4.de@SD">
     <title lang="de">lokal gern sehen</title>
-    <desc lang="de">. Graffiti-Wand für das Hospiz Koblenz . Gebietstausch zwischen Koblenz und Winningen Produzent: Timo Fledie, 56330 Kobern-Gondorf</desc>
+    <desc lang="de">Bewegte Bilder aus der Region.</desc>
+    <date>20260101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Unterhaltung</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204084300 +0000" channel="OK4.de@SD">
     <title lang="de">Expedition - Antarktis</title>
@@ -119561,11 +119576,16 @@
   </programme>
   <programme start="20261204230000 +0000" stop="20261204230300 +0000" channel="OK4.de@SD">
     <title lang="de">lokal gern sehen</title>
-    <desc lang="de">Was ist Steampunk? Wir berichten von der "Maker Faire" in der Sayner Hütte und der "Zeitreise im Lichterglanz" in Remagen und bringen somit buntes Licht ins Dunkel. Produzent: Timo Fledie, 56330 Kobern-Gondorf</desc>
+    <desc lang="de">Bewegte Bilder aus der Region.</desc>
+    <date>20260101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Unterhaltung</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204230300 +0000" stop="20261205000000 +0000" channel="OK4.de@SD">
     <title lang="de">Fait gaffe</title>
-    <desc lang="de">In Kooperation mit der Gleichstellungsbeauftragten Haßlochs,Verena Schmitt,hat das WWP-Theater ein Stück entwickelt,das sich einem Thema widmet,das oft verborgen bleibt: GEWALT AN FRAUEN. Dabei werden nicht nur offensichtliche Formen von Gewalt gezeigt, sondern auch deren Anfänge :subtil,schleichend,oft unsichbar für Außenstehende und manchmal sogar für die Betroffenen selbst Produzent: Verena Schmitt, 67454 Haßloch</desc>
+    <desc lang="de">Bean to bar-Franka Rössel, Gründerin und Inhaberin der Schokoladenmanufaktur Cahua in Koblenz berichtet über den Prozess der Schokoladenherstellung.</desc>
+    <date>20260101</date>
   </programme>
   <programme start="20261205000000 +0000" stop="20261205003900 +0000" channel="OK4.de@SD">
     <title lang="de">Welt im Krieg - Europa brennt Teil 2</title>
@@ -119573,19 +119593,39 @@
   </programme>
   <programme start="20261205003900 +0000" stop="20261205011000 +0000" channel="OK4.de@SD">
     <title lang="de">MADZ- Die Kochshow #40</title>
-    <desc lang="de">Jugendkochshow- heute: Walnuß-Sauerkirschen- Karotten- Kuchen Produzent: Marc De Zordo, 67346 Speyer</desc>
+    <sub-title lang="de">MADZ-die Kochshow</sub-title>
+    <desc lang="de">Marc Andre De Zordo zeigt in der Kochshow, wie verschiedene Gerichte gekocht werden.</desc>
+    <date>20220101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Unterhaltung</category>
+    <category lang="de">Kochen</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205011000 +0000" stop="20261205011900 +0000" channel="OK4.de@SD">
     <title lang="de">Short Stories Part 7</title>
-    <desc lang="de">Music Clip Produzent: Peter Uhlich, 56564 Neuwied</desc>
+    <sub-title lang="de">Short Stories</sub-title>
+    <desc lang="de">Kurze Kulturfilme, unabhängige Dokumentarfilme und lokale Videobeiträge stehen im Fokus.</desc>
+    <date>20260101</date>
+    <category lang="de">200-Serie</category>
+    <category lang="de">Drama</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205011900 +0000" stop="20261205015700 +0000" channel="OK4.de@SD">
     <title lang="de">GRENZENLOS Ausgabe 4/2026</title>
-    <desc lang="de">- Bald ein neuer TramTrain auf den Schienen der Saarbahn - Schulung am neuen grenzüberschreitenden TramTrain - Linie 30: Eine Busverbindung zwischen Frankreich und Deutschland - Grenzüberschreitende Busse: Linien, die den Alltag verbinden - Qualität, Tarife, Fahrgastzahlen: Die Saarbahn aus Sicht der Gäste - Entdeckenswertes: Echtes traditionelles Schuhhandwerk Produzent: Peter Münch, 76846 Hauenstein</desc>
+    <desc lang="de">In dieser Sendung geht es unter anderem um die "Bibliotheka Bipontina" in Zweibrücken im Rheinland und eine Deutsch-französische Ausbildung zum Mediengestalter Bild und Ton. Außerdem wird von einem Workspace auf dem Wasser berichtet.</desc>
+    <date>20200101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205015700 +0000" stop="20261205020000 +0000" channel="OK4.de@SD">
     <title lang="de">lokal gern sehen</title>
-    <desc lang="de">. Graffiti-Wand für das Hospiz Koblenz . Gebietstausch zwischen Koblenz und Winningen Produzent: Timo Fledie, 56330 Kobern-Gondorf</desc>
+    <desc lang="de">Bewegte Bilder aus der Region.</desc>
+    <date>20260101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Unterhaltung</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205020000 +0000" stop="20261205024300 +0000" channel="OK4.de@SD">
     <title lang="de">Expedition - Antarktis</title>
@@ -119918,7 +119958,12 @@
   </programme>
   <programme start="20261205151000 +0000" stop="20261205154000 +0000" channel="OK4.de@SD">
     <title lang="de">"Einfach machen!" - Jennifer trifft ...</title>
-    <desc lang="de">Die Initiative "Omas gegen Rechts" hat Gruppen im gesamten Bundesgebiet. Jennifer de Luca spricht mit der Gruppe aus Koblenz über ihre Arbeit und ihre Ziele. Produzent: Jennifer Wieczorek, 56072 Koblenz</desc>
+    <desc lang="de">In der Sendung wird der Vorsitzende des Vereins Freunde der Bundesgartenschau Koblenz e.V. befragt.</desc>
+    <date>20240101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Gesellschaft</category>
+    <category lang="de">Reportage</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205154000 +0000" stop="20261205161000 +0000" channel="OK4.de@SD">
     <title lang="de">objektiv</title>
@@ -119974,11 +120019,16 @@
   </programme>
   <programme start="20261205170000 +0000" stop="20261205170300 +0000" channel="OK4.de@SD">
     <title lang="de">lokal gern sehen</title>
-    <desc lang="de">Was ist Steampunk? Wir berichten von der "Maker Faire" in der Sayner Hütte und der "Zeitreise im Lichterglanz" in Remagen und bringen somit buntes Licht ins Dunkel. Produzent: Timo Fledie, 56330 Kobern-Gondorf</desc>
+    <desc lang="de">Bewegte Bilder aus der Region.</desc>
+    <date>20260101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Unterhaltung</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205170300 +0000" stop="20261205180000 +0000" channel="OK4.de@SD">
     <title lang="de">Fait gaffe</title>
-    <desc lang="de">In Kooperation mit der Gleichstellungsbeauftragten Haßlochs,Verena Schmitt,hat das WWP-Theater ein Stück entwickelt,das sich einem Thema widmet,das oft verborgen bleibt: GEWALT AN FRAUEN. Dabei werden nicht nur offensichtliche Formen von Gewalt gezeigt, sondern auch deren Anfänge :subtil,schleichend,oft unsichbar für Außenstehende und manchmal sogar für die Betroffenen selbst Produzent: Verena Schmitt, 67454 Haßloch</desc>
+    <desc lang="de">Bean to bar-Franka Rössel, Gründerin und Inhaberin der Schokoladenmanufaktur Cahua in Koblenz berichtet über den Prozess der Schokoladenherstellung.</desc>
+    <date>20260101</date>
   </programme>
   <programme start="20261205180000 +0000" stop="20261205183900 +0000" channel="OK4.de@SD">
     <title lang="de">Welt im Krieg - Europa brennt Teil 2</title>
@@ -119986,19 +120036,39 @@
   </programme>
   <programme start="20261205183900 +0000" stop="20261205191000 +0000" channel="OK4.de@SD">
     <title lang="de">MADZ- Die Kochshow #40</title>
-    <desc lang="de">Jugendkochshow- heute: Walnuß-Sauerkirschen- Karotten- Kuchen Produzent: Marc De Zordo, 67346 Speyer</desc>
+    <sub-title lang="de">MADZ-die Kochshow</sub-title>
+    <desc lang="de">Marc Andre De Zordo zeigt in der Kochshow, wie verschiedene Gerichte gekocht werden.</desc>
+    <date>20220101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Unterhaltung</category>
+    <category lang="de">Kochen</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205191000 +0000" stop="20261205191900 +0000" channel="OK4.de@SD">
     <title lang="de">Short Stories Part 7</title>
-    <desc lang="de">Music Clip Produzent: Peter Uhlich, 56564 Neuwied</desc>
+    <sub-title lang="de">Short Stories</sub-title>
+    <desc lang="de">Kurze Kulturfilme, unabhängige Dokumentarfilme und lokale Videobeiträge stehen im Fokus.</desc>
+    <date>20260101</date>
+    <category lang="de">200-Serie</category>
+    <category lang="de">Drama</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205191900 +0000" stop="20261205195700 +0000" channel="OK4.de@SD">
     <title lang="de">GRENZENLOS Ausgabe 4/2026</title>
-    <desc lang="de">- Bald ein neuer TramTrain auf den Schienen der Saarbahn - Schulung am neuen grenzüberschreitenden TramTrain - Linie 30: Eine Busverbindung zwischen Frankreich und Deutschland - Grenzüberschreitende Busse: Linien, die den Alltag verbinden - Qualität, Tarife, Fahrgastzahlen: Die Saarbahn aus Sicht der Gäste - Entdeckenswertes: Echtes traditionelles Schuhhandwerk Produzent: Peter Münch, 76846 Hauenstein</desc>
+    <desc lang="de">In dieser Sendung geht es unter anderem um die "Bibliotheka Bipontina" in Zweibrücken im Rheinland und eine Deutsch-französische Ausbildung zum Mediengestalter Bild und Ton. Außerdem wird von einem Workspace auf dem Wasser berichtet.</desc>
+    <date>20200101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205195700 +0000" stop="20261205200000 +0000" channel="OK4.de@SD">
     <title lang="de">lokal gern sehen</title>
-    <desc lang="de">. Graffiti-Wand für das Hospiz Koblenz . Gebietstausch zwischen Koblenz und Winningen Produzent: Timo Fledie, 56330 Kobern-Gondorf</desc>
+    <desc lang="de">Bewegte Bilder aus der Region.</desc>
+    <date>20260101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Unterhaltung</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205200000 +0000" stop="20261205204300 +0000" channel="OK4.de@SD">
     <title lang="de">Expedition - Antarktis</title>
@@ -120191,9 +120261,22 @@
     <title lang="de">SilverTipps! (Folge 11)</title>
     <desc lang="de">In dieser Folge erfahren Sie alles rund um: - Das Smartphone als Alleskönner - Den Notruf mit dem Smartphone wählen - Das Smartphone weitergeben oder verkaufen</desc>
   </programme>
-  <programme start="20261204115000 +0000" stop="20261204183000 +0000" channel="OK54.de@SD">
+  <programme start="20261204115000 +0000" stop="20261204120000 +0000" channel="OK54.de@SD">
     <title lang="de">Charlys Autos</title>
     <desc lang="de">Motorjournalist Jürgen C. Braun testet regelmäßig neue und aktuelle Fahrzeuge aller Klassen. Heute im Test: Der vollelektrische "GVM Ora 03", ehemals "Ora Funky Cat". Was das chinesische "Katzentier" kann zeigt Charly in dieser Folge von Charlys Autos.</desc>
+  </programme>
+  <programme start="20261204120000 +0000" stop="20261204123400 +0000" channel="OK54.de@SD">
+    <title lang="de">Kleinstadtheld*innen</title>
+  </programme>
+  <programme start="20261204123400 +0000" stop="20261204131300 +0000" channel="OK54.de@SD">
+    <title lang="de">Kleinstadtheld*innen</title>
+  </programme>
+  <programme start="20261204131300 +0000" stop="20261204134700 +0000" channel="OK54.de@SD">
+    <title lang="de">Kleinstadtheld*innen</title>
+  </programme>
+  <programme start="20261204134700 +0000" stop="20261204183000 +0000" channel="OK54.de@SD">
+    <title lang="de">sportRadar</title>
+    <desc lang="de">Schnelligkeit, Präzision und Taktik - beim Fechten kommt es auf jede Berwegung an! Doch was macht diesen Sport eigentlich aus? Wie sieht das Training aus und was braucht es eigentlich um erfolgreich zu sein? Die Fechten-Abteilung des PST Trier hat uns mal in ihr Training reinschnuppern lassen und uns einige Fragen beantwortet.</desc>
   </programme>
   <programme start="20261204183000 +0000" stop="20261205120000 +0000" channel="OK54.de@SD">
     <title lang="de">Programmfenster Bitburg/Wittlich</title>
@@ -122597,7 +122680,7 @@
   <programme start="20261204191500 +0000" stop="20261204200000 +0000" channel="One.de@SD">
     <title lang="de">extra 3</title>
     <sub-title lang="de">BSW und AfD - Liebesgrüße aus Magdeburg</sub-title>
-    <desc lang="de">Ironische Beiträge und Reportagen beleuchten die Skurrilitäten der politischen Woche. Aber auch andere gesellschaftlich relevante und aktuelle Themen werden auf ihr Humorpotenzial hin überprüft und gegebenenfalls gewürdigt.</desc>
+    <desc lang="de">Die Themen lauten "Nähern sich BSW und AfD an?", "Zivilschutz: Bunker nicht funktionsfähig", "Impfskepsis: Masern auf dem Vormarsch", und "Deutsche Bahn: Fahrplan oder Horoskop? - Christian Ehring zeigt den Irrsinn der Woche".</desc>
     <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Comedy</category>
@@ -166718,7 +166801,7 @@
   <programme start="20261205100000 +0000" stop="20261205101500 +0000" channel="SkySportGolf.de@SD">
     <title lang="de">Golf: Tee Time Stories (7)</title>
     <sub-title lang="de">Episode 7</sub-title>
-    <desc lang="de">Bernd Wiesberger gewinnt 2026 mit 40 nach langer Durststrecke wieder auf der Tour. Das Erfolgsrezept des Golfstars? Ein neuer Zugang zu seiner Ernährung und seiner Gesundheit.</desc>
+    <desc lang="de">Nach einer langen Durststrecke gewinnt Golfstar Bernd Wiesberger 2026 mit 40 Jahren endlich wieder auf der Tour. Das Erfolgsrezept des Österreichers liegt dabei vor allem in einem ganz neuen Zugang zu seiner Ernährung und seiner Gesundheit.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -166749,7 +166832,7 @@
   <programme start="20261205203000 +0000" stop="20261205204500 +0000" channel="SkySportGolf.de@SD">
     <title lang="de">Golf: Tee Time Stories (7)</title>
     <sub-title lang="de">Episode 7</sub-title>
-    <desc lang="de">Bernd Wiesberger gewinnt 2026 mit 40 nach langer Durststrecke wieder auf der Tour. Das Erfolgsrezept des Golfstars? Ein neuer Zugang zu seiner Ernährung und seiner Gesundheit.</desc>
+    <desc lang="de">Nach einer langen Durststrecke gewinnt Golfstar Bernd Wiesberger 2026 mit 40 Jahren endlich wieder auf der Tour. Das Erfolgsrezept des Österreichers liegt dabei vor allem in einem ganz neuen Zugang zu seiner Ernährung und seiner Gesundheit.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -184242,7 +184325,7 @@
   <programme start="20261205131500 +0000" stop="20261205133000 +0000" channel="TOGGOplus.de@SD">
     <title lang="de">TOGGO Touchdown</title>
     <sub-title lang="de">Folge 15</sub-title>
-    <desc lang="de">Die NFL hat bei RTL ein neues Zuhause gefunden und speziell für die Kinder-Zielgruppe kommt die beste American Football Liga der Welt nun auch zu TOGGO.</desc>
+    <desc lang="de">Die NFL-Kleidungsregeln sorgen für kuriose Strafen, während Rhamondre Stevenson von den New England Patriots für seine vier Touchdowns in einem Spiel mit der TOGGO Touchdown-Kette ausgezeichnet wird.</desc>
     <date>20230101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Magazin</category>
@@ -197917,7 +198000,6 @@
   </programme>
   <programme start="20261204003000 +0000" stop="20261204010000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -197936,7 +198018,6 @@
   </programme>
   <programme start="20261204030500 +0000" stop="20261204034000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -197954,7 +198035,6 @@
   </programme>
   <programme start="20261204044500 +0000" stop="20261204050000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -197963,7 +198043,7 @@
     <country lang="de">IN</country>
   </programme>
   <programme start="20261204050000 +0000" stop="20261204073500 +0000" channel="VolksmusikTV.de@SD">
-    <title lang="de">Musikantenstadl - Basel</title>
+    <title lang="de">Musikantenstadl</title>
     <sub-title lang="de">Basel</sub-title>
     <desc lang="de">Dieses Mal wird die Sendung des Musikantenstadls aus der Stadt Basel übertragen.</desc>
     <date>20240101</date>
@@ -197973,7 +198053,6 @@
   </programme>
   <programme start="20261204073500 +0000" stop="20261204125000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -197993,7 +198072,6 @@
   </programme>
   <programme start="20261204140500 +0000" stop="20261204160500 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198013,7 +198091,6 @@
   </programme>
   <programme start="20261204173000 +0000" stop="20261204191500 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198031,7 +198108,6 @@
   </programme>
   <programme start="20261204210500 +0000" stop="20261204214000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198041,7 +198117,12 @@
   </programme>
   <programme start="20261204214000 +0000" stop="20261204222000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Schlager Gold - Ronny</title>
-    <desc lang="de">Schlager Gold widmet heute die nächsten musikalischen Minuten dem Künstler Ronny. Wie kein anderer, hat er die deutsche Schlagerlandschaft geprägt. Mit seiner Musik hat er sich in die Herzen viele Schlager Fans gesungen. Heute würdigt Ingo Blenn, der Moderator dieser Sendung, diesem Künstler diese besondere Sendung. Seien Sie dabei.</desc>
+    <desc lang="de">Diese Sendung präsentiert die größten Hits der einmaligen Schlagerlegende Ronny.</desc>
+    <date>20200101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Musik</category>
+    <category lang="de">Unterhaltung</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204222000 +0000" stop="20261204225500 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Schlager Gold - Freddy Quinn</title>
@@ -198065,7 +198146,6 @@
   </programme>
   <programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198084,7 +198164,6 @@
   </programme>
   <programme start="20261205030000 +0000" stop="20261205033500 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198103,7 +198182,6 @@
   </programme>
   <programme start="20261205044500 +0000" stop="20261205050000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198122,7 +198200,6 @@
   </programme>
   <programme start="20261205073500 +0000" stop="20261205125000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198142,7 +198219,6 @@
   </programme>
   <programme start="20261205140500 +0000" stop="20261205160500 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198160,7 +198236,6 @@
   </programme>
   <programme start="20261205173000 +0000" stop="20261205191500 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198175,7 +198250,6 @@
   </programme>
   <programme start="20261205210500 +0000" stop="20261205214500 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Teleshopping</title>
-    <sub-title lang="de">Teleshopping Schweiz</sub-title>
     <desc lang="de">Neueste Produkte werden im Fernsehen für ein bequemes Einkaufserlebnis präsentiert. Von praktischen Haushaltshelfern und weichen Badetüchern bis hin zu vielseitigen Sportgeräten bietet das abwechslungsreiche Sortiment zahlreiche Angebote.</desc>
     <date>20020101</date>
     <category lang="de">500-Information</category>
@@ -198185,11 +198259,23 @@
   </programme>
   <programme start="20261205214500 +0000" stop="20261205222000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Schlager Gold - Daniela Alfinito</title>
-    <desc lang="de">Seit vielen Jahren stürmt sie die Hitparaden mit ihren Hits. Deshalb ist es uns eine besondere Ehre in der Musikreihe „Schlager Gold“ die Künstlerin Daniela Alfinito, auf ganz besondere Weise, zu Ehren. Ingo Blenn berichtet über die großen Erfolge, die Lebensetappen und besonderen Hintergrund-Informationen zur Künstlerin Daniela Alfinito. Die ganz großen Hits werden per Video gespielt. Freuen Sie sich auf diese besondere Sendung. Ein Hit-Feuerwerk ist garantiert!</desc>
+    <sub-title lang="de">Schlager Gold: Daniela Alfinito</sub-title>
+    <desc lang="de">Diese Sendung zeigt die besten Lieder der deutschen Schlagersängerin Daniela Alfinito.</desc>
+    <date>20200101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Musik</category>
+    <category lang="de">Unterhaltung</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205222000 +0000" stop="20261205225500 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Schlager Gold - Fantasy</title>
-    <desc lang="de">Zurecht trägt diese Sendereihe diesen Namen, denn hier werden nur Künstler geehrt, die es verdient haben und die seit Jahrzehnten Musikerfolge feiern. In dieser Ausgabe widmen wir uns den großen Hits der Band Fantasy. Freuen Sie sich auf eine Hitparade der größten Erfolge und schönsten Hits! Natürlich dürfen auch echte Ohrwürmer nicht fehlen. Martin und Freddy sowie unser Moderator Ingo Blenn machen diese Sendung zu einem einzigartigen Erlebnis. Schalten Sie unbedingt ein.</desc>
+    <sub-title lang="de">Schlager Gold</sub-title>
+    <desc lang="de">Diese Musiksendung zeigt das Beste des romantischen Schlagersängers Henk van Dam.</desc>
+    <date>20210101</date>
+    <category lang="de">Musik</category>
+    <category lang="de">Unterhaltung</category>
+    <category lang="de">600-Musik</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205225500 +0000" stop="20261206003000 +0000" channel="VolksmusikTV.de@SD">
     <title lang="de">Unvergessene Legenden - Heintje</title>
@@ -222410,7 +222496,7 @@
   <programme start="20261204213000 +0000" stop="20261204220000 +0000" channel="TestkanalL02.de@SD">
     <title lang="de">heute show</title>
     <sub-title lang="de">Folge 562</sub-title>
-    <desc lang="de">Bissig, ironisch, respektlos und albern nimmt die Satireshow die Themen der Woche aufs Korn. Dabei werden nicht nur die Nachrichten aus Politik und Kultur veralbert, auch die Interviews und Reportagen sorgen für Panik bei Politikern.</desc>
+    <desc lang="de">Die Show befasst sich mit der Rentenpolitik, der SPD, dem BSW-Bundesparteitag und dem Verkehrsetat.</desc>
     <date>20260101</date>
     <category lang="de">Comedy</category>
     <icon src="http://ngiss.t-online.de/cm1s/media/gracenote/3/4/p34600922_e_h9_aa_2026-11-27T20_44_59.jpg" />
@@ -223903,7 +223989,7 @@
   <programme start="20261204213000 +0000" stop="20261204220000 +0000" channel="TestkanalL07.de@SD">
     <title lang="de">heute show</title>
     <sub-title lang="de">Folge 562</sub-title>
-    <desc lang="de">Bissig, ironisch, respektlos und albern nimmt die Satireshow die Themen der Woche aufs Korn. Dabei werden nicht nur die Nachrichten aus Politik und Kultur veralbert, auch die Interviews und Reportagen sorgen für Panik bei Politikern.</desc>
+    <desc lang="de">Die Show befasst sich mit der Rentenpolitik, der SPD, dem BSW-Bundesparteitag und dem Verkehrsetat.</desc>
     <date>20260101</date>
     <category lang="de">Comedy</category>
     <icon src="http://ngiss.t-online.de/cm1s/media/gracenote/3/4/p34600922_e_h9_aa_2026-11-27T20_44_59.jpg" />
@@ -232253,22 +232339,20 @@
   </programme>
   <programme start="20261205095900 +0000" stop="20261205102900 +0000" channel="anixe.de">
     <title lang="de">Getragen von Gnade mit Erich Engler - Verzehrendes Feuer 2/2</title>
-    <sub-title lang="de">Getragen von Gnade</sub-title>
-    <desc lang="de">In dieser religiösen Sendung dreht sich alles rund um das Thema "Getragen von Gnade".</desc>
-    <date>20180101</date>
+    <sub-title lang="de">Getragen von Gnade mit Erich Engler</sub-title>
+    <desc lang="de">Pastor Erich Engler bringt in seinen Predigten das Evangelium der Gnade auf den Punkt.</desc>
+    <date>20210101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Gesellschaft</category>
-    <category lang="de">Dokumentation</category>
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205102900 +0000" stop="20261205105800 +0000" channel="anixe.de">
     <title lang="de">Der Missionsdienst von David Hathaway - Ein Herz nach dem Herzen Gottes</title>
     <sub-title lang="de">Der Missionsdienst von David Hathaway</sub-title>
-    <desc lang="de">David Hathaway predigt seit über 70 Jahren das Evangelium in ganz Russland, Europa und Israel.</desc>
+    <desc lang="de">David Hathaway wurde mehrfach von Krebs geheilt, wie durch ein Wunder aus einem kommunistischen Gefängnis befreit und mehrfach durch Gottes Hand vor dem Tod gerettet. Seit 60 Jahren glaubt er an den Herrn und verbreitet sein Wort und seine Lehren.</desc>
     <date>20200101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Gesellschaft</category>
-    <country lang="de">US</country>
   </programme>
   <programme start="20261205105800 +0000" stop="20261205115900 +0000" channel="anixe.de">
     <title lang="de">Infomercial</title>
@@ -232524,7 +232608,7 @@
   </programme>
   <programme start="20261204040000 +0000" stop="20261204043000 +0000" channel="ard.de">
     <title lang="de">Kontraste</title>
-    <desc lang="de">Das Politmagazin informiert über politische Entwicklungen, Ereignisse und Verhältnisse in Deutschland. Mit Neugierde und sorgfältiger Recherche bezieht das Magazin Stellung, bringt Gegensätze auf den Punkt und deckt Hintergründe auf.</desc>
+    <desc lang="de">Die Themen sind "Immer jünger und hemmungsloser: Jugendgewalt und die Frage nach der Herkunft der Tatverdächtigen", "Die AfD und ihr Bundespräsidenten-Kandidat: Weltmeister der Verschwörungsideologen" und "Die Erzählung vom großen Austausch".</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Politik</category>
@@ -254866,7 +254950,7 @@
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="eurosport2.de">
+  <programme start="20261204163000 +0000" stop="20261204165900 +0000" channel="eurosport2.de">
     <title lang="de">FIS Skilanglauf Weltcup</title>
     <sub-title lang="de">Trondheim: 10km Frauen klassisch</sub-title>
     <desc lang="de">Aktuelle Skilanglauf Wettbewerbe, die durch den internationalen Skiverband FIS ausgerichtet werden.</desc>
@@ -254874,7 +254958,7 @@
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="eurosport2.de">
+  <programme start="20261204165900 +0000" stop="20261204172700 +0000" channel="eurosport2.de">
     <title lang="de">FIS Skilanglauf Weltcup</title>
     <sub-title lang="de">Trondheim: 10km Männer klassisch</sub-title>
     <desc lang="de">Aktuelle Skilanglauf Wettbewerbe, die durch den internationalen Skiverband FIS ausgerichtet werden.</desc>
@@ -254882,7 +254966,7 @@
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204173000 +0000" stop="20261204183000 +0000" channel="eurosport2.de">
+  <programme start="20261204172700 +0000" stop="20261204183000 +0000" channel="eurosport2.de">
     <title lang="de">IBU Biathlon Weltcup</title>
     <sub-title lang="de">Hochfilzen: Sprint Frauen</sub-title>
     <desc lang="de">Die Übertragung der aktuellen Wettkämpfe des IBU Biathlon Weltcups.</desc>
@@ -270332,7 +270416,7 @@
   <programme start="20261204191500 +0000" stop="20261204200000 +0000" channel="one.de">
     <title lang="de">extra 3</title>
     <sub-title lang="de">BSW und AfD - Liebesgrüße aus Magdeburg</sub-title>
-    <desc lang="de">Ironische Beiträge und Reportagen beleuchten die Skurrilitäten der politischen Woche. Aber auch andere gesellschaftlich relevante und aktuelle Themen werden auf ihr Humorpotenzial hin überprüft und gegebenenfalls gewürdigt.</desc>
+    <desc lang="de">Die Themen lauten "Nähern sich BSW und AfD an?", "Zivilschutz: Bunker nicht funktionsfähig", "Impfskepsis: Masern auf dem Vormarsch", und "Deutsche Bahn: Fahrplan oder Horoskop? - Christian Ehring zeigt den Irrsinn der Woche".</desc>
     <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Comedy</category>
@@ -293225,7 +293309,7 @@
   <programme start="20261205131500 +0000" stop="20261205133000 +0000" channel="toggoplus.de">
     <title lang="de">TOGGO Touchdown</title>
     <sub-title lang="de">Folge 15</sub-title>
-    <desc lang="de">Die NFL hat bei RTL ein neues Zuhause gefunden und speziell für die Kinder-Zielgruppe kommt die beste American Football Liga der Welt nun auch zu TOGGO.</desc>
+    <desc lang="de">Die NFL-Kleidungsregeln sorgen für kuriose Strafen, während Rhamondre Stevenson von den New England Patriots für seine vier Touchdowns in einem Spiel mit der TOGGO Touchdown-Kette ausgezeichnet wird.</desc>
     <date>20230101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Magazin</category>
