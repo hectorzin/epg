@@ -8238,13 +8238,17 @@
   </programme>
   <programme start="20261204094900 +0000" stop="20261204095600 +0000" channel="Canale5.it@SD">
     <title lang="it">Tg5 ore 10</title>
+    <sub-title lang="it">Edizione LIS delle ore 11.00 del 4 dicembre</sub-title>
+    <desc lang="it">Appuntamento con le notizie più importanti, nazionali ed internazionali, a cura della redazione giornalistica di Canale 5.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314202401024201/media/10/10/50b3e0a9-5941-442d-a213-179c7ad1e9ad/ac3ed0ce-2f58-4bcb-b792-5060b4a89659.jpg</image>
   </programme>
   <programme start="20261204095600 +0000" stop="20261204115800 +0000" channel="Canale5.it@SD">
     <title lang="it">Forum</title>
     <sub-title lang="it">Forum '26 -'27, 65</sub-title>
     <desc lang="it">Il processo tv che affronta vicende comuni e quotidiane con uno sguardo sempre attento ai temi più attuali. Conduce Barbara Palombelli.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314514501006501/media/6/6/7e51667e-ca67-4d6c-9491-b41b31ad9e77/f9be1133-0c90-46ca-a5a8-c35acb0185e4.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314514501006501/media/2/2/61f65d30-59f3-4b9e-8f98-b2f2a0806050/164b276e-6197-434a-bc6c-8420c2b1bc5b.jpg</image>
   </programme>
   <programme start="20261204115800 +0000" stop="20261204124300 +0000" channel="Canale5.it@SD">
     <title lang="it">Tg5</title>
@@ -38254,7 +38258,7 @@
     <sub-title lang="it">Puntata del 04/12/2026</sub-title>
     <desc lang="it">Eleonora Daniele conduce il programma dedicato ai temi di stretta attualità e ai principali casi di cronaca. In studio storie e protagonisti che raccontano in prima persona le loro esperienze.</desc>
     <url>https://www.raiplay.it/dirette/rai1/Storie-italiane---Puntata-del-04122026-ff60e79c-6812-482d-97a3-9de5411d2006.html</url>
-    <image>https://www.raiplay.it/dl/img/2025/09/08/1757312584333_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796378580083_1796378553217.png</image>
   </programme>
   <programme start="20261204105500 +0000" stop="20261204123000 +0000" channel="RAI1.it@SD">
     <title lang="it">E' sempre mezzogiorno - Puntata del 04/12/2026</title>
@@ -38383,7 +38387,7 @@
   </programme>
   <programme start="20261205055500 +0000" stop="20261205060000 +0000" channel="RAI1.it@SD">
     <title lang="it">Gli Imperdibili</title>
-    <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. E' il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet Rai.</desc>
+    <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. È il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet Rai.</desc>
     <url>https://www.raiplay.it/dirette/rai1/Gli-Imperdibili-8787e5a5-4eab-4f7b-8701-0f010a95205b.html</url>
     <image>https://www.raiplay.it/dl/img/2026/09/05/1788600939056_GliImperdibili2048x1152.png</image>
   </programme>
@@ -38415,10 +38419,12 @@
     <url>https://www.raiplay.it/dirette/rai1/UnoMattina-in-famiglia---Puntata-del-05122026-4f8a90bc-78cc-452d-815a-c9222c05ce82.html</url>
     <image>https://www.raiplay.it/dl/img/2023/09/11/1694449777082_2048x1152.jpg</image>
   </programme>
-  <programme start="20261205075500 +0000" stop="20261205075500 +0000" channel="RAI1.it@SD">
-    <title lang="it">Che tempo fa</title>
-    <url>https://www.raiplay.it/dirette/rai1/Che-tempo-fa-60153b95-3bff-4ac5-9a72-0f68bebbc5ac.html</url>
-    <image>https://www.raiplay.it/dl/img/2025/11/20/1763645586214_RaiMeteo2048x1152.png</image>
+  <programme start="20261205075500 +0000" stop="20261205080000 +0000" channel="RAI1.it@SD">
+    <title lang="it">UnoMattina in famiglia - Puntata del 05/12/2026</title>
+    <sub-title lang="it">Puntata del 05/12/2026</sub-title>
+    <desc lang="it">Il buongiorno di Monica Setta, Beppe Convertini e Ingrid Muccitelli che commentano con gli ospiti l'attualità e i fatti di cronaca più importanti della settimana.</desc>
+    <url>https://www.raiplay.it/dirette/rai1/UnoMattina-in-famiglia---Puntata-del-05122026-021f06d2-6180-44aa-8eb5-641820bfb0f9.html</url>
+    <image>https://www.raiplay.it/dl/img/2023/09/11/1694449777082_2048x1152.jpg</image>
   </programme>
   <programme start="20261205080000 +0000" stop="20261205080400 +0000" channel="RAI1.it@SD">
     <title lang="it">TG1</title>
@@ -38452,25 +38458,25 @@
     <image>https://www.raiplay.it/dl/img/2019/09/24/1569341072337_2048x1152.JPG</image>
   </programme>
   <programme start="20261205102500 +0000" stop="20261205110000 +0000" channel="RAI1.it@SD">
-    <title lang="it">Vista terra. Un viaggio nell'Italia autentica - Lucania profonda valori e tradizioni - 05/12/2026</title>
-    <sub-title lang="it">Lucania profonda valori e tradizioni - 05/12/2026</sub-title>
-    <desc lang="it">Federico Quaranta e Diletta Acanfora viaggiano alla scoperta dell'anima più autentica di ogni regione italiana, tra storia, memoria ed identità, intrecciando tradizione e contemporaneità.</desc>
-    <url>https://www.raiplay.it/dirette/rai1/Vista-terra-Un-viaggio-nellItalia-autentica---Lucania-profonda-valori-e-tradizioni---05122026-099b4795-3b4c-4589-93a2-38cf114bfe1a.html</url>
-    <image>https://www.raiplay.it/dl/img/2026/11/11/1794401764248_vista%20terra%202048x1152.jpg</image>
+    <title lang="it">Vista Terra. Un viaggio nell'Italia autentica - Lucania profonda, valori e tradizioni - 05/12/2026</title>
+    <sub-title lang="it">Lucania profonda, valori e tradizioni - 05/12/2026</sub-title>
+    <desc lang="it">Federico Quaranta e Diletta Acanfora raccontano la Lucania attraverso i suoi paesaggi, i suoi mestieri e le tradizioni che si tramandano di generazione in generazione. Tra i protagonisti del programma, il maestro Franco Pepe, che con la rubrica "Pizze d'Italia" porta sul piccolo schermo la sua arte e la sua sensibilità nel raccontare i territori attraverso il cibo, svelando il legame tra la pizza, gli ingredienti e le tradizioni dei territori italiani. Il viaggio si apre nel refettorio di un antico monastero, davanti all'Ultima Cena di Giovanni Todisco. Il racconto segue poi il filo dell'acqua, da un ponte medievale a un lago di montagna, attraverso una terra di borghi e vallate. A raccontare la Lucania sono anche le persone che ne custodiscono i mestieri. Dal suono del martello sul rame ai gesti di chi impasta il pane, i conduttori incontrano chi continua a tramandare saperi che fanno ancora parte della vita dei paesi.</desc>
+    <url>https://www.raiplay.it/dirette/rai1/Vista-Terra-Un-viaggio-nellItalia-autentica---Lucania-profonda-valori-e-tradizioni---05122026-099b4795-3b4c-4589-93a2-38cf114bfe1a.html</url>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796377602469_vista%20terra%20del%205%20dicembre%202026.jpg</image>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="RAI1.it@SD">
-    <title lang="it">Linea verde Storie - Calabria - 05/12/2026</title>
+    <title lang="it">Linea Verde Storie - Calabria - 05/12/2026</title>
     <sub-title lang="it">Calabria - 05/12/2026</sub-title>
-    <desc lang="it">Federico Quaranta e Giulia Capocchi raccontano l'Italia attraverso i suoi territori, paesaggi, mestieri, famiglie e imprese che vivono il cambiamento.</desc>
-    <url>https://www.raiplay.it/dirette/rai1/Linea-verde-Storie---Calabria---05122026-d2fca4b7-0a2b-4da7-9d16-8fc063c65b1d.html</url>
-    <image>https://www.raiplay.it/dl/img/2026/11/06/1793960007764_linea%20verde%20storie%202026%202048x1152.jpg</image>
+    <desc lang="it">Federico Quaranta e Giulia Capocchi vanno alla scoperta della Calabria, terra tenace, resistente e coraggiosa. Dal castello normanno svevo di Cosenza fino a Rende, attraversando i paesaggi aspri di Lattarico e Roggiano Gravina, l'isolamento di Cavallerizzo di Cerzeto, e le storie di radicamento di S. Lorenzo del Vallo e di tutto il cosentino, il racconto dimostra come un territorio ferito dal vuoto dello spopolamento possa, in realtà, continuare ad esistere, grazie alla cura, ma soprattutto grazie alla forza della restanza. In questa puntata, il sentimento autentico e consapevole di chi decide di restare nella propria terra per costruire fondamenta solide per il futuro, racconta una Calabria viva, in cui il silenzio non esiste.</desc>
+    <url>https://www.raiplay.it/dirette/rai1/Linea-Verde-Storie---Calabria---05122026-d2fca4b7-0a2b-4da7-9d16-8fc063c65b1d.html</url>
+    <image>https://www.raiplay.it/dl/img/2026/11/27/1795770281951_1793960007764_linea%20verde%20storie%202026%202048x1152.jpg</image>
   </programme>
   <programme start="20261205113000 +0000" stop="20261205123000 +0000" channel="RAI1.it@SD">
     <title lang="it">Linea Verde Italia - Matera - 05/12/2026</title>
     <sub-title lang="it">Matera - 05/12/2026</sub-title>
-    <desc lang="it">In questa puntata facciamo tappa a Matera per raccontare una città simbolo di cultura e rinascita. Dai Sassi alle nuove espressioni artistiche, un itinerario tra storia, artigianato, musica e tradizioni gastronomiche. Al centro della puntata il prestigioso ruolo di Capitale europea della Cultura 2019 e Capitale Mediterranea della Cultura e del Dialogo 2026, testimonianza di una città capace di valorizzare le proprie radici e guardare al futuro. Puntata realizzata in convenzione con Regione Basilicata. Conducono Monica Caradonna e Tinto.</desc>
+    <desc lang="it">Monica Caradonna e Tinto conducono il pubblico a Matera, per raccontare una città in cui storia e tradizioni si intrecciano con nuovi linguaggi artistici, esperienze culturali e idee per il futuro. Matera, nota per il suo straordinario percorso di trasformazione culminato con il titolo di Capitale europea della cultura nel 2019, è diventata nel 2026 una delle Capitali Mediterranee della Cultura e del Dialogo. I conduttori partono dal ventre della città, nelle suggestive grotte dall'eco ancestrale, dove la musica dei Solisti Lucani dà voce al legame tra territorio e identità, attraverso un progetto che unisce sonorità classiche e contemporanee. Nei Sassi, tra antichi ambienti rupestri e testimonianze del passato, vanno poi alla scoperta della tessitura al telaio, una pratica artigianale che conserva gesti e saperi della tradizione. Le strade e gli scorci della città diventano poi il filo conduttore per ripercorrere, insieme al critico cinematografico Ivan Moliterni, la storia della realtà lucana sul grande schermo. Oltre alla Matera dei Sassi, i conduttori fanno conoscere al pubblico La Martella, il borgo nato negli anni Cinquanta dall'esperimento sociale e urbanistico guidato da Adriano Olivetti e Ludovico Quaroni. A Palazzo Venusio Viceconte, nell'ambito della residenza artistica Kunt'Sar, l'attore lucano Ulderico Pesce e il musicista e compositore Stefano Saletti portano in scena l'antica lingua franca Sabir, nata dall'incontro tra popoli e culture del Mediterraneo. Spazio anche alle arti grafiche: in uno storico laboratorio, Vittorio Manno e Angelo Rizzelli mostrano i segreti e la pazienza dell'antica arte dell'incisione, che da anni è anche opportunità di formazione e trasmissione dei mestieri. In conclusione, i conduttori vanno alla scoperta dei sapori della cucina locale, con la Crapiata materana, piatto conviviale della tradizione contadina.</desc>
     <url>https://www.raiplay.it/dirette/rai1/Linea-Verde-Italia---Matera---05122026-8444df36-bcb0-445e-8e5e-5ba46aa47dbd.html</url>
-    <image>https://www.raiplay.it/dl/img/2025/09/10/1757502330981_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/11/27/1795770238794_1757502330981_2048x1152%201.jpg</image>
   </programme>
   <programme start="20261205123000 +0000" stop="20261205130000 +0000" channel="RAI1.it@SD">
     <title lang="it">TELEGIORNALE</title>
@@ -38491,7 +38497,7 @@
     <url>https://www.raiplay.it/dirette/rai1/Passaggio-a-Nord-Ovest---Puntata-del-05122026-ddf0b76f-0150-4760-b0ed-2d56a7b37a72.html</url>
     <image>https://www.raiplay.it/dl/img/2024/10/02/1727863715184_2048x1152.jpg</image>
   </programme>
-  <programme start="20261205151000 +0000" stop="20261205155300 +0000" channel="RAI1.it@SD">
+  <programme start="20261205151000 +0000" stop="20261205154800 +0000" channel="RAI1.it@SD">
     <title lang="it">A Sua immagine - Puntata del 05/12/2026</title>
     <sub-title lang="it">Puntata del 05/12/2026</sub-title>
     <desc lang="it">Un viaggio tra fede, tradizioni e devozioni con Lorena Bianchetti, commento al Vangelo di Fra Emanuele Gelmi. Al termine In Punta di Matita l'arte con Rodolfo Papa. Conduce Lorena Bianchetti.</desc>
@@ -39473,15 +39479,15 @@
     <image>https://www.raiplay.it/dl/img/2026/10/16/1792140339797_1750781869979_2048x1152.jpg</image>
   </programme>
   <programme start="20261205160000 +0000" stop="20261205165000 +0000" channel="RAI2.it@SD">
-    <title lang="it">Bellissima Italia Generazione Green - Puntata del 05/12/2026</title>
-    <sub-title lang="it">Puntata del 05/12/2026</sub-title>
-    <desc lang="it">Un viaggio attraverso borghi, città e paesaggi per raccontare un'Italia fatta di persone e dei loro progetti per migliorare la qualità della vita delle comunità in cui vivono e l'ambiente che le circonda.</desc>
-    <url>https://www.raiplay.it/dirette/rai2/Bellissima-Italia-Generazione-Green---Puntata-del-05122026-e8ad231d-3869-47fd-a00a-e41eef753674.html</url>
-    <image>https://www.raiplay.it/dl/img/2026/11/03/1793711864841_bellissima%20italia%20generazione%20green%20stagione%205%202048x1152.jpg</image>
+    <title lang="it">Bellissima Italia Generazione Green - Le Valli Bergamasche - 05/12/2026</title>
+    <sub-title lang="it">Le Valli Bergamasche - 05/12/2026</sub-title>
+    <desc lang="it">Le Valli Bergamasche, uno straordinario patrimonio di natura alpina, storia e tradizioni, sono le protagoniste della puntata di "Bellissima Italia - Generazione Green". Il viaggio di Fabrizio Rocca parte dalla Val Seriana e dalla città che rappresenta un po' il suo fiore all'occhiello, Clusone, per conoscere alcune delle sue mete imperdibili: l'Orologio astronomico Fanzago che gira in senso antiorario perché il suo inventore volle creare una macchina che seguisse idealmente il movimento del sole nel cielo; l'affresco della Danza Macabra che decora la facciata dell'Oratorio dei Disciplini con cui il suo autore, Giacomo Borlone de Buschis, ricorda ai fedeli la caducità della vita terrena e l'uguaglianza di tutti gli uomini di fronte alla morte; le tre sequoie giganti presenti nello spazio verde del Palazzo Marinoni Barca. Spazio poi al cibo e al biscotto di Clusone, una prelibatezza locale creata dal pasticciere Giuseppe Mantegazza nei primi del '900, che è una via di mezzo tra la meringa e l'amaretto. Per il momento della musica legata al territorio, Roberta Fiore incontrerà il Coro di Idica, una formazione che da 70 anni esporta i canti alpini e le tradizioni bergamasche in tutto il mondo. Fabrizio Rocca arriva poi sull'altopiano di Clusone per conoscere Giannino, pensionato e scultore per passione, che ha trasformato rami caduti, alberi secchi e piante danneggiate di un bosco che abita da molti anni, in un'esposizione di quasi 200 sculture in legno. Il viaggio si conclude tra la Val Camonica e la Val Cavallina e più precisamente a Lovere, lungo la Promenade Lady Mary Wortley Montagu, in omaggio alla scrittrice inglese del Settecento, che definì la cittadina come uno dei luoghi più romantici che avesse mai visto.</desc>
+    <url>https://www.raiplay.it/dirette/rai2/Bellissima-Italia-Generazione-Green---Le-Valli-Bergamasche---05122026-e8ad231d-3869-47fd-a00a-e41eef753674.html</url>
+    <image>https://www.raiplay.it/dl/img/2026/11/03/1793712191559_bellissima%20italia%20generazione%20green%20stagione%205%202048x1152.jpg</image>
   </programme>
   <programme start="20261205165000 +0000" stop="20261205165500 +0000" channel="RAI2.it@SD">
     <title lang="it">Gli Imperdibili</title>
-    <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. E' il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet Rai.</desc>
+    <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. È il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet Rai.</desc>
     <url>https://www.raiplay.it/dirette/rai2/Gli-Imperdibili-3398f870-fcb4-4825-978d-786af7e6ee62.html</url>
     <image>https://www.raiplay.it/dl/img/2026/09/05/1788600939056_GliImperdibili2048x1152.png</image>
   </programme>
@@ -49282,7 +49288,7 @@
   </channel>
   <programme start="20261203235600 +0000" stop="20261204001600 +0000" channel="Rete4.it@SD">
     <title lang="it">Drive up</title>
-    <sub-title lang="it">Drive up '26</sub-title>
+    <sub-title lang="it">La puntata del 3 dicembre #DriveUp</sub-title>
     <desc lang="it">Magazine di motori che ci guida tra supercar e auto da sogno, approfondimenti sui modelli più recenti e anticipazioni sulle novità più interessanti.</desc>
     <category lang="it">Intrattenimento</category>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314333901004801/media/17/81/6571b9b1-e423-4c85-861a-63cf8336fefc/2e671c4f-df77-4a5a-96da-dc4668865f48.jpg</image>
@@ -49327,7 +49333,7 @@
     <sub-title lang="it">Giovedì 3 dicembre</sub-title>
     <desc lang="it">Dibattito quotidiano sui fatti salienti della giornata. Politica, economia, i principali casi di cronaca ed attualità.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706001005601/media/4/4/46dfebaa-00ff-4e70-acdc-fdc7bbe0f5ec/893ace8b-88bb-47a7-b389-cb7069ce2148.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706001005601/media/18/82/a905c311-d5bb-447b-9a61-321f977261bb/f59202a0-9f1a-4d78-a791-f2612e9336e2.jpg</image>
   </programme>
   <programme start="20261204063300 +0000" stop="20261204070500 +0000" channel="Rete4.it@SD">
     <title lang="it">La promessa</title>
