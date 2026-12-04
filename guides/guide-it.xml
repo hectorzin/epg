@@ -8263,7 +8263,7 @@
   </programme>
   <programme start="20261204095600 +0000" stop="20261204115800 +0000" channel="Canale5.it@SD">
     <title lang="it">Forum</title>
-    <sub-title lang="it">Forum '26 -'27, 65</sub-title>
+    <sub-title lang="it">Venerdì 4 dicembre, Canale 5</sub-title>
     <desc lang="it">Il processo tv che affronta vicende comuni e quotidiane con uno sguardo sempre attento ai temi più attuali. Conduce Barbara Palombelli.</desc>
     <category lang="it">Intrattenimento</category>
     <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314514501006501/media/2/2/61f65d30-59f3-4b9e-8f98-b2f2a0806050/164b276e-6197-434a-bc6c-8420c2b1bc5b.jpg</image>
@@ -8316,7 +8316,7 @@
     <sub-title lang="it">Caduta libera '26 - aut., 88</sub-title>
     <desc lang="it">Max Giusti conduce la nuova edizione insieme a Isobel Kinnear: studio rinnovato, band dal vivo, nuova prova finale e un montepremi che può raggiungere i 500.000 euro.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/media/12/12/34e26d02-f281-44de-8a59-150677fe81f1/ec2138ba-74be-49e8-a4cf-c6ad098f1a05.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/media/26/90/53abe039-685c-4455-8489-96c14f81316c/842bcfbb-de6d-41c9-b2c6-9de8c04b3cc2.jpg</image>
   </programme>
   <programme start="20261204185400 +0000" stop="20261204190000 +0000" channel="Canale5.it@SD">
     <title lang="it">Tg5 Prima Pagina</title>
@@ -8355,7 +8355,7 @@
     <sub-title lang="it">Caduta libera '26 - aut., 88</sub-title>
     <desc lang="it">Max Giusti conduce la nuova edizione insieme a Isobel Kinnear: studio rinnovato, band dal vivo, nuova prova finale e un montepremi che può raggiungere i 500.000 euro.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/media/12/12/34e26d02-f281-44de-8a59-150677fe81f1/ec2138ba-74be-49e8-a4cf-c6ad098f1a05.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/media/26/90/53abe039-685c-4455-8489-96c14f81316c/842bcfbb-de6d-41c9-b2c6-9de8c04b3cc2.jpg</image>
   </programme>
   <programme start="20261205011400 +0000" stop="20261205022000 +0000" channel="Canale5.it@SD">
     <title lang="it">Uomini e donne</title>
@@ -27500,19 +27500,21 @@
   </programme>
   <programme start="20261204075600 +0000" stop="20261204084700 +0000" channel="Italia1.it@SD">
     <title lang="it">Chicago Fire</title>
+    <sub-title lang="it">Ep. 12 - Il predatore</sub-title>
     <desc lang="it">Il figlio di Boden viene finalmente dimesso dall'ospedale e il padre di Boden arriva improvvisamente per conoscere il nipote.</desc>
     <category lang="it">Intrattenimento</category>
     <episode-num system="xmltv_ns">2.11.0/1</episode-num>
     <episode-num system="onscreen">S03E12</episode-num>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F306255401001203/epg/media/22/86/2efb9c4d-bfe9-45eb-aa0a-5e56ea5cff11/6bb701f9-2a8e-4527-ae67-62a217da3728.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F306255401001203/media/22/86/e42bb84c-0be6-42bf-b2db-0e5c7d3be808/2821c064-e9c2-4574-b8c3-2289eeb6a07b.jpg</image>
   </programme>
   <programme start="20261204084700 +0000" stop="20261204093700 +0000" channel="Italia1.it@SD">
     <title lang="it">Chicago Fire</title>
+    <sub-title lang="it">Ep. 14 - Paradiso</sub-title>
     <desc lang="it">E' un giorno molto freddo a Chicago, e il server del 911 e' fuori servizio. Una neonata viene abbandonata fuori dalla caserma e Dawson le presta subito soccorso.</desc>
     <category lang="it">Intrattenimento</category>
     <episode-num system="xmltv_ns">2.13.0/1</episode-num>
     <episode-num system="onscreen">S03E14</episode-num>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F306255401001403/epg/media/20/84/de8fa8d9-2e88-4310-9f78-5ba4e1fcf6ad/f7374877-41bf-4451-beb2-06e628fd2700.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F306255401001403/media/20/84/95e18f0b-de09-47e5-bf3d-8f8aa3967416/6289744d-4d4d-4332-8065-ebd54d77907b.jpg</image>
   </programme>
   <programme start="20261204093700 +0000" stop="20261204103000 +0000" channel="Italia1.it@SD">
     <title lang="it">Law &amp; Order: Special Victims Unit</title>
@@ -27534,7 +27536,10 @@
   </programme>
   <programme start="20261204112500 +0000" stop="20261204120500 +0000" channel="Italia1.it@SD">
     <title lang="it">Studio Aperto</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314217201067501/epg/media/25/89/002d06c8-cd13-44d1-8433-07dc9ecee6e0/2ca594c0-39dc-41e0-b55a-7afa97357404.jpg</image>
+    <sub-title lang="it">STUDIO APERTO EDIZIONE ORE 12.30</sub-title>
+    <desc lang="it">Notizie e approfondimenti in diretta sui temi di attualità quotidiani a cura della redazione giornalistica di Studio Aperto.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314217201067501/media/4/4/78e0e6c1-9ac2-4f28-b920-79453f8666e7/58da0de5-3746-4f59-9119-b38dc2e856a6.jpg</image>
   </programme>
   <programme start="20261204120500 +0000" stop="20261204125100 +0000" channel="Italia1.it@SD">
     <title lang="it">Sport mediaset 2026</title>
@@ -27602,11 +27607,12 @@
   </programme>
   <programme start="20261204183300 +0000" stop="20261204193200 +0000" channel="Italia1.it@SD">
     <title lang="it">C.S.I. - Scena del crimine</title>
+    <sub-title lang="it">Ep. 1 - 73 secondi</sub-title>
     <desc lang="it">Una sparatoria caotica lascia due morti in un albergo e non ci sono testimoni all'evento. Le prove raccolte dalla squadra sono contraddittorie.</desc>
     <category lang="it">Intrattenimento</category>
     <episode-num system="xmltv_ns">11.0.0/1</episode-num>
     <episode-num system="onscreen">S12E01</episode-num>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F304366801000102/epg/media/10/10/27105411-2381-4376-a042-db08e8a83848/25f67d7e-18d5-4c53-9f4a-95a4ba941648.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F304366801000102/media/2/2/0ed840d5-c786-47f2-93f6-8f1562f7b022/313a5867-4fe2-41ec-8594-59781cc83c8c.jpg</image>
   </programme>
   <programme start="20261204193200 +0000" stop="20261204202300 +0000" channel="Italia1.it@SD">
     <title lang="it">NCIS - Unita' Anticrimine</title>
@@ -27721,15 +27727,21 @@
   </programme>
   <programme start="20261205084800 +0000" stop="20261205091200 +0000" channel="Italia1.it@SD">
     <title lang="it">The Middle</title>
+    <sub-title lang="it">Ep. 4 - L'orsontenario</sub-title>
+    <desc lang="it">La citta' di Orson compie cento anni, e la famiglia Heck si prepara a partecipare all'organizzazione dell'evento, volenti o nolenti.</desc>
+    <category lang="it">Intrattenimento</category>
     <episode-num system="xmltv_ns">4.3.0/1</episode-num>
     <episode-num system="onscreen">S05E04</episode-num>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F305549801000403/epg/media/4/4/648ae32e-c026-42ff-96dd-c99380e8aff6/337a0922-c671-4ce5-8ccb-b8254ea00c24.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F305549801000403/media/1/1/90bebdb1-8340-4a4c-91bf-9fb3abbf72ce/10ac8e0f-d9eb-41f4-96d8-ec4324b189c9.jpg</image>
   </programme>
   <programme start="20261205091200 +0000" stop="20261205094000 +0000" channel="Italia1.it@SD">
     <title lang="it">The Middle</title>
+    <sub-title lang="it">Ep. 5 - Halloween... e la santa maria</sub-title>
+    <desc lang="it">E' Halloween, Sue organizza con le sue amiche un pigiama party in cui fare una seduta spiritica. Quale spirito riuscirà a evocare?</desc>
+    <category lang="it">Intrattenimento</category>
     <episode-num system="xmltv_ns">4.4.0/1</episode-num>
     <episode-num system="onscreen">S05E05</episode-num>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F305549801000503/epg/media/4/4/648ae32e-c026-42ff-96dd-c99380e8aff6/337a0922-c671-4ce5-8ccb-b8254ea00c24.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F305549801000503/media/15/15/c90351a3-889b-46ba-809a-dc910f75e971/d2448a8b-cabf-49f4-ae72-68ddca911244.jpg</image>
   </programme>
   <programme start="20261205094000 +0000" stop="20261205100100 +0000" channel="Italia1.it@SD">
     <title lang="it">THE BIG BANG THEORY</title>
@@ -27817,11 +27829,12 @@
   </programme>
   <programme start="20261205183200 +0000" stop="20261205193000 +0000" channel="Italia1.it@SD">
     <title lang="it">C.S.I. - Scena del crimine</title>
+    <sub-title lang="it">Ep. 2 - Delitto per delitto</sub-title>
     <desc lang="it">L'uccisione di un'intera famiglia lascia la squadra impantanata e le cose si fanno ancora piu' complicate quando una persona insospettabile confessa il crimine. PUÒ NUOCERE AI MINORI.</desc>
     <category lang="it">Intrattenimento</category>
     <episode-num system="xmltv_ns">11.1.0/1</episode-num>
     <episode-num system="onscreen">S12E02</episode-num>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F304366801000202/epg/media/4/4/ad437b77-6fd3-4ddb-bd01-0ecaee1f2f34/ac2610b4-df40-4661-838f-562f3b0bbca8.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F304366801000202/media/19/83/090dc668-8588-47d7-8905-d0470f70e4b7/83c82b47-0d11-4f4d-ab00-51ac4338fa3e.jpg</image>
   </programme>
   <programme start="20261205193000 +0000" stop="20261205201900 +0000" channel="Italia1.it@SD">
     <title lang="it">NCIS - Unita' Anticrimine</title>
@@ -32946,7 +32959,7 @@
     <sub-title lang="it">Caduta libera '26 - aut., 88</sub-title>
     <desc lang="it">Max Giusti conduce la nuova edizione insieme a Isobel Kinnear: studio rinnovato, band dal vivo, nuova prova finale e un montepremi che può raggiungere i 500.000 euro.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/media/12/12/34e26d02-f281-44de-8a59-150677fe81f1/ec2138ba-74be-49e8-a4cf-c6ad098f1a05.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314704301008801/media/26/90/53abe039-685c-4455-8489-96c14f81316c/842bcfbb-de6d-41c9-b2c6-9de8c04b3cc2.jpg</image>
   </programme>
   <programme start="20261205154000 +0000" stop="20261205175200 +0000" channel="MediasetExtra.it@SD">
     <title lang="it">Zelig - editing</title>
@@ -38292,7 +38305,7 @@
     <sub-title lang="it">Puntata del 04/12/2026</sub-title>
     <desc lang="it">Antonella Clerici riapre la cucina più green della televisione italiana e torna con i suoi compagni di È sempre mezzogiorno per un nuovo anno di interviste, giochi e sorprese.</desc>
     <url>https://www.raiplay.it/dirette/rai1/E-sempre-mezzogiorno---Puntata-del-04122026-1b09a704-f3f8-422f-9885-4a42ebfaeeb2.html</url>
-    <image>https://www.raiplay.it/dl/img/2026/09/07/1788797159165_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796385964449_1796385875978.png</image>
   </programme>
   <programme start="20261204123000 +0000" stop="20261204130500 +0000" channel="RAI1.it@SD">
     <title lang="it">TELEGIORNALE</title>
@@ -39238,7 +39251,7 @@
     <sub-title lang="it">Puntata del 04/12/2026</sub-title>
     <desc lang="it">Dalla Piazza più famosa della TV, musica dal vivo con il Maestro Stefano Palatresi e la sua Orchestra, l'oroscopo di Paolo Fox e tanti ospiti e rubriche ricche di curiosità e consigli pratici per la vita quotidiana.</desc>
     <url>https://www.raiplay.it/dirette/rai2/I-Fatti-Vostri---Puntata-del-04122026-755a36f9-ee37-45cd-84e4-719357ec9e66.html</url>
-    <image>https://www.raiplay.it/dl/img/2025/09/30/1759221713289_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796382396454_1796381919911.png</image>
   </programme>
   <programme start="20261204120000 +0000" stop="20261204123000 +0000" channel="RAI2.it@SD">
     <title lang="it">TG2 GIORNO</title>
@@ -49379,13 +49392,16 @@
   </programme>
   <programme start="20261204110000 +0000" stop="20261204111900 +0000" channel="Rete4.it@SD">
     <title lang="it">Tg4</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314232501067501/epg/media/17/81/ad1b4e97-6a38-4721-89a0-775414c00723/559e1358-6049-433b-a379-8e2209903eeb.jpg</image>
+    <sub-title lang="it">Edizione ore 12.00 del 4 dicembre</sub-title>
+    <desc lang="it">Informazione quotidiana con le notizie dall'Italia e dal mondo per il telegiornale di Rete 4. A seguire, le previsioni metereologiche.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314232501067501/media/28/92/94f83dac-174f-43e4-aa4d-85d7f585d076/92ff2139-b706-4b95-a83b-13a718797481.jpg</image>
   </programme>
   <programme start="20261204111900 +0000" stop="20261204120100 +0000" channel="Rete4.it@SD">
     <title lang="it">Ore 11</title>
     <desc lang="it">Il nuovo programma incentrato sull'attualità e sulla cronaca, condotto da Milo Infante.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/media/24/88/db8de198-bc3e-4758-b2f3-45d2bab6b5a5/eb470de7-0608-4179-a11d-7576cddeda7f.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/media/2/2/d5445a55-d476-4411-b5c8-3752fab2ef39/71891014-d8be-46cd-a611-592702a0b543.jpg</image>
   </programme>
   <programme start="20261204120100 +0000" stop="20261204130000 +0000" channel="Rete4.it@SD">
     <title lang="it">La signora in giallo</title>
@@ -64847,21 +64863,27 @@
     <title lang="it">Ore 11</title>
     <desc lang="it">Il nuovo programma incentrato sull'attualità e sulla cronaca, condotto da Milo Infante.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/media/24/88/db8de198-bc3e-4758-b2f3-45d2bab6b5a5/eb470de7-0608-4179-a11d-7576cddeda7f.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/media/2/2/d5445a55-d476-4411-b5c8-3752fab2ef39/71891014-d8be-46cd-a611-592702a0b543.jpg</image>
   </programme>
   <programme start="20261204102500 +0000" stop="20261204110000 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Ore 11</title>
     <desc lang="it">Il nuovo programma incentrato sull'attualità e sulla cronaca, condotto da Milo Infante.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/media/24/88/db8de198-bc3e-4758-b2f3-45d2bab6b5a5/eb470de7-0608-4179-a11d-7576cddeda7f.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314706401007501/media/2/2/d5445a55-d476-4411-b5c8-3752fab2ef39/71891014-d8be-46cd-a611-592702a0b543.jpg</image>
   </programme>
   <programme start="20261204110000 +0000" stop="20261204112500 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Tg4</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314232501067501/epg/media/17/81/ad1b4e97-6a38-4721-89a0-775414c00723/559e1358-6049-433b-a379-8e2209903eeb.jpg</image>
+    <sub-title lang="it">Edizione ore 12.00 del 4 dicembre</sub-title>
+    <desc lang="it">Informazione quotidiana con le notizie dall'Italia e dal mondo per il telegiornale di Rete 4. A seguire, le previsioni metereologiche.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314232501067501/media/28/92/94f83dac-174f-43e4-aa4d-85d7f585d076/92ff2139-b706-4b95-a83b-13a718797481.jpg</image>
   </programme>
   <programme start="20261204112500 +0000" stop="20261204115800 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Studio Aperto</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314217201067501/epg/media/25/89/002d06c8-cd13-44d1-8433-07dc9ecee6e0/2ca594c0-39dc-41e0-b55a-7afa97357404.jpg</image>
+    <sub-title lang="it">STUDIO APERTO EDIZIONE ORE 12.30</sub-title>
+    <desc lang="it">Notizie e approfondimenti in diretta sui temi di attualità quotidiani a cura della redazione giornalistica di Studio Aperto.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314217201067501/media/4/4/78e0e6c1-9ac2-4f28-b920-79453f8666e7/58da0de5-3746-4f59-9119-b38dc2e856a6.jpg</image>
   </programme>
   <programme start="20261204115800 +0000" stop="20261204123100 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Tg5</title>
