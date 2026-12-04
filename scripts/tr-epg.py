@@ -20,7 +20,7 @@ _SCRIPT_DIR = Path(__file__).resolve().parent
 if str(_SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(_SCRIPT_DIR))
 
-from es_xtream_policy import is_forbidden_channel_id  # noqa: E402
+from es_xtream_policy import is_forbidden_channel_id, load_global_xtream_policy  # noqa: E402
 from xmltv_channel import normalize_channels_in_tree  # noqa: E402
 
 VANISHED_TITLES = {
@@ -416,6 +416,22 @@ def catalog_presence(paths: list[Path | None]) -> tuple[set[tuple[str, int]], se
     return keys, ids
 
 
+def configured_retained_channel_ids(profile: str = "tr") -> set[str]:
+    """Return explicitly confirmed active IDs that may use retain_previous."""
+    configured = load_global_xtream_policy().get("retained_previous_channel_ids", {})
+    if not isinstance(configured, dict):
+        raise ValueError("retained_previous_channel_ids must be an object by profile")
+    ids = configured.get(profile, [])
+    if not isinstance(ids, list) or any(
+        not isinstance(channel_id, str) or not is_published_id(channel_id)
+        for channel_id in ids
+    ):
+        raise ValueError(f"retained_previous_channel_ids has invalid IDs for {profile}")
+    if len(set(ids)) != len(ids):
+        raise ValueError(f"retained_previous_channel_ids has duplicate IDs for {profile}")
+    return set(ids)
+
+
 def canonical_hints(previous: list[Path]) -> dict[tuple[str, int], str]:
     hints: dict[tuple[str, int], str] = {}
     for path in previous:
@@ -588,6 +604,7 @@ def merge_guides(
             "station": station,
         }
     catalog_keys, catalog_ids = catalog_presence([catalog for _name, _guide, catalog in sources])
+    catalog_ids.update(configured_retained_channel_ids())
     retain_previous(result, used, occupied, previous_guides or [], catalog_keys, catalog_ids)
     if not result.findall("programme"):
         raise ValueError("no Turkish programmes were generated")

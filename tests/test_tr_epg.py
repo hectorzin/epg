@@ -46,6 +46,41 @@ def write_guide(path, channels, programmes):
 
 
 class TurkishIdentityTests(unittest.TestCase):
+    def test_confirmed_previous_channels_are_retained_without_stale_programmes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            current = root / "current.xml"
+            previous = root / "previous.xml"
+            output = root / "merged.xml"
+            retained_ids = tr_epg.configured_retained_channel_ids()
+            expected = {
+                "BirTV.tr@SD",
+                "BursaTvon6.tr@SD",
+                "OlayTurk.tr@SD",
+                "TAYTV.tr@SD",
+                "TV1.tr@SD",
+                "TV2.tr@SD",
+            }
+            self.assertEqual(retained_ids, expected)
+            write_guide(
+                current,
+                [("ATV.tr@SD", "ATV")],
+                [("ATV.tr@SD", "Current news", "20261204100000 +0300")],
+            )
+            write_guide(
+                previous,
+                [(channel_id, channel_id) for channel_id in sorted(expected)],
+                [(channel_id, "Old programme", "20261128000000 +0300") for channel_id in sorted(expected)],
+            )
+            tr_epg.write_merged(
+                [("dsmart", current, None)], output, set(), previous_guides=[previous]
+            )
+            merged = ET.parse(output).getroot()
+            channels = {channel.get("id") for channel in merged.findall("channel")}
+            self.assertTrue(expected <= channels)
+            programmes = merged.findall("programme")
+            self.assertEqual([programme.get("channel") for programme in programmes], ["ATV.tr@SD"])
+
     def test_turkish_letters_quality_and_distinct_feeds(self):
         self.assertEqual(tr_epg.identity_key("TRT ÇOCUK"), tr_epg.identity_key("TR TRT COCUK HD"))
         self.assertEqual(tr_epg.identity_key("DİYANET TV"), tr_epg.identity_key("Diyanet TV"))

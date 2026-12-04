@@ -315,7 +315,7 @@ def dsmart_channels(days: list[datetime.date]) -> dict[str, dict]:
 def turksat_channels(days: list[datetime.date]) -> dict[str, dict]:
     found: dict[str, dict] = {}
     for day in days:
-        payload = fetch_json(TURKSAT_URL.format(day=day.strftime("%d")))
+        payload = fetch_json(TURKSAT_URL.format(day=day.day))
         for channel in payload.get("k") or []:
             site_id = str(channel.get("x") or channel.get("i") or "").strip()
             name = (channel.get("n") or "").strip()
