@@ -246,17 +246,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261204070000 +0000" stop="20261204072000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Afrobeat</title>
-    <title lang="en">Tematik Afrobeat</title>
-    <title lang="es">Tematik Afrobeat</title>
-    <title lang="pt">Tematik Afrobeat</title>
-    <desc lang="fr">Sélection de vidéo clips de Afrobeat</desc>
-    <desc lang="en">Selection of music videos from Afrobeat</desc>
-    <desc lang="es">Selección de videoclips de Afrobeat</desc>
-    <desc lang="pt">Seleção de videoclipes de Afrobeat</desc>
+    <title lang="fr">Tématik 1</title>
+    <title lang="en">Tematik 1</title>
+    <title lang="es">Tematik 1</title>
+    <title lang="pt">Tematik 1</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 1</desc>
+    <desc lang="en">Selection of music videos from Tématik 1</desc>
+    <desc lang="es">Selección de videoclips de Tématik 1</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 1</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Afrobeat/tematik-002.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -268,17 +267,16 @@
     <title lang="fr">Vox culture</title>
   </programme>
   <programme start="20261204072000 +0000" stop="20261204074000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Salsa</title>
-    <title lang="en">Tematik Salsa</title>
-    <title lang="es">Tematik Salsa</title>
-    <title lang="pt">Tematik Salsa</title>
-    <desc lang="fr">Sélection de vidéo clips de Salsa</desc>
-    <desc lang="en">Selection of music videos from Salsa</desc>
-    <desc lang="es">Selección de videoclips de Salsa</desc>
-    <desc lang="pt">Seleção de videoclipes de Salsa</desc>
+    <title lang="fr">Tématik 2</title>
+    <title lang="en">Tematik 2</title>
+    <title lang="es">Tematik 2</title>
+    <title lang="pt">Tematik 2</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 2</desc>
+    <desc lang="en">Selection of music videos from Tématik 2</desc>
+    <desc lang="es">Selección de videoclips de Tématik 2</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 2</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Salsa/tematik-001.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -299,14 +297,14 @@
     <title lang="fr">Actualités</title>
   </programme>
   <programme start="20261204074000 +0000" stop="20261204080000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Bouyon</title>
-    <title lang="en">Tematik Bouyon</title>
-    <title lang="es">Tematik Bouyon</title>
-    <title lang="pt">Tematik Bouyon</title>
-    <desc lang="fr">Sélection de vidéo clips de Bouyon</desc>
-    <desc lang="en">Selection of music videos from Bouyon</desc>
-    <desc lang="es">Selección de videoclips de Bouyon</desc>
-    <desc lang="pt">Seleção de videoclipes de Bouyon</desc>
+    <title lang="fr">Tématik 3</title>
+    <title lang="en">Tematik 3</title>
+    <title lang="es">Tematik 3</title>
+    <title lang="pt">Tematik 3</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 3</desc>
+    <desc lang="en">Selection of music videos from Tématik 3</desc>
+    <desc lang="es">Selección de videoclips de Tématik 3</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 3</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -664,17 +662,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261204140000 +0000" stop="20261204142000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik DanceHall</title>
-    <title lang="en">Tematik DanceHall</title>
-    <title lang="es">Tematik DanceHall</title>
-    <title lang="pt">Tematik DanceHall</title>
-    <desc lang="fr">Sélection de vidéo clips de DanceHall</desc>
-    <desc lang="en">Selection of music videos from DanceHall</desc>
-    <desc lang="es">Selección de videoclips de DanceHall</desc>
-    <desc lang="pt">Seleção de videoclipes de DanceHall</desc>
+    <title lang="fr">Tématik 4</title>
+    <title lang="en">Tematik 4</title>
+    <title lang="es">Tematik 4</title>
+    <title lang="pt">Tematik 4</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 4</desc>
+    <desc lang="en">Selection of music videos from Tématik 4</desc>
+    <desc lang="es">Selección de videoclips de Tématik 4</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 4</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/DanceHall/tematik-002.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -686,17 +683,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261204142000 +0000" stop="20261204144000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Bachata</title>
-    <title lang="en">Tematik Bachata</title>
-    <title lang="es">Tematik Bachata</title>
-    <title lang="pt">Tematik Bachata</title>
-    <desc lang="fr">Sélection de vidéo clips de Bachata</desc>
-    <desc lang="en">Selection of music videos from Bachata</desc>
-    <desc lang="es">Selección de videoclips de Bachata</desc>
-    <desc lang="pt">Seleção de videoclipes de Bachata</desc>
+    <title lang="fr">Tématik 5</title>
+    <title lang="en">Tematik 5</title>
+    <title lang="es">Tematik 5</title>
+    <title lang="pt">Tematik 5</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 5</desc>
+    <desc lang="en">Selection of music videos from Tématik 5</desc>
+    <desc lang="es">Selección de videoclips de Tématik 5</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 5</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Bachata/tematik-002.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -714,17 +710,16 @@
     <title lang="fr">Le talk</title>
   </programme>
   <programme start="20261204144000 +0000" stop="20261204150000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Soca</title>
-    <title lang="en">Tematik Soca</title>
-    <title lang="es">Tematik Soca</title>
-    <title lang="pt">Tematik Soca</title>
-    <desc lang="fr">Sélection de vidéo clips de Soca</desc>
-    <desc lang="en">Selection of music videos from Soca</desc>
-    <desc lang="es">Selección de videoclips de Soca</desc>
-    <desc lang="pt">Seleção de videoclipes de Soca</desc>
+    <title lang="fr">Tématik 6</title>
+    <title lang="en">Tematik 6</title>
+    <title lang="es">Tematik 6</title>
+    <title lang="pt">Tematik 6</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 6</desc>
+    <desc lang="en">Selection of music videos from Tématik 6</desc>
+    <desc lang="es">Selección de videoclips de Tématik 6</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 6</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Soca/tematik-002.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1155,17 +1150,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261204220000 +0000" stop="20261204222000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Reggae</title>
-    <title lang="en">Tematik Reggae</title>
-    <title lang="es">Tematik Reggae</title>
-    <title lang="pt">Tematik Reggae</title>
-    <desc lang="fr">Sélection de vidéo clips de Reggae</desc>
-    <desc lang="en">Selection of music videos from Reggae</desc>
-    <desc lang="es">Selección de videoclips de Reggae</desc>
-    <desc lang="pt">Seleção de videoclipes de Reggae</desc>
+    <title lang="fr">Tématik 7</title>
+    <title lang="en">Tematik 7</title>
+    <title lang="es">Tematik 7</title>
+    <title lang="pt">Tematik 7</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 7</desc>
+    <desc lang="en">Selection of music videos from Tématik 7</desc>
+    <desc lang="es">Selección de videoclips de Tématik 7</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 7</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Reggae/tematik-002.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1177,17 +1171,16 @@
     <title lang="fr">Le talk</title>
   </programme>
   <programme start="20261204222000 +0000" stop="20261204224000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Zouk</title>
-    <title lang="en">Tematik Zouk</title>
-    <title lang="es">Tematik Zouk</title>
-    <title lang="pt">Tematik Zouk</title>
-    <desc lang="fr">Sélection de vidéo clips de Zouk</desc>
-    <desc lang="en">Selection of music videos from Zouk</desc>
-    <desc lang="es">Selección de videoclips de Zouk</desc>
-    <desc lang="pt">Seleção de videoclipes de Zouk</desc>
+    <title lang="fr">Tématik 8</title>
+    <title lang="en">Tematik 8</title>
+    <title lang="es">Tematik 8</title>
+    <title lang="pt">Tematik 8</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 8</desc>
+    <desc lang="en">Selection of music videos from Tématik 8</desc>
+    <desc lang="es">Selección de videoclips de Tématik 8</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 8</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Zouk/tematik-002.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -1199,14 +1192,14 @@
     <title lang="fr">Actu Matin</title>
   </programme>
   <programme start="20261204224000 +0000" stop="20261204230000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Urban</title>
-    <title lang="en">Tematik Urban</title>
-    <title lang="es">Tematik Urban</title>
-    <title lang="pt">Tematik Urban</title>
-    <desc lang="fr">Sélection de vidéo clips de Urban</desc>
-    <desc lang="en">Selection of music videos from Urban</desc>
-    <desc lang="es">Selección de videoclips de Urban</desc>
-    <desc lang="pt">Seleção de videoclipes de Urban</desc>
+    <title lang="fr">Tématik 9</title>
+    <title lang="en">Tematik 9</title>
+    <title lang="es">Tematik 9</title>
+    <title lang="pt">Tematik 9</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 9</desc>
+    <desc lang="en">Selection of music videos from Tématik 9</desc>
+    <desc lang="es">Selección de videoclips de Tématik 9</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 9</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -3761,17 +3754,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261207070000 +0000" stop="20261207072000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Reggaeton</title>
-    <title lang="en">Tematik Reggaeton</title>
-    <title lang="es">Tematik Reggaeton</title>
-    <title lang="pt">Tematik Reggaeton</title>
-    <desc lang="fr">Sélection de vidéo clips de Reggaeton</desc>
-    <desc lang="en">Selection of music videos from Reggaeton</desc>
-    <desc lang="es">Selección de videoclips de Reggaeton</desc>
-    <desc lang="pt">Seleção de videoclipes de Reggaeton</desc>
+    <title lang="fr">Tématik 1</title>
+    <title lang="en">Tematik 1</title>
+    <title lang="es">Tematik 1</title>
+    <title lang="pt">Tematik 1</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 1</desc>
+    <desc lang="en">Selection of music videos from Tématik 1</desc>
+    <desc lang="es">Selección de videoclips de Tématik 1</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 1</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Reggaeton/tematik-001.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -3780,17 +3772,16 @@
     </rating>
   </programme>
   <programme start="20261207072000 +0000" stop="20261207074000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Kizomba</title>
-    <title lang="en">Tematik Kizomba</title>
-    <title lang="es">Tematik Kizomba</title>
-    <title lang="pt">Tematik Kizomba</title>
-    <desc lang="fr">Sélection de vidéo clips de Kizomba</desc>
-    <desc lang="en">Selection of music videos from Kizomba</desc>
-    <desc lang="es">Selección de videoclips de Kizomba</desc>
-    <desc lang="pt">Seleção de videoclipes de Kizomba</desc>
+    <title lang="fr">Tématik 2</title>
+    <title lang="en">Tematik 2</title>
+    <title lang="es">Tematik 2</title>
+    <title lang="pt">Tematik 2</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 2</desc>
+    <desc lang="en">Selection of music videos from Tématik 2</desc>
+    <desc lang="es">Selección de videoclips de Tématik 2</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 2</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Kizomba/tematik-001.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -3811,17 +3802,16 @@
     <title lang="fr">Actualités</title>
   </programme>
   <programme start="20261207074000 +0000" stop="20261207080000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik DanceHall</title>
-    <title lang="en">Tematik DanceHall</title>
-    <title lang="es">Tematik DanceHall</title>
-    <title lang="pt">Tematik DanceHall</title>
-    <desc lang="fr">Sélection de vidéo clips de DanceHall</desc>
-    <desc lang="en">Selection of music videos from DanceHall</desc>
-    <desc lang="es">Selección de videoclips de DanceHall</desc>
-    <desc lang="pt">Seleção de videoclipes de DanceHall</desc>
+    <title lang="fr">Tématik 3</title>
+    <title lang="en">Tematik 3</title>
+    <title lang="es">Tematik 3</title>
+    <title lang="pt">Tematik 3</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 3</desc>
+    <desc lang="en">Selection of music videos from Tématik 3</desc>
+    <desc lang="es">Selección de videoclips de Tématik 3</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 3</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/DanceHall/tematik-003.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -4165,17 +4155,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207142000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Kompa</title>
-    <title lang="en">Tematik Kompa</title>
-    <title lang="es">Tematik Kompa</title>
-    <title lang="pt">Tematik Kompa</title>
-    <desc lang="fr">Sélection de vidéo clips de Kompa</desc>
-    <desc lang="en">Selection of music videos from Kompa</desc>
-    <desc lang="es">Selección de videoclips de Kompa</desc>
-    <desc lang="pt">Seleção de videoclipes de Kompa</desc>
+    <title lang="fr">Tématik 4</title>
+    <title lang="en">Tematik 4</title>
+    <title lang="es">Tematik 4</title>
+    <title lang="pt">Tematik 4</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 4</desc>
+    <desc lang="en">Selection of music videos from Tématik 4</desc>
+    <desc lang="es">Selección de videoclips de Tématik 4</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 4</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Kompa/tematik-001.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -4184,17 +4173,16 @@
     </rating>
   </programme>
   <programme start="20261207142000 +0000" stop="20261207144000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik RitmikKaraib</title>
-    <title lang="en">Tematik RitmikKaraib</title>
-    <title lang="es">Tematik RitmikKaraib</title>
-    <title lang="pt">Tematik RitmikKaraib</title>
-    <desc lang="fr">Sélection de vidéo clips de RitmikKaraib</desc>
-    <desc lang="en">Selection of music videos from RitmikKaraib</desc>
-    <desc lang="es">Selección de videoclips de RitmikKaraib</desc>
-    <desc lang="pt">Seleção de videoclipes de RitmikKaraib</desc>
+    <title lang="fr">Tématik 5</title>
+    <title lang="en">Tematik 5</title>
+    <title lang="es">Tematik 5</title>
+    <title lang="pt">Tematik 5</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 5</desc>
+    <desc lang="en">Selection of music videos from Tématik 5</desc>
+    <desc lang="es">Selección de videoclips de Tématik 5</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 5</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/RitmikKaraib/GwoKa-001.jpg.png" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -4209,17 +4197,16 @@
     <title lang="fr">Le talk</title>
   </programme>
   <programme start="20261207144000 +0000" stop="20261207150000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Soca</title>
-    <title lang="en">Tematik Soca</title>
-    <title lang="es">Tematik Soca</title>
-    <title lang="pt">Tematik Soca</title>
-    <desc lang="fr">Sélection de vidéo clips de Soca</desc>
-    <desc lang="en">Selection of music videos from Soca</desc>
-    <desc lang="es">Selección de videoclips de Soca</desc>
-    <desc lang="pt">Seleção de videoclipes de Soca</desc>
+    <title lang="fr">Tématik 6</title>
+    <title lang="en">Tematik 6</title>
+    <title lang="es">Tematik 6</title>
+    <title lang="pt">Tematik 6</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 6</desc>
+    <desc lang="en">Selection of music videos from Tématik 6</desc>
+    <desc lang="es">Selección de videoclips de Tématik 6</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 6</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Soca/tematik-003.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -4644,17 +4631,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261207220000 +0000" stop="20261207222000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Afrobeat</title>
-    <title lang="en">Tematik Afrobeat</title>
-    <title lang="es">Tematik Afrobeat</title>
-    <title lang="pt">Tematik Afrobeat</title>
-    <desc lang="fr">Sélection de vidéo clips de Afrobeat</desc>
-    <desc lang="en">Selection of music videos from Afrobeat</desc>
-    <desc lang="es">Selección de videoclips de Afrobeat</desc>
-    <desc lang="pt">Seleção de videoclipes de Afrobeat</desc>
+    <title lang="fr">Tématik 7</title>
+    <title lang="en">Tematik 7</title>
+    <title lang="es">Tematik 7</title>
+    <title lang="pt">Tematik 7</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 7</desc>
+    <desc lang="en">Selection of music videos from Tématik 7</desc>
+    <desc lang="es">Selección de videoclips de Tématik 7</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 7</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Afrobeat/tematik-003.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -4666,17 +4652,16 @@
     <title lang="fr">Le talk</title>
   </programme>
   <programme start="20261207222000 +0000" stop="20261207224000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Zouk</title>
-    <title lang="en">Tematik Zouk</title>
-    <title lang="es">Tematik Zouk</title>
-    <title lang="pt">Tematik Zouk</title>
-    <desc lang="fr">Sélection de vidéo clips de Zouk</desc>
-    <desc lang="en">Selection of music videos from Zouk</desc>
-    <desc lang="es">Selección de videoclips de Zouk</desc>
-    <desc lang="pt">Seleção de videoclipes de Zouk</desc>
+    <title lang="fr">Tématik 8</title>
+    <title lang="en">Tematik 8</title>
+    <title lang="es">Tematik 8</title>
+    <title lang="pt">Tematik 8</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 8</desc>
+    <desc lang="en">Selection of music videos from Tématik 8</desc>
+    <desc lang="es">Selección de videoclips de Tématik 8</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 8</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Zouk/tematik-003.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -4688,14 +4673,14 @@
     <title lang="fr">Actu Matin</title>
   </programme>
   <programme start="20261207224000 +0000" stop="20261207230000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Sega</title>
-    <title lang="en">Tematik Sega</title>
-    <title lang="es">Tematik Sega</title>
-    <title lang="pt">Tematik Sega</title>
-    <desc lang="fr">Sélection de vidéo clips de Sega</desc>
-    <desc lang="en">Selection of music videos from Sega</desc>
-    <desc lang="es">Selección de videoclips de Sega</desc>
-    <desc lang="pt">Seleção de videoclipes de Sega</desc>
+    <title lang="fr">Tématik 9</title>
+    <title lang="en">Tematik 9</title>
+    <title lang="es">Tematik 9</title>
+    <title lang="pt">Tematik 9</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 9</desc>
+    <desc lang="en">Selection of music videos from Tématik 9</desc>
+    <desc lang="es">Selección de videoclips de Tématik 9</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 9</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -5053,17 +5038,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261208070000 +0000" stop="20261208072000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Reggaeton</title>
-    <title lang="en">Tematik Reggaeton</title>
-    <title lang="es">Tematik Reggaeton</title>
-    <title lang="pt">Tematik Reggaeton</title>
-    <desc lang="fr">Sélection de vidéo clips de Reggaeton</desc>
-    <desc lang="en">Selection of music videos from Reggaeton</desc>
-    <desc lang="es">Selección de videoclips de Reggaeton</desc>
-    <desc lang="pt">Seleção de videoclipes de Reggaeton</desc>
+    <title lang="fr">Tématik 1</title>
+    <title lang="en">Tematik 1</title>
+    <title lang="es">Tematik 1</title>
+    <title lang="pt">Tematik 1</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 1</desc>
+    <desc lang="en">Selection of music videos from Tématik 1</desc>
+    <desc lang="es">Selección de videoclips de Tématik 1</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 1</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Reggaeton/tematik-002.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -5078,17 +5062,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261208072000 +0000" stop="20261208074000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Kizomba</title>
-    <title lang="en">Tematik Kizomba</title>
-    <title lang="es">Tematik Kizomba</title>
-    <title lang="pt">Tematik Kizomba</title>
-    <desc lang="fr">Sélection de vidéo clips de Kizomba</desc>
-    <desc lang="en">Selection of music videos from Kizomba</desc>
-    <desc lang="es">Selección de videoclips de Kizomba</desc>
-    <desc lang="pt">Seleção de videoclipes de Kizomba</desc>
+    <title lang="fr">Tématik 2</title>
+    <title lang="en">Tematik 2</title>
+    <title lang="es">Tematik 2</title>
+    <title lang="pt">Tematik 2</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 2</desc>
+    <desc lang="en">Selection of music videos from Tématik 2</desc>
+    <desc lang="es">Selección de videoclips de Tématik 2</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 2</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Kizomba/tematik-002.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -5103,17 +5086,16 @@
     <title lang="fr">La loi de la vengeance</title>
   </programme>
   <programme start="20261208074000 +0000" stop="20261208080000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik DanceHall</title>
-    <title lang="en">Tematik DanceHall</title>
-    <title lang="es">Tematik DanceHall</title>
-    <title lang="pt">Tematik DanceHall</title>
-    <desc lang="fr">Sélection de vidéo clips de DanceHall</desc>
-    <desc lang="en">Selection of music videos from DanceHall</desc>
-    <desc lang="es">Selección de videoclips de DanceHall</desc>
-    <desc lang="pt">Seleção de videoclipes de DanceHall</desc>
+    <title lang="fr">Tématik 3</title>
+    <title lang="en">Tematik 3</title>
+    <title lang="es">Tematik 3</title>
+    <title lang="pt">Tematik 3</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 3</desc>
+    <desc lang="en">Selection of music videos from Tématik 3</desc>
+    <desc lang="es">Selección de videoclips de Tématik 3</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 3</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/DanceHall/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -5463,17 +5445,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261208140000 +0000" stop="20261208142000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Kompa</title>
-    <title lang="en">Tematik Kompa</title>
-    <title lang="es">Tematik Kompa</title>
-    <title lang="pt">Tematik Kompa</title>
-    <desc lang="fr">Sélection de vidéo clips de Kompa</desc>
-    <desc lang="en">Selection of music videos from Kompa</desc>
-    <desc lang="es">Selección de videoclips de Kompa</desc>
-    <desc lang="pt">Seleção de videoclipes de Kompa</desc>
+    <title lang="fr">Tématik 4</title>
+    <title lang="en">Tematik 4</title>
+    <title lang="es">Tematik 4</title>
+    <title lang="pt">Tematik 4</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 4</desc>
+    <desc lang="en">Selection of music videos from Tématik 4</desc>
+    <desc lang="es">Selección de videoclips de Tématik 4</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 4</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Kompa/tematik-002.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -5482,17 +5463,16 @@
     </rating>
   </programme>
   <programme start="20261208142000 +0000" stop="20261208144000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik RitmikKaraib</title>
-    <title lang="en">Tematik RitmikKaraib</title>
-    <title lang="es">Tematik RitmikKaraib</title>
-    <title lang="pt">Tematik RitmikKaraib</title>
-    <desc lang="fr">Sélection de vidéo clips de RitmikKaraib</desc>
-    <desc lang="en">Selection of music videos from RitmikKaraib</desc>
-    <desc lang="es">Selección de videoclips de RitmikKaraib</desc>
-    <desc lang="pt">Seleção de videoclipes de RitmikKaraib</desc>
+    <title lang="fr">Tématik 5</title>
+    <title lang="en">Tematik 5</title>
+    <title lang="es">Tematik 5</title>
+    <title lang="pt">Tematik 5</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 5</desc>
+    <desc lang="en">Selection of music videos from Tématik 5</desc>
+    <desc lang="es">Selección de videoclips de Tématik 5</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 5</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/RitmikKaraib/GwoKa-002.jpg.png" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -5507,17 +5487,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261208144000 +0000" stop="20261208150000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Soca</title>
-    <title lang="en">Tematik Soca</title>
-    <title lang="es">Tematik Soca</title>
-    <title lang="pt">Tematik Soca</title>
-    <desc lang="fr">Sélection de vidéo clips de Soca</desc>
-    <desc lang="en">Selection of music videos from Soca</desc>
-    <desc lang="es">Selección de videoclips de Soca</desc>
-    <desc lang="pt">Seleção de videoclipes de Soca</desc>
+    <title lang="fr">Tématik 6</title>
+    <title lang="en">Tematik 6</title>
+    <title lang="es">Tematik 6</title>
+    <title lang="pt">Tematik 6</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 6</desc>
+    <desc lang="en">Selection of music videos from Tématik 6</desc>
+    <desc lang="es">Selección de videoclips de Tématik 6</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 6</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Soca/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -5957,17 +5936,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261208220000 +0000" stop="20261208222000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Afrobeat</title>
-    <title lang="en">Tematik Afrobeat</title>
-    <title lang="es">Tematik Afrobeat</title>
-    <title lang="pt">Tematik Afrobeat</title>
-    <desc lang="fr">Sélection de vidéo clips de Afrobeat</desc>
-    <desc lang="en">Selection of music videos from Afrobeat</desc>
-    <desc lang="es">Selección de videoclips de Afrobeat</desc>
-    <desc lang="pt">Seleção de videoclipes de Afrobeat</desc>
+    <title lang="fr">Tématik 7</title>
+    <title lang="en">Tematik 7</title>
+    <title lang="es">Tematik 7</title>
+    <title lang="pt">Tematik 7</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 7</desc>
+    <desc lang="en">Selection of music videos from Tématik 7</desc>
+    <desc lang="es">Selección de videoclips de Tématik 7</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 7</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Afrobeat/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -5979,17 +5957,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261208222000 +0000" stop="20261208224000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Zouk</title>
-    <title lang="en">Tematik Zouk</title>
-    <title lang="es">Tematik Zouk</title>
-    <title lang="pt">Tematik Zouk</title>
-    <desc lang="fr">Sélection de vidéo clips de Zouk</desc>
-    <desc lang="en">Selection of music videos from Zouk</desc>
-    <desc lang="es">Selección de videoclips de Zouk</desc>
-    <desc lang="pt">Seleção de videoclipes de Zouk</desc>
+    <title lang="fr">Tématik 8</title>
+    <title lang="en">Tematik 8</title>
+    <title lang="es">Tematik 8</title>
+    <title lang="pt">Tematik 8</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 8</desc>
+    <desc lang="en">Selection of music videos from Tématik 8</desc>
+    <desc lang="es">Selección de videoclips de Tématik 8</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 8</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Zouk/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -6001,14 +5978,14 @@
     <title lang="fr">Actu Matin</title>
   </programme>
   <programme start="20261208224000 +0000" stop="20261208230000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Sega</title>
-    <title lang="en">Tematik Sega</title>
-    <title lang="es">Tematik Sega</title>
-    <title lang="pt">Tematik Sega</title>
-    <desc lang="fr">Sélection de vidéo clips de Sega</desc>
-    <desc lang="en">Selection of music videos from Sega</desc>
-    <desc lang="es">Selección de videoclips de Sega</desc>
-    <desc lang="pt">Seleção de videoclipes de Sega</desc>
+    <title lang="fr">Tématik 9</title>
+    <title lang="en">Tematik 9</title>
+    <title lang="es">Tematik 9</title>
+    <title lang="pt">Tematik 9</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 9</desc>
+    <desc lang="en">Selection of music videos from Tématik 9</desc>
+    <desc lang="es">Selección de videoclips de Tématik 9</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 9</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -6369,17 +6346,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261209070000 +0000" stop="20261209072000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Reggaeton</title>
-    <title lang="en">Tematik Reggaeton</title>
-    <title lang="es">Tematik Reggaeton</title>
-    <title lang="pt">Tematik Reggaeton</title>
-    <desc lang="fr">Sélection de vidéo clips de Reggaeton</desc>
-    <desc lang="en">Selection of music videos from Reggaeton</desc>
-    <desc lang="es">Selección de videoclips de Reggaeton</desc>
-    <desc lang="pt">Seleção de videoclipes de Reggaeton</desc>
+    <title lang="fr">Tématik 1</title>
+    <title lang="en">Tematik 1</title>
+    <title lang="es">Tematik 1</title>
+    <title lang="pt">Tematik 1</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 1</desc>
+    <desc lang="en">Selection of music videos from Tématik 1</desc>
+    <desc lang="es">Selección de videoclips de Tématik 1</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 1</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Reggaeton/tematik-003.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -6388,17 +6364,16 @@
     </rating>
   </programme>
   <programme start="20261209072000 +0000" stop="20261209074000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Kizomba</title>
-    <title lang="en">Tematik Kizomba</title>
-    <title lang="es">Tematik Kizomba</title>
-    <title lang="pt">Tematik Kizomba</title>
-    <desc lang="fr">Sélection de vidéo clips de Kizomba</desc>
-    <desc lang="en">Selection of music videos from Kizomba</desc>
-    <desc lang="es">Selección de videoclips de Kizomba</desc>
-    <desc lang="pt">Seleção de videoclipes de Kizomba</desc>
+    <title lang="fr">Tématik 2</title>
+    <title lang="en">Tematik 2</title>
+    <title lang="es">Tematik 2</title>
+    <title lang="pt">Tematik 2</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 2</desc>
+    <desc lang="en">Selection of music videos from Tématik 2</desc>
+    <desc lang="es">Selección de videoclips de Tématik 2</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 2</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Kizomba/tematik-003.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -6419,17 +6394,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261209074000 +0000" stop="20261209080000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik DanceHall</title>
-    <title lang="en">Tematik DanceHall</title>
-    <title lang="es">Tematik DanceHall</title>
-    <title lang="pt">Tematik DanceHall</title>
-    <desc lang="fr">Sélection de vidéo clips de DanceHall</desc>
-    <desc lang="en">Selection of music videos from DanceHall</desc>
-    <desc lang="es">Selección de videoclips de DanceHall</desc>
-    <desc lang="pt">Seleção de videoclipes de DanceHall</desc>
+    <title lang="fr">Tématik 3</title>
+    <title lang="en">Tematik 3</title>
+    <title lang="es">Tematik 3</title>
+    <title lang="pt">Tematik 3</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 3</desc>
+    <desc lang="en">Selection of music videos from Tématik 3</desc>
+    <desc lang="es">Selección de videoclips de Tématik 3</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 3</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/DanceHall/tematik-005.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -6773,17 +6747,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261209140000 +0000" stop="20261209142000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Kompa</title>
-    <title lang="en">Tematik Kompa</title>
-    <title lang="es">Tematik Kompa</title>
-    <title lang="pt">Tematik Kompa</title>
-    <desc lang="fr">Sélection de vidéo clips de Kompa</desc>
-    <desc lang="en">Selection of music videos from Kompa</desc>
-    <desc lang="es">Selección de videoclips de Kompa</desc>
-    <desc lang="pt">Seleção de videoclipes de Kompa</desc>
+    <title lang="fr">Tématik 4</title>
+    <title lang="en">Tematik 4</title>
+    <title lang="es">Tematik 4</title>
+    <title lang="pt">Tematik 4</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 4</desc>
+    <desc lang="en">Selection of music videos from Tématik 4</desc>
+    <desc lang="es">Selección de videoclips de Tématik 4</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 4</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Kompa/tematik-003.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -6792,17 +6765,16 @@
     </rating>
   </programme>
   <programme start="20261209142000 +0000" stop="20261209144000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik RitmikKaraib</title>
-    <title lang="en">Tematik RitmikKaraib</title>
-    <title lang="es">Tematik RitmikKaraib</title>
-    <title lang="pt">Tematik RitmikKaraib</title>
-    <desc lang="fr">Sélection de vidéo clips de RitmikKaraib</desc>
-    <desc lang="en">Selection of music videos from RitmikKaraib</desc>
-    <desc lang="es">Selección de videoclips de RitmikKaraib</desc>
-    <desc lang="pt">Seleção de videoclipes de RitmikKaraib</desc>
+    <title lang="fr">Tématik 5</title>
+    <title lang="en">Tematik 5</title>
+    <title lang="es">Tematik 5</title>
+    <title lang="pt">Tematik 5</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 5</desc>
+    <desc lang="en">Selection of music videos from Tématik 5</desc>
+    <desc lang="es">Selección de videoclips de Tématik 5</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 5</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/RitmikKaraib/GwoKa-003.jpg.png" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -6820,17 +6792,16 @@
     <title lang="fr">Le talk</title>
   </programme>
   <programme start="20261209144000 +0000" stop="20261209150000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Soca</title>
-    <title lang="en">Tematik Soca</title>
-    <title lang="es">Tematik Soca</title>
-    <title lang="pt">Tematik Soca</title>
-    <desc lang="fr">Sélection de vidéo clips de Soca</desc>
-    <desc lang="en">Selection of music videos from Soca</desc>
-    <desc lang="es">Selección de videoclips de Soca</desc>
-    <desc lang="pt">Seleção de videoclipes de Soca</desc>
+    <title lang="fr">Tématik 6</title>
+    <title lang="en">Tematik 6</title>
+    <title lang="es">Tematik 6</title>
+    <title lang="pt">Tematik 6</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 6</desc>
+    <desc lang="en">Selection of music videos from Tématik 6</desc>
+    <desc lang="es">Selección de videoclips de Tématik 6</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 6</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Soca/tematik-005.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -7270,17 +7241,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261209220000 +0000" stop="20261209222000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Afrobeat</title>
-    <title lang="en">Tematik Afrobeat</title>
-    <title lang="es">Tematik Afrobeat</title>
-    <title lang="pt">Tematik Afrobeat</title>
-    <desc lang="fr">Sélection de vidéo clips de Afrobeat</desc>
-    <desc lang="en">Selection of music videos from Afrobeat</desc>
-    <desc lang="es">Selección de videoclips de Afrobeat</desc>
-    <desc lang="pt">Seleção de videoclipes de Afrobeat</desc>
+    <title lang="fr">Tématik 7</title>
+    <title lang="en">Tematik 7</title>
+    <title lang="es">Tematik 7</title>
+    <title lang="pt">Tematik 7</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 7</desc>
+    <desc lang="en">Selection of music videos from Tématik 7</desc>
+    <desc lang="es">Selección de videoclips de Tématik 7</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 7</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Afrobeat/tematik-005.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -7292,17 +7262,16 @@
     <title lang="fr">Le talk</title>
   </programme>
   <programme start="20261209222000 +0000" stop="20261209224000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Zouk</title>
-    <title lang="en">Tematik Zouk</title>
-    <title lang="es">Tematik Zouk</title>
-    <title lang="pt">Tematik Zouk</title>
-    <desc lang="fr">Sélection de vidéo clips de Zouk</desc>
-    <desc lang="en">Selection of music videos from Zouk</desc>
-    <desc lang="es">Selección de videoclips de Zouk</desc>
-    <desc lang="pt">Seleção de videoclipes de Zouk</desc>
+    <title lang="fr">Tématik 8</title>
+    <title lang="en">Tematik 8</title>
+    <title lang="es">Tematik 8</title>
+    <title lang="pt">Tematik 8</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 8</desc>
+    <desc lang="en">Selection of music videos from Tématik 8</desc>
+    <desc lang="es">Selección de videoclips de Tématik 8</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 8</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Zouk/tematik-005.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -7314,14 +7283,14 @@
     <title lang="fr">Actu Matin</title>
   </programme>
   <programme start="20261209224000 +0000" stop="20261209230000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Sega</title>
-    <title lang="en">Tematik Sega</title>
-    <title lang="es">Tematik Sega</title>
-    <title lang="pt">Tematik Sega</title>
-    <desc lang="fr">Sélection de vidéo clips de Sega</desc>
-    <desc lang="en">Selection of music videos from Sega</desc>
-    <desc lang="es">Selección de videoclips de Sega</desc>
-    <desc lang="pt">Seleção de videoclipes de Sega</desc>
+    <title lang="fr">Tématik 9</title>
+    <title lang="en">Tematik 9</title>
+    <title lang="es">Tematik 9</title>
+    <title lang="pt">Tematik 9</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 9</desc>
+    <desc lang="en">Selection of music videos from Tématik 9</desc>
+    <desc lang="es">Selección de videoclips de Tématik 9</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 9</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
@@ -7679,17 +7648,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261210070000 +0000" stop="20261210072000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Reggaeton</title>
-    <title lang="en">Tematik Reggaeton</title>
-    <title lang="es">Tematik Reggaeton</title>
-    <title lang="pt">Tematik Reggaeton</title>
-    <desc lang="fr">Sélection de vidéo clips de Reggaeton</desc>
-    <desc lang="en">Selection of music videos from Reggaeton</desc>
-    <desc lang="es">Selección de videoclips de Reggaeton</desc>
-    <desc lang="pt">Seleção de videoclipes de Reggaeton</desc>
+    <title lang="fr">Tématik 1</title>
+    <title lang="en">Tematik 1</title>
+    <title lang="es">Tematik 1</title>
+    <title lang="pt">Tematik 1</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 1</desc>
+    <desc lang="en">Selection of music videos from Tématik 1</desc>
+    <desc lang="es">Selección de videoclips de Tématik 1</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 1</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Reggaeton/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -7704,17 +7672,16 @@
     <title lang="fr">La loi de la vengeance</title>
   </programme>
   <programme start="20261210072000 +0000" stop="20261210074000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Kizomba</title>
-    <title lang="en">Tematik Kizomba</title>
-    <title lang="es">Tematik Kizomba</title>
-    <title lang="pt">Tematik Kizomba</title>
-    <desc lang="fr">Sélection de vidéo clips de Kizomba</desc>
-    <desc lang="en">Selection of music videos from Kizomba</desc>
-    <desc lang="es">Selección de videoclips de Kizomba</desc>
-    <desc lang="pt">Seleção de videoclipes de Kizomba</desc>
+    <title lang="fr">Tématik 2</title>
+    <title lang="en">Tematik 2</title>
+    <title lang="es">Tematik 2</title>
+    <title lang="pt">Tematik 2</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 2</desc>
+    <desc lang="en">Selection of music videos from Tématik 2</desc>
+    <desc lang="es">Selección de videoclips de Tématik 2</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 2</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Kizomba/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -7732,17 +7699,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261210074000 +0000" stop="20261210080000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik DanceHall</title>
-    <title lang="en">Tematik DanceHall</title>
-    <title lang="es">Tematik DanceHall</title>
-    <title lang="pt">Tematik DanceHall</title>
-    <desc lang="fr">Sélection de vidéo clips de DanceHall</desc>
-    <desc lang="en">Selection of music videos from DanceHall</desc>
-    <desc lang="es">Selección de videoclips de DanceHall</desc>
-    <desc lang="pt">Seleção de videoclipes de DanceHall</desc>
+    <title lang="fr">Tématik 3</title>
+    <title lang="en">Tematik 3</title>
+    <title lang="es">Tematik 3</title>
+    <title lang="pt">Tematik 3</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 3</desc>
+    <desc lang="en">Selection of music videos from Tématik 3</desc>
+    <desc lang="es">Selección de videoclips de Tématik 3</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 3</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/DanceHall/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -8092,17 +8058,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261210140000 +0000" stop="20261210142000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Kompa</title>
-    <title lang="en">Tematik Kompa</title>
-    <title lang="es">Tematik Kompa</title>
-    <title lang="pt">Tematik Kompa</title>
-    <desc lang="fr">Sélection de vidéo clips de Kompa</desc>
-    <desc lang="en">Selection of music videos from Kompa</desc>
-    <desc lang="es">Selección de videoclips de Kompa</desc>
-    <desc lang="pt">Seleção de videoclipes de Kompa</desc>
+    <title lang="fr">Tématik 4</title>
+    <title lang="en">Tematik 4</title>
+    <title lang="es">Tematik 4</title>
+    <title lang="pt">Tematik 4</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 4</desc>
+    <desc lang="en">Selection of music videos from Tématik 4</desc>
+    <desc lang="es">Selección de videoclips de Tématik 4</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 4</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Kompa/tematik-004.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -8111,17 +8076,16 @@
     </rating>
   </programme>
   <programme start="20261210142000 +0000" stop="20261210144000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik RitmikKaraib</title>
-    <title lang="en">Tematik RitmikKaraib</title>
-    <title lang="es">Tematik RitmikKaraib</title>
-    <title lang="pt">Tematik RitmikKaraib</title>
-    <desc lang="fr">Sélection de vidéo clips de RitmikKaraib</desc>
-    <desc lang="en">Selection of music videos from RitmikKaraib</desc>
-    <desc lang="es">Selección de videoclips de RitmikKaraib</desc>
-    <desc lang="pt">Seleção de videoclipes de RitmikKaraib</desc>
+    <title lang="fr">Tématik 5</title>
+    <title lang="en">Tematik 5</title>
+    <title lang="es">Tematik 5</title>
+    <title lang="pt">Tematik 5</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 5</desc>
+    <desc lang="en">Selection of music videos from Tématik 5</desc>
+    <desc lang="es">Selección de videoclips de Tématik 5</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 5</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/RitmikKaraib/GwoKa-004.jpg.png" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -8136,17 +8100,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261210144000 +0000" stop="20261210150000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Soca</title>
-    <title lang="en">Tematik Soca</title>
-    <title lang="es">Tematik Soca</title>
-    <title lang="pt">Tematik Soca</title>
-    <desc lang="fr">Sélection de vidéo clips de Soca</desc>
-    <desc lang="en">Selection of music videos from Soca</desc>
-    <desc lang="es">Selección de videoclips de Soca</desc>
-    <desc lang="pt">Seleção de videoclipes de Soca</desc>
+    <title lang="fr">Tématik 6</title>
+    <title lang="en">Tematik 6</title>
+    <title lang="es">Tematik 6</title>
+    <title lang="pt">Tematik 6</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 6</desc>
+    <desc lang="en">Selection of music videos from Tématik 6</desc>
+    <desc lang="es">Selección de videoclips de Tématik 6</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 6</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Soca/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -8571,17 +8534,16 @@
     <title lang="fr">La chaîne publique du Rwanda</title>
   </programme>
   <programme start="20261210220000 +0000" stop="20261210222000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Afrobeat</title>
-    <title lang="en">Tematik Afrobeat</title>
-    <title lang="es">Tematik Afrobeat</title>
-    <title lang="pt">Tematik Afrobeat</title>
-    <desc lang="fr">Sélection de vidéo clips de Afrobeat</desc>
-    <desc lang="en">Selection of music videos from Afrobeat</desc>
-    <desc lang="es">Selección de videoclips de Afrobeat</desc>
-    <desc lang="pt">Seleção de videoclipes de Afrobeat</desc>
+    <title lang="fr">Tématik 7</title>
+    <title lang="en">Tematik 7</title>
+    <title lang="es">Tematik 7</title>
+    <title lang="pt">Tematik 7</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 7</desc>
+    <desc lang="en">Selection of music videos from Tématik 7</desc>
+    <desc lang="es">Selección de videoclips de Tématik 7</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 7</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Afrobeat/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -8593,17 +8555,16 @@
     <title lang="fr">Informations</title>
   </programme>
   <programme start="20261210222000 +0000" stop="20261210224000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Zouk</title>
-    <title lang="en">Tematik Zouk</title>
-    <title lang="es">Tematik Zouk</title>
-    <title lang="pt">Tematik Zouk</title>
-    <desc lang="fr">Sélection de vidéo clips de Zouk</desc>
-    <desc lang="en">Selection of music videos from Zouk</desc>
-    <desc lang="es">Selección de videoclips de Zouk</desc>
-    <desc lang="pt">Seleção de videoclipes de Zouk</desc>
+    <title lang="fr">Tématik 8</title>
+    <title lang="en">Tematik 8</title>
+    <title lang="es">Tematik 8</title>
+    <title lang="pt">Tematik 8</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 8</desc>
+    <desc lang="en">Selection of music videos from Tématik 8</desc>
+    <desc lang="es">Selección de videoclips de Tématik 8</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 8</desc>
     <category>music</category>
     <length units="minutes">20</length>
-    <icon src="http://www.tmacaraibes.com/images/tematik/Zouk/tematik-006.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -8615,14 +8576,14 @@
     <title lang="fr">Actu Matin</title>
   </programme>
   <programme start="20261210224000 +0000" stop="20261210230000 +0000" channel="TMA.gp@SD">
-    <title lang="fr">Tématik Sega</title>
-    <title lang="en">Tematik Sega</title>
-    <title lang="es">Tematik Sega</title>
-    <title lang="pt">Tematik Sega</title>
-    <desc lang="fr">Sélection de vidéo clips de Sega</desc>
-    <desc lang="en">Selection of music videos from Sega</desc>
-    <desc lang="es">Selección de videoclips de Sega</desc>
-    <desc lang="pt">Seleção de videoclipes de Sega</desc>
+    <title lang="fr">Tématik 9</title>
+    <title lang="en">Tematik 9</title>
+    <title lang="es">Tematik 9</title>
+    <title lang="pt">Tematik 9</title>
+    <desc lang="fr">Sélection de vidéo clips de Tématik 9</desc>
+    <desc lang="en">Selection of music videos from Tématik 9</desc>
+    <desc lang="es">Selección de videoclips de Tématik 9</desc>
+    <desc lang="pt">Seleção de videoclipes de Tématik 9</desc>
     <category>music</category>
     <length units="minutes">20</length>
     <rating system="CSA">
