@@ -13884,8 +13884,7 @@
     </rating>
   </programme>
   <channel id="BabyTV.de@SD">
-    <display-name>Baby TV</display-name>
-  <display-name>DE baby</display-name><display-name>DE Baby TV</display-name><!--dispatcharr-equivalent-ids-v1:5b226261627974762e6465222c224261627954562e6465405344225d--></channel>
+    <display-name>DE baby</display-name><display-name>DE Baby TV</display-name><!--dispatcharr-equivalent-ids-v1:5b226261627974762e6465222c224261627954562e6465405344225d--></channel>
   <programme start="20261203235800 +0000" stop="20261204000200 +0000" channel="BabyTV.de@SD">
     <title lang="de">Schließe deine Augen</title>
     <desc lang="de">Es wird entspannende Musik gespielt, um dabei zu helfen, friedlich einzuschlafen.</desc>
@@ -49747,8 +49746,7 @@
     <country lang="de">US</country>
   </programme>
   <channel id="DiscoveryChannel.de@SD">
-    <display-name>Discovery Channel</display-name>
-  <display-name>DE Discovery Channel</display-name><display-name>DE Discovery Channel 4K</display-name><display-name>DE Discovery Channel HD</display-name><!--dispatcharr-equivalent-ids-v1:5b22646973636f766572796368616e6e656c2e6465222c22446973636f766572794368616e6e656c2e6465405344225d--></channel>
+    <display-name>DE Discovery Channel</display-name><display-name>DE Discovery Channel 4K</display-name><display-name>DE Discovery Channel HD</display-name><!--dispatcharr-equivalent-ids-v1:5b22646973636f766572796368616e6e656c2e6465222c22446973636f766572794368616e6e656c2e6465405344225d--></channel>
   <programme start="20261203235100 +0000" stop="20261204003800 +0000" channel="DiscoveryChannel.de@SD">
     <title lang="de">Der gefährlichste Job Alaskas</title>
     <sub-title lang="de">Kran außer Kontrolle</sub-title>
@@ -81519,15 +81517,15 @@
   <display-name>DE Kabel 1 [KABEL EINS] 4K</display-name><display-name>DE Kabel 1 [KABEL EINS] HD</display-name><!--dispatcharr-equivalent-ids-v1:5b226b6162656c312e6465222c226b6162656c65696e732e6465404765726d616e79225d--></channel>
   <programme start="20261203231800 +0000" stop="20261204005800 +0000" channel="kabeleins.de@Germany">
     <title lang="de">Morlock Motors - Big Deals im Westerwald</title>
-    <sub-title lang="de">Startklar für Amerika? In Peterslahr gerät der Plan ins Stocken</sub-title>
-    <desc lang="de">Michael Manousakis plant eine US-Bergungstour mit 18 Schraubern. In Peterslahr gibt es jedoch Probleme mit seinem Flugzeug und den Behörden. Während Günther mit seinem Twingo strandet, versucht Neuzugang Mika, das Schrottplatz-Chaos zu ordnen.</desc>
+    <sub-title lang="de">Kein Prüfer, wenig Zeit: Können die Morlocks den USA-Trip retten?</sub-title>
+    <desc lang="de">Der USA-Trip droht zu platzen: Die Beech ist fast repariert, doch ein Prüfer ist nicht in Sicht. Die Morlocks improvisieren und fliegen die Verstärkung ein. In Alabama wartet ein blind gekaufter Oshkosh-Knicklenker mit 450 PS, der seit fast zwei Jahrzehnten ungeschützt auf einem alten Militärgelände steht. Kann das Team den Koloss rechtzeitig fahrtüchtig machen und zum Hafen in Georgia bringen? Die Schiffspassage ist bereits gebucht.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Dokumentation</category>
     <category lang="de">Auto</category>
     <country lang="de">DE</country>
-    <episode-num system="xmltv_ns">4.4.0/1</episode-num>
-    <episode-num system="onscreen">S05E05</episode-num>
+    <episode-num system="xmltv_ns">4.5.0/1</episode-num>
+    <episode-num system="onscreen">S05E06</episode-num>
   </programme>
   <programme start="20261204005800 +0000" stop="20261204010100 +0000" channel="kabeleins.de@Germany">
     <title lang="de">Kabel Eins :newstime</title>
@@ -95284,13 +95282,18 @@
   </programme>
   <programme start="20261205061000 +0000" stop="20261205063500 +0000" channel="MSGOLF1.de@SD">
     <title lang="de">Duell um Europas Krone - die Story des Race to Dubai 2026</title>
+    <sub-title lang="de">Highlights Duell um Europas Krone - die Story des Race to Dubai 2026</sub-title>
     <desc lang="de">Drei Spieler, ein Titel: Rory McIlroy, Eugenio Chacarra und Patrick Reed kämpfen um die Nummer 1 Europas. Mit exklusiven Interviews und Blicken hinter die Kulissen zeigt die Doku ihren Weg durch die Saison bis zum Showdown in Dubai, wo McIlroy seinen 8. Titel holt und Montgomeries Rekord einstellt.</desc>
+    <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
+    <country lang="de">GB</country>
   </programme>
   <programme start="20261205063500 +0000" stop="20261205090000 +0000" channel="MSGOLF1.de@SD">
     <title lang="de">Simmons Bank Championship - Tag 4, Teil 1</title>
-    <desc lang="de">Simmons Bank Championship - Tag 4, Teil 1, PGA TOUR Champions, Simmons Bank Championship</desc>
+    <sub-title lang="de">Simmons Bank Championship - Tag 3, Teil 1</sub-title>
+    <desc lang="de">Die PGA Tour Champions ist eine nordamerikanische Turnierserie für professionelle Golfspieler.</desc>
+    <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
   </programme>
@@ -95312,9 +95315,11 @@
   </programme>
   <programme start="20261205144500 +0000" stop="20261205170000 +0000" channel="MSGOLF1.de@SD">
     <title lang="de">MS Golf: Momentan kein Programm</title>
+    <desc lang="de">Momentan ist kein Programm geplant.</desc>
     <date>20180101</date>
-    <category lang="de">300-Sport</category>
-    <category lang="de">Sport</category>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205170000 +0000" stop="20261205203500 +0000" channel="MSGOLF1.de@SD">
     <title lang="de">LIVE: Hero World Challenge - Tag 3</title>
@@ -95326,9 +95331,11 @@
   </programme>
   <programme start="20261205203500 +0000" stop="20261206010000 +0000" channel="MSGOLF1.de@SD">
     <title lang="de">MS Golf: Momentan kein Programm</title>
+    <desc lang="de">Momentan ist kein Programm geplant.</desc>
     <date>20180101</date>
-    <category lang="de">300-Sport</category>
-    <category lang="de">Sport</category>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <country lang="de">DE</country>
   </programme>
   <channel id="MSGOLF2.de@SD">
     <display-name>MS GOLF 2</display-name>
@@ -95647,9 +95654,13 @@
   </programme>
   <programme start="20261205041500 +0000" stop="20261205050000 +0000" channel="MSSport.de@SD">
     <title lang="de">#EishockeyDeutschland - Neue Impulse</title>
+    <sub-title lang="de">Neue Impulse</sub-title>
     <desc lang="de">Einiges ist neu im deutschen Eishockey, besonders beim DEB. Wir durften sowohl bei der Frauen-WM als auch beim Deutschland Cup nah an den deutschen Teams dran sein, und sie über das gesamte Turnier hinweg begleiten. Ob neue Gesichter, wie André Rankel oder Max Calce, ein neuer Turniermodus bei der Frauen-WM mit neuen Chancen, unvergessliche Siege und bittere Niederlagen - wir waren dabei und bring</desc>
+    <date>20260101</date>
     <category lang="de">300-Sport</category>
-    <category lang="de">Fußball</category>
+    <category lang="de">Sport</category>
+    <episode-num system="xmltv_ns">4.2.0/1</episode-num>
+    <episode-num system="onscreen">S05E03</episode-num>
   </programme>
   <programme start="20261205050000 +0000" stop="20261205074500 +0000" channel="MSSport.de@SD">
     <title lang="de">Löwen Frankfurt - Kölner Haie</title>
@@ -120434,12 +120445,51 @@
   <programme start="20261204131300 +0000" stop="20261204134700 +0000" channel="OK54.de@SD">
     <title lang="de">Kleinstadtheld*innen</title>
   </programme>
-  <programme start="20261204134700 +0000" stop="20261204183000 +0000" channel="OK54.de@SD">
+  <programme start="20261204134700 +0000" stop="20261204140000 +0000" channel="OK54.de@SD">
     <title lang="de">sportRadar</title>
     <desc lang="de">Schnelligkeit, Präzision und Taktik - beim Fechten kommt es auf jede Berwegung an! Doch was macht diesen Sport eigentlich aus? Wie sieht das Training aus und was braucht es eigentlich um erfolgreich zu sein? Die Fechten-Abteilung des PST Trier hat uns mal in ihr Training reinschnuppern lassen und uns einige Fragen beantwortet.</desc>
   </programme>
-  <programme start="20261204183000 +0000" stop="20261205120000 +0000" channel="OK54.de@SD">
+  <programme start="20261204140000 +0000" stop="20261204142600 +0000" channel="OK54.de@SD">
+    <title lang="de">Objektiv - Menschen, Leben, RLP (160)</title>
+    <desc lang="de">- Museumsbahnhof Asbach: Engagement für die Geschichte bringt Bewegung in alte Loks - Der einfache Alltag kann so interessant sein - Besuch in einem alten Haus in Pirmasens - Er beobachtet uns und rollt die Augen - Legende vom Augenroller in Koblenz</desc>
+  </programme>
+  <programme start="20261204142600 +0000" stop="20261204150800 +0000" channel="OK54.de@SD">
+    <title lang="de">Kleinstadtheld*innen</title>
+  </programme>
+  <programme start="20261204150800 +0000" stop="20261204154500 +0000" channel="OK54.de@SD">
+    <title lang="de">Kleinstadtheld*innen</title>
+  </programme>
+  <programme start="20261204154500 +0000" stop="20261204183000 +0000" channel="OK54.de@SD">
+    <title lang="de">sportRadar</title>
+    <desc lang="de">Schnelligkeit, Präzision und Taktik - beim Fechten kommt es auf jede Berwegung an! Doch was macht diesen Sport eigentlich aus? Wie sieht das Training aus und was braucht es eigentlich um erfolgreich zu sein? Die Fechten-Abteilung des PST Trier hat uns mal in ihr Training reinschnuppern lassen und uns einige Fragen beantwortet.</desc>
+  </programme>
+  <programme start="20261204183000 +0000" stop="20261204230000 +0000" channel="OK54.de@SD">
     <title lang="de">Programmfenster Bitburg/Wittlich</title>
+  </programme>
+  <programme start="20261204230000 +0000" stop="20261205000000 +0000" channel="OK54.de@SD">
+    <title lang="de">Pop10</title>
+  </programme>
+  <programme start="20261205000000 +0000" stop="20261205005000 +0000" channel="OK54.de@SD">
+    <title lang="de">54musik: Musik im Theater</title>
+    <desc lang="de">Konzertpianist Christian Strauß spielt im Rahmen des "THEATERnachSOMMERs" Werke aus Barock, Klassik und Romantik im Idar-Obersteiner Stadttheater. Aufgewachsen ist der Ausnahmekünstler in Niederwörresbach. Sein Klavierstudium bei Prof. Lidia Grychtolowna an der Musikhochschule in Mainz beendete er mit dem Konzertexamen. Weitere Studien führten ihn u.a. zu Bruno Leonardo Gelber (Monte Carlo). Strauß ist Preisträger internationaler Musikwettbewerbe und konzertiert im In- und Ausland. Auszüge Konzertaufzeichnung aus dem Stadttheater Idar-Oberstein vom 15. Oktober 2017.</desc>
+  </programme>
+  <programme start="20261205005000 +0000" stop="20261205005500 +0000" channel="OK54.de@SD">
+    <title lang="de">Schumann Toccata C-Dur - Frank Dupree</title>
+  </programme>
+  <programme start="20261205005500 +0000" stop="20261205013600 +0000" channel="OK54.de@SD">
+    <title lang="de">54musik: Lea Reichel</title>
+    <desc lang="de">Für ihr Abschlussprojekt strebt Lea Reichel danach Stücke zu komponieren, die berühren, Tiefe haben und ihrer Persönlichkeit entsprechen. Die Musik der Sängerin soll zugänglich sein, aber gleichzeitig Raum für Improvisation und Entfaltung der einzelnen Musiker*innen bieten. Die Kompositionen sollen leiten, aber nicht einschränken, und einen warmen Klangteppich erzeugen, in den sich die Zuhörer*innen fallen lassen können. Leon Hattori | Klavier Patrick Hänsler | Gitarre Max Hering | Schlagzeug Jakob Jäger | Kontrabass Fabian Deschler | Klarinette, Altsaxophon Amelie Scheffels | Gesang Laura Detterbeck | Gesang Bei "Achtung, Aufnahme!" erhalten Studierende der Hochschule für Musik Mainz die Möglichkeit ein Studiokonzert vor Publikum zu geben. Ausgewählt wurden originelle und ungewöhnliche Konzepte und Combos. Eine Kooperation zwischen der Hochschule für Musik Mainz, OKTV Mainz, naheTV und dem Journalistischen Seminar der JGU.</desc>
+  </programme>
+  <programme start="20261205013600 +0000" stop="20261205014000 +0000" channel="OK54.de@SD">
+    <title lang="de">Trier, deine Newcomer - Folge 2</title>
+    <desc lang="de">Ein aufstrebender Schlagzeuger geht zurück zu den Anfängen. Ein Bericht von Philipp Metzdorf und Settimio D`Orazio.</desc>
+  </programme>
+  <programme start="20261205014000 +0000" stop="20261205015500 +0000" channel="OK54.de@SD">
+    <title lang="de">Zounds Of Zalawia</title>
+    <desc lang="de">Der junge Trierer Singer-Songwriter LEVKA gehört zu den größten Talenten der deutschen Musikszene. Im Rahmen des Kultursommers RLP 2025 präsentiert LEVKA einige seiner aktuellen Hits.</desc>
+  </programme>
+  <programme start="20261205015500 +0000" stop="20261205120000 +0000" channel="OK54.de@SD">
+    <title lang="de">Fragile - Thomas Schwab Band</title>
   </programme>
   <programme start="20261205120000 +0000" stop="20261206020000 +0000" channel="OK54.de@SD">
     <title lang="de">Programmfenster Bitburg/Wittlich</title>
@@ -124800,16 +124850,8 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205074500 +0000" stop="20261205080000 +0000" channel="phoenix.de@HD">
-    <title lang="de">Abenteuer Freiheit</title>
-    <sub-title lang="de">Abenteuer Freiheit - Vanlife in Südamerika</sub-title>
-    <desc lang="de">Ein Paar reist mit ihrem Camper quer durch Südamerika. Dabei sehen sie Canyons oder Lagunen und manchmal 6000 Meter hohe Berge. Sie steigen auf einen Tropengletscher und kriechen die bolivianische Death Road hinab in den tropischen Nebelwald.</desc>
-    <date>20240101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Natur und Tiere</category>
-    <category lang="de">Wissen</category>
-    <category lang="de">Dokumentation</category>
-    <category lang="de">Geschichte</category>
-    <country lang="de">DE</country>
+    <title lang="de">Zündet KI den Bauturbo?</title>
+    <desc lang="de">Die Bauwirtschaft steckt in der Krise. Dabei müssen dringend Wohnungen, Schulen und Kitas gebaut werden. Wie Künstliche Intelligenz hilft, Zeit und Kosten zu sparen, zeigen zwei Unternehmen. Was ist der Status Quo in der KI-Nutzung? Wo geht noch mehr und welche Entwicklungen können zukünftig helfen, den Bauturbo zu zünden?</desc>
   </programme>
   <programme start="20261205080000 +0000" stop="20261205094500 +0000" channel="phoenix.de@HD">
     <title lang="de">ARD-aktuell</title>
@@ -141616,7 +141658,7 @@
   </programme>
   <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="RTL.de@Germany">
     <title lang="de">Explosiv - Das Magazin</title>
-    <desc lang="de">Aktuell, mitreißend und gefährlich ehrlich - das ist Deutschlands beliebtestes tägliches Boulevard-Magazin. "Explosiv" präsentiert die Geschichten, die Deutschland bewegen und regelmäßig für öffentliche Diskussionen sorgen.</desc>
+    <desc lang="de">"Kackmann": Kaan Çagman macht Namens-Versprecher zur Marke / Spott für Meghan Markles Adventskalender / Teenager aus Hamburg zwingt Mädchen in den USA zum Selbstmord. Jetzt spricht die Mutter des Opfers!</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Magazin</category>
@@ -225489,6 +225531,7 @@
   </programme>
   <programme start="20261205185000 +0000" stop="20261205191500 +0000" channel="MDR.de@SD">
     <title lang="de">Unser Dorf hat Wochenende</title>
+    <desc lang="de">"Ihr lernt ja so viele Dörfer kennen, was macht denn unseres aus?" Diese Frage stellte Ortsbürgermeister Christian Hänsel-Hunold dem Kamerateam von "Unser Dorf hat Wochenende" beim Zusammensitzen nach Drehschluss. Was gar nicht so leicht zu beantworten ist, denn der Zusammenhalt und Stolz auf die eigene Gemeinschaft sind glücklicherweise ein Markenzeichen von vielen Regionen Mitteldeutschlands. Vielfältig hingegen sind die genauen Aktionen vor Ort. So zeigen an diesem Wochenende Breitenbacher Hobbykünstler, was sie das ganze Jahr über in ihren vier Wänden basteln, bauen und nähen. Im Dorfgemeinschaftshaus haben die "Eisenbahnfreunde" ihr Domizil und die Modellbahner zeigen voller Stolz ihre besondere Welt im Miniaturformat mit Spurweite H0. In der Breitenbacher Kirche laufen die ersten Proben fürs Krippenspiel und die erfolgreiche Frauenfußballmannschaft trainiert im Schein des Flutlichts, während in einer anderen Ecke der Arbeitseinsatz "Eine Stunde fürs Dorf" startet. Dabei tun sich dann viele Freiwillige zusammen, um etwas Nützliches für ihren Ort zu stemmen. Diesmal braucht es eine neue Mauer an der Kirche. Doch nach so viel Arbeit kommt auch nie die gemeinsame Entspannung zu kurz. Viele hier nutzen dafür einen Spaziergang zur Klienbaude. Die gemütliche Runde in der kleinen Gaststätte ist genau der richtige Abschluss für so ein bewegtes Adventswochenende im Dorf.</desc>
     <category lang="de">Doku</category>
   </programme>
   <programme start="20261205191500 +0000" stop="20261205210800 +0000" channel="MDR.de@SD">
@@ -225644,7 +225687,7 @@
   </programme>
   <programme start="20261204174500 +0000" stop="20261204183000 +0000" channel="NDR.de@SD">
     <title lang="de">DAS! Rote Sofa</title>
-    <desc lang="de">Es wird gehörig turbulent im neuesten Film von Chiara Schoras, zu sehen am 4. Dezember im Ersten: Der im Jahr zuvor an Heiligabend verstorbene Ehemann ihrer Rollenfigur kehrt rechtzeitig zum Fest als humanoider Roboter zu den Kindern und ihr zurück - und löst als täuschend echtes und auch verbessertes Replikat im vielschichtig, warmherzig, besinnlich und humorvoll erzählten ARD-Weihnachtsstreifen "Der größte Wunsch" allerhand Komplikationen aus. Welche genau das sind, darüber wird Chiara Schoras auf dem Roten Sofa erzählen. Es gibt aber auch einen Blick auf ihre Arbeit als Commissario in der beliebten Reihe "Der Bozen-Krimi", wo sie schon seit über zehn Jahren Bösewichter in Südtirol jagt.</desc>
+    <desc lang="de">Jeden Abend pünktlich 18:45 Uhr nimmt ein prominenter Gast bei uns Platz - dazu informiert DAS! Rote Sofa täglich, was im Norden Gesprächsthema ist.</desc>
     <category lang="de">Info</category>
   </programme>
   <programme start="20261204183000 +0000" stop="20261204190000 +0000" channel="NDR.de@SD">
@@ -225706,7 +225749,7 @@
   </programme>
   <programme start="20261205041500 +0000" stop="20261205050000 +0000" channel="NDR.de@SD">
     <title lang="de">DAS! Rote Sofa</title>
-    <desc lang="de">Es wird gehörig turbulent im neuesten Film von Chiara Schoras, zu sehen am 4. Dezember im Ersten: Der im Jahr zuvor an Heiligabend verstorbene Ehemann ihrer Rollenfigur kehrt rechtzeitig zum Fest als humanoider Roboter zu den Kindern und ihr zurück - und löst als täuschend echtes und auch verbessertes Replikat im vielschichtig, warmherzig, besinnlich und humorvoll erzählten ARD-Weihnachtsstreifen "Der größte Wunsch" allerhand Komplikationen aus. Welche genau das sind, darüber wird Chiara Schoras auf dem Roten Sofa erzählen. Es gibt aber auch einen Blick auf ihre Arbeit als Commissario in der beliebten Reihe "Der Bozen-Krimi", wo sie schon seit über zehn Jahren Bösewichter in Südtirol jagt.</desc>
+    <desc lang="de">Jeden Abend pünktlich 18:45 Uhr nimmt ein prominenter Gast bei uns Platz - dazu informiert DAS! Rote Sofa täglich, was im Norden Gesprächsthema ist.</desc>
     <category lang="de">Info</category>
   </programme>
   <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="NDR.de@SD">
@@ -225880,14 +225923,14 @@
     <title lang="de">Silent Sports +</title>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204060700 +0000" stop="20261204070000 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261204060700 +0000" stop="20261204064700 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">Silent Sports +</title>
   </programme>
-  <programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261204064700 +0000" stop="20261204071700 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">Yoga Magazin</title>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204073000 +0000" stop="20261204080000 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261204071700 +0000" stop="20261204080000 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">OHNE GRENZEN - das Behindertensport Magazin</title>
     <category lang="de">Sport</category>
   </programme>
@@ -225915,39 +225958,31 @@
     <title lang="de">LIVE FIS Langlauf Weltcup 2026/2027</title>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204120000 +0000" stop="20261204122500 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261204120000 +0000" stop="20261204131000 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">LIVE IBSF Bob &amp; Skeleton Weltcup 2026/2027</title>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204122500 +0000" stop="20261204124500 +0000" channel="ORFSportPlus.at@SD">
-    <title lang="de">LIVE Schwimmen Kurzbahn-WM Peking 2026</title>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme start="20261204124500 +0000" stop="20261204131000 +0000" channel="ORFSportPlus.at@SD">
-    <title lang="de">LIVE FIS NOK Weltcup 2026/2027</title>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme start="20261204131000 +0000" stop="20261204142000 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261204131000 +0000" stop="20261204143000 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">LIVE IBU Biathlon Weltcup 2026/2027</title>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204142000 +0000" stop="20261204143500 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261204143000 +0000" stop="20261204150000 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">LIVE/zv. IBSF Bob &amp; Skeleton Weltcup 2026/2027</title>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204143500 +0000" stop="20261204151500 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261204150000 +0000" stop="20261204152000 +0000" channel="ORFSportPlus.at@SD">
+    <title lang="de">LIVE/zv. FIS NOK Weltcup 2026/2027: Langlauf 5km IG Damen aus Trondheim</title>
+    <category lang="de">Sport</category>
+  </programme>
+  <programme start="20261204152000 +0000" stop="20261204155500 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">LIVE/zv. Schwimmen Kurzbahn-WM Peking 2026: Tag 4</title>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204151500 +0000" stop="20261204171500 +0000" channel="ORFSportPlus.at@SD">
-    <title lang="de">Fußball Frauen WM-Qualifikation</title>
+  <programme start="20261204155500 +0000" stop="20261204172500 +0000" channel="ORFSportPlus.at@SD">
+    <title lang="de">LIVE IBSF Bob &amp; Skeleton Weltcup 2026/2027</title>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204171500 +0000" stop="20261204173000 +0000" channel="ORFSportPlus.at@SD">
-    <title lang="de">Funsport</title>
-    <category lang="de">Sport</category>
-  </programme>
-  <programme start="20261204173000 +0000" stop="20261204183000 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261204172500 +0000" stop="20261204183000 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">LIVE Handball Damen EM 2026</title>
     <category lang="de">Sport</category>
   </programme>
@@ -225990,11 +226025,10 @@
     <title lang="de">LIVE FIS Freestyle Weltcup 2026/2027</title>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261205070500 +0000" stop="20261205073000 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261205070500 +0000" stop="20261205072000 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">Silent Sports +</title>
-    <category lang="de">Sport</category>
   </programme>
-  <programme start="20261205073000 +0000" stop="20261205080000 +0000" channel="ORFSportPlus.at@SD">
+  <programme start="20261205072000 +0000" stop="20261205080000 +0000" channel="ORFSportPlus.at@SD">
     <title lang="de">OHNE GRENZEN - das Behindertensport Magazin</title>
     <category lang="de">Sport</category>
   </programme>
@@ -226214,12 +226248,12 @@
     <desc lang="de">live aus Wisla Kommentar: Michael Roscher Co-Kommentar: Martin Koch Moderation: Anton Oberndorfer</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204162500 +0000" stop="20261204164600 +0000" channel="ORF1.at@Germany">
+  <programme start="20261204162500 +0000" stop="20261204164500 +0000" channel="ORF1.at@Germany">
     <title lang="de">FIS Nordische Kombination Weltcup</title>
     <desc lang="de">aus Trondheim</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204164600 +0000" stop="20261204165000 +0000" channel="ORF1.at@Germany">
+  <programme start="20261204164500 +0000" stop="20261204165000 +0000" channel="ORF1.at@Germany">
     <title lang="de">ZIB Flash</title>
     <desc lang="de">In nur wenigen Minuten können sich die Zuschauer in dieser Sendung auf den neuesten Stand bringen lassen, was Bereiche wie Sport, Kultur, Gesellschaft oder Sport angeht.</desc>
     <category lang="de">Info</category>
@@ -227145,32 +227179,32 @@
     <desc lang="de">Das wochentägliche Kulturmagazin "Kultur Heute" präsentiert neben den wichtigsten Ereignissen aus den Bundesländern die Top-Themen des Tages - von Hochkultur bis Subkultur.</desc>
     <category lang="de">Info</category>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261205071000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205060000 +0000" stop="20261205071500 +0000" channel="ORFIII.at@SD">
     <title lang="de">WETTER/INFO</title>
     <category lang="de">Info</category>
   </programme>
-  <programme start="20261205071000 +0000" stop="20261205084000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205071500 +0000" stop="20261205084500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Erlebnis Bühne Matinee</title>
     <desc lang="de">RISE! SEE THE SIGNS ist die zweite Ausgabe von RISE! Women's Voices for Change, wo man es sich zur Aufgabe macht, mit internationalen Künstlerinnen Bewusstsein und öffentliche Wirksamkeit für Frauen und Mädchen auf der ganzen Welt zu verstärken. Begonnen hat die Initiative am Weltfrauentag in der Wiener Staatsoper mit mehr als 2000 Frauen vor und hinter der Bühne. Diesmal bettet sich RISE! in die internationale ORANGE THE WORLD Kampagne von UN WOMEN Austria ein, und setzt mit Musik und Performance ein Zeichen gegen Gewalt von Frauen und Mädchen überall auf der Welt. Auf dem Programm stehen Musik, Tanz und Performances, unter anderem eine eigens für diesen Abend kreierte Darbietung der international gefeierten Choreographin Sophie Laplane mit den Ballettstars Rebecca Horner und Liudmilla Konovalova. Außerdem dabei sind Sängerin und Latin Grammy Nominee Tamara Flores, die iranische Künstlerin Vazista, Österreichs bekannteste DJ Dominique Jardin, Singer- Songwriterin CHRISTL, Singer- Songwriterin Rachelle Jeanty, Cellistin Ania Druml und Violinistin Sophie Druml, Pianistin Alexandra Silocea, Singer- Songwriter Felix Kramer, Singer- Songwriter Rubin, Sopranistin Ilia Staple, Lichtkünstlerin Victoria Coeln und das mehrfach ausgezeichneten Theaterensemble NESTERVAL. Moderiert wird der Abend von Lilian Klebow und Mari Lang. Der Abend wird von der aktuell für den renommierten Theaterpreis Nestroy nominierten Regisseurin Christina Tscharyiski gestaltet.</desc>
     <category lang="de">Show</category>
   </programme>
-  <programme start="20261205084000 +0000" stop="20261205093000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205084500 +0000" stop="20261205093500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Land der Berge</title>
     <desc lang="de">Diese "Land der Berge"-Neuproduktion besucht die beiden Bergsteigerdörfer Steinbach am Attersee und Grünau im Almtal. Auf der "Sonnenseite des Attersees" trifft der Film auf Menschen, die tief mit ihrer Heimat verwurzelt sind: Naturpark-Geschäftsführerin Sabine Pumberger zeigt die schönsten Seiten der Region, während der pensionierte Forstarbeiter Helmut Auerbach als waschechter "Holzknecht" von seiner lebenslangen Leidenschaft für den Wald erzählt. Weiter geht es ins wilde Almtal, wo Lisbet Kastner in der Grünau die geschichtsträchtige Waldpension Göschlseben bereits in dritter Generation führt. Ein unerwartetes Kontrastprogramm bietet schließlich der professionelle Märchenerzähler Helmut Wittmann - ein Weltenbummler, der immer wieder in seine Wahlheimat und deren herzliche Dorfgemeinschaft zurückkehrt.</desc>
     <category lang="de">Doku</category>
   </programme>
-  <programme start="20261205093000 +0000" stop="20261205101500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205093500 +0000" stop="20261205102000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Land der Berge</title>
     <desc lang="de">In dieser "Land der Berge" Produktion wird die Gegend rund um den höchsten aller Österreicher, den knapp 3800 Meter hohen Großglockner, erkundet. "Der Gigant", wie er auch oft genannt wird, schmückt sich seit dem 3. August 1935 mit der Glockner Hochalpenstraße. Was 1923 als Entwurf auf dem Schreibtisch von Franz Friedrich Wallack begann und in den 1930er Jahren zu einem der größten Arbeitsbeschaffungsprogramme der Ersten Republik wurde, ist heute einer der bekanntesten Panoramawege Europas im Herzen des Nationalparks Hohe Tauern. Herbert Gschwendtner, TV Moderator &amp; Autor vieler Wanderbücher, führt gewohnt sachkundig wie gewitzt durch diese filmische Reise, die in Bruck beginnt, dem Kilometer 0 der Glocknerstraße. Anschließend geht es ins Ferleitental. Weg vom Trubel der berühmtesten hochalpinen Straße Österreichs, findet man verträumte Almhütten, kilometerlange Steinzäune und das größte Moor in den Hohen Tauern. Von Ferleiten aus beginnt auch die Pinzgauer Wallfahrt, die über 35 Kilometer und 1300 Höhenmeter in ca. 10 Stunden einmal im Jahr nach Heiligenblut führt. Doch was wären wohl die Hohen Tauern, wenn man sie nicht auch besteigen könnte? Der ehemalige Betriebsleiter Peter Embacher führt über den Wanderpfad von der Edelweißspitze aus auf den Baumgartlkopf auf 2623 Meter Höhe. Von Glocknerhaus aus zeigt die Nationalparkrangerin Kathrin Fercher entlang des Margaritzenstausees den Pfad hinauf auf die Franz-Josefs-Höhe, auf dem schon Kaiserin Sissi wanderte. Die Reise endet in Heiligenblut, einer der schönsten Gemeinden in den Hohen Tauern und zugleich jener Ort, an dem viele verunglückte Alpinisten ihre letzte Ruhestätte fanden: Am Friedhof in Heiligenblut. Dort befindet sich auch eine Gedenkstätte für die verunglückten Bergabenteurer aus der über 150 Jahre langen Alpingeschichte der Großglocknerregion.</desc>
     <category lang="de">Doku</category>
   </programme>
-  <programme start="20261205101500 +0000" stop="20261205110500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205102000 +0000" stop="20261205111000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Land der Berge</title>
     <desc lang="de">Diese ORF III Produktion ist eine musikalische Reise zur Weihnachtszeit entlang des winterlich bezaubernden Tiroler Pitztals. Mit traditioneller Volksmusik und adventlichen Bräuchen wird die stille Zeit im Jahr begrüßt. Mit bildgewaltigen Bergpanoramen, heimischen Persönlichkeiten und Gedanken zum Innehalten - präsentiert von Hans Jöchler, einem Kenner der Region. So trifft er unterwegs auf Andreas und seinen kleinen Sohn Philipp aus Jerzens, die ihren Christbaum jährlich aus dem eigenen Wald schlägern. Bei den Schneemengen im Pitztal kann das ein richtiges Abenteuer sein. Im Örtchen Wenns werden zur Weihnachtszeit unzählige Krippen zur Schau gestellt, denn hier ist der älteste Krippenverein der Welt beheimatet. Auf seiner Kutschenfahrt durch den Winter trifft er auch auf eine Alpakafamilie, die in einem Bergbauernhof beheimatet ist. Der krönende Abschluss der Sendung ist jenes Weihnachtslied, das von Salzburg aus um die Welt eroberte: Stille Nacht, heilige Nacht. (2021)</desc>
     <category lang="de">Doku</category>
     <image>https://tvheute.at/images/orf_iii/land_der_berge_doku-1310018789-00.jpg</image>
   </programme>
-  <programme start="20261205110500 +0000" stop="20261205115500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205111000 +0000" stop="20261205115500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Land der Berge</title>
     <desc lang="de">Tiefverschneite Landschaften und weihnachtliche Geschichten: Diese Folge von Heimatklang lädt ein, die besinnliche Zeit des Jahres in Osttirol zu erleben. Hans Jöchler führt dieses Mal durch stille, schneebedeckte Landschaften und winterliche Orte im Virgen- und Lesachtal. Dabei wird schnell klar: So stellt man sich Weihnachten in den Bergen vor. Durch detailreiche Bilder und interessante Gespräche bekommt man ein Gespür für die Brauchtümer und Menschen der Region. So begegnet Hans Jöchler den "Heubringern", die nach alter Tradition das Heu aufwendig vom Berg ins Tal holen. Unheimlich wird es beim Treffen der "Kleibeife" - teuflische Gestalten mit aufwendig geschnitzten Masken, die Anfang Dezember die Gassen in Matrei unsicher machen. Für die Ruhe sorgt das jährliche Christbaum-Schlagen von Opa mit Enkel sowie der Besuch idyllischer Weihnachtsmärkte und das Verköstigen einer echten Osttiroler Spezialität: dem "Blattlstock". Umrahmt wird diese Reise im weihnachtlichen Osttirol durch die Wiltener Sängerknaben, dem Kinderchor "Von Do bis Do", den Zellberg Buam und vielen weiteren faszinierenden Musikgruppen.</desc>
     <category lang="de">Show</category>
@@ -227188,31 +227222,31 @@
     <category lang="de">Info</category>
     <image>https://tvheute.at/images/orf_iii/der_wiener_wuerstelstand_info-1528121450-00.jpg</image>
   </programme>
-  <programme start="20261205134000 +0000" stop="20261205143000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205134000 +0000" stop="20261205142500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Die Detektive</title>
     <desc lang="de">Taxiunternehmer Bogdan Markovics leidet an Lungenkrebs und würde seinem Leben gerne ein Ende bereiten. Allerdings fehlt ihm jegliches Talent zum Selbstmord. Nach etlichen gescheiterten Versuchen bietet er Ronnie und Felix 150.000 Euro um ihn umzubringen. Obwohl die Brüder sein Angebot ausschlagen, wird Bogdan am nächsten Tag tot aufgefunden - und von Ronnie fehlt jede Spur. Felix zweifelt an seinem Bruder, jedoch ist ihm klar, dass er der Einzige ist, der seine Unschuld beweisen kann. Wo ist Ronnie? Und wer hat Bogdan umgebracht?</desc>
     <category lang="de">Serie</category>
     <image>https://tvheute.at/images/orf_iii/die_detektive_serie--498588146-00.jpg</image>
   </programme>
-  <programme start="20261205143000 +0000" stop="20261205152000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205142500 +0000" stop="20261205151500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Die Detektive</title>
     <desc lang="de">Eher unfreiwillig nehmen Ronnie und Felix den Fall von Wassili Stepakoff, Pate der Russenmafia, an. Sie sollen seine Freundin und Liebe seines Lebens, Nadja, bei einem Fallschirmsprung-Kurs begleiten und sichergehen, dass ihr nichts passiert. Vor allem für Felix der an Höhenangst leidet, ist diese Aufgabe quasi Selbst-Aufgabe. Aber gibt es wirklich einen Grund für die Sorge von Stepakoff? Oder war der Kurs gar Tarnung für Nadja, um ihn zu hintergehen?</desc>
     <category lang="de">Serie</category>
     <image>https://tvheute.at/images/orf_iii/die_detektive_serie-706369178-00.jpg</image>
   </programme>
-  <programme start="20261205152000 +0000" stop="20261205161000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205151500 +0000" stop="20261205160500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Die Detektive</title>
     <desc lang="de">Zu Ronnies großer Überraschung findet er eines Morgens ein Baby vor seiner Wohnwagentür. Für Ronnie besteht kein Zweifel daran, dass er der Vater sein muss. Aber wer ist die Mutter? Auch Susi hat gerade Probleme mit ihrem Kind. Lilli schottet sich immer mehr ab und scheint etwas vor ihrer Mutter zu verheimlichen. Geht es dabei nur um einen Jungen oder doch etwas Ernsteres? Währenddessen gewinnt Karin neue Erkenntnisse bezüglich Wilhelm Kuklas Transponder-Chips, den Ronnie im Auto gefunden hat.</desc>
     <category lang="de">Serie</category>
     <image>https://tvheute.at/images/orf_iii/die_detektive_serie--615576165-00.jpg</image>
   </programme>
-  <programme start="20261205161000 +0000" stop="20261205174500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205160500 +0000" stop="20261205174000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Dennstein &amp; Schwarz</title>
     <desc lang="de">Aufregung im Ausseerland! Ein erbitterter Erbschaftsstreit lässt die Juristinnen Paula Dennstein und Therese Schwarz gegeneinander antreten und fordert sie zu Höchstleistungen heraus. Bald schon steht jedoch mehr als der eigene Ruf auf dem Spiel. Turbulente, bis in die Nebenrollen topbesetzte Anwaltskomödie nach einem Drehbuch von Konstanze Breitebner. Als Graf Florentin Dennstein stirbt, platzt bei der Testamentsverlesung eine Bombe: Mitbegünstigter ist Biobauer Fritz Lanner, ein unehelicher Sohn des Adeligen. Entsetzt beschließen die Dennsteins den Gang vor Gericht. Juristin Paula Dennstein soll das Testament im Namen der Familie anfechten. Derweil ruft Fritz seine Jugendliebe, die mit allen Wassern gewaschene Junganwältin Therese Schwarz, zu Hilfe. Im Prozess schenken sich die beiden schlagfertigen Damen nichts, bis eine überraschende Entdeckung sie zu unkonventionellen Maßnahmen zwingt.</desc>
     <category lang="de">Serie</category>
     <image>https://tvheute.at/images/orf_iii/dennstein_schwarz_serie--1565724670-00.jpg</image>
   </programme>
-  <programme start="20261205174500 +0000" stop="20261205191500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205174000 +0000" stop="20261205191500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Dennstein &amp; Schwarz</title>
     <desc lang="de">Das wunderschöne Ausseerland ist um eine Attraktion reicher: Die Anwältinnen Paula Dennstein und Therese Schwarz ziehen nun an einem Strang und starten mit einer Gemeinschaftskanzlei durch. Da die zwei Damen unterschiedlicher nicht sein könnten, sind Turbulenzen wohl unvermeidlich! Schwungvolle Fortsetzung der charmanten Komödienreihe mit der Crème de la Crème heimischer Schauspielstars! Es ist soweit: Die Anwältinnen Paula Dennstein und Therese Schwarz eröffnen gemeinsam eine Kanzlei! Doch schon ihr erster Fall hat es in sich. Es gilt, einen alleinerziehenden Witwer vor den betrügerischen Machenschaften einer Fertigteilhausfirma zu schützen - pro bono, versteht sich! Aber auch privat geht es drunter und drüber bei den beiden. Während Paulas Ehe endgültig zu scheitern droht, lernt Therese Thomas kennen und ist völlig hingerissen von ihm. Die Anziehung beruht offenbar auf Gegenseitigkeit, bis Therese erkennt, wer Thomas tatsächlich ist.</desc>
     <category lang="de">Serie</category>
@@ -227224,64 +227258,64 @@
     <category lang="de">Doku</category>
     <image>https://tvheute.at/images/orf_iii/hitlers_russland_feldzug_der_sommer_der_illusion_doku-838172275-00.jpg</image>
   </programme>
-  <programme start="20261205201500 +0000" stop="20261205211500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205201500 +0000" stop="20261205211000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Hitlers Russland-Feldzug - Der Winter des Scheiterns</title>
     <desc lang="de">Drei Monate sind vergangen, seit dem Überfall der Nationalsozialisten auf die Sowjetunion. Der Angriff verzeichnet schon in den ersten Monaten hohe Opferzahlen auf beiden Seiten, ein baldiges Ende ist jedoch nicht in Sicht. Kurz vor Moskau scheint es für die Wehrmacht kein Weiterkommen mehr zu geben. Rund zehn Millionen Soldtaten treffen in Summe bis Dezember 1941 in Schlachten von ungeheurem Ausmaß aufeinander. Am Ende erfährt das Dritte Reich unter Adolf Hitler eine Niederlage, die den restlichen Werdegang des Zweiten Weltkriegs mitentscheiden wird. Mit Hilfe persönlicher Archive, Animationen und der Unterstützung von Historikern und Historikerinnen untersucht der Doku- Zweiteiler die "Operation Barbarossa" neu. Dabei liegt der Fokus auf je sechs Personen von deutscher und russischer Seite. Der Film wirft nicht nur ein neues Licht auf eines der zentralen Ereignisse des Zweiten Weltkriegs, sondern lässt die Konfrontation zweier totalitärer Regime, zweier Großmächte und einen der blutigsten Konflikte der Geschichte neu aufleben. Sehen Sie nun im zweiten Teil des Doku-Zweiteilers die entscheidenden Monate, die zu einer der verhängnisvollsten Niederlagen des Zweiten Weltkriegs führen sollten, aus neuer Perspektive.</desc>
     <category lang="de">Doku</category>
   </programme>
-  <programme start="20261205211500 +0000" stop="20261205221000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205211000 +0000" stop="20261205220000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Weihnachten an der Front</title>
     <desc lang="de">Das Weihnachtsfest ist traditionell die Stille Zeit im Jahr, die Zeit, die man im Kreis der Familie verbringt. Doch welche Bedeutung nimmt das Fest in Zeiten des Krieges ein und wie verbringt man Weihnachten an der Front? Regisseur Wolfgang Winkler erzählt in der Dokumentation "Weihnachten an der Front" von der Vereinnahmung des Weihnachtsfestes durch die Nationalsozialisten und von vermeintlich besinnlichen Tagen, die sich im Laufe des Krieges zusehends ins Gegenteil verkehren. Mit der Machtübernahme 1933 machen sich die Nationalsozialisten daran, alle Bereiche des Lebens unter ihre Kontrolle zu bringen. Die totalitäre NSDAP mit ihrem als Messias stilisierten Führer Adolf Hitler an der Spitze tritt schon bald in offene Konkurrenz mit dem im Deutschen Reich weit verbreiteten Christentum. Getrennt von den eigenen Familien und oftmals fern der Heimat feiern Hitlers Soldaten insgesamt sechs Kriegsweihnachten. In den ersten Kriegsjahren ist man noch bemüht mit Feldpost-Päckchen und eigens produzierten Weihnachts-Ringsendungen die Verbindung zwischen der Heimat und den Soldaten an der Front aufrecht zu erhalten. Gegen Ende des Krieges kann aber auch die nationalsozialistische Propaganda die Gräuel des Krieges und den nahenden Untergang des sogenannten Dritten Reiches nicht mehr überdecken. So wird der 24. Dezember von den meisten Frontsoldaten, wenn überhaupt, nur als Datum im Kalender wahrgenommen. Und auch an der Heimatfront tritt das Weihnachtsfest mit Fortschreiten des Krieges immer weiter in den Hintergrund.</desc>
     <category lang="de">Doku</category>
     <image>https://tvheute.at/images/orf_iii/weihnachten_an_der_front_doku--415902649-00.jpg</image>
   </programme>
-  <programme start="20261205221000 +0000" stop="20261205230000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205220000 +0000" stop="20261205225500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Zeichen des Bösen - Hitlergruß und Hakenkreuz</title>
     <desc lang="de">Hakenkreuz, Hitlergruß und Judenstern sind bleibende Zeichen maßloser Verbrechen. Ihren Schrecken haben sie nie verloren. Auch heute nutzen Ideologien und Kriegstreiber Symbole wie X oder Z für ihre Zwecke. Dabei haben sie oft eher harmlose Ursprünge. Bei einer Ausgrabung entdeckt ein Archäologe 1871 ein Kreuz mit abgewinkelten Armen. Er ahnt nicht, dass es in Hitlers Reich einst als Hakenkreuz zum Sinnbild werden wird - für Hass, Ausgrenzung und den Holocaust. Dabei ist es in Wahrheit ein Zeichen für Glück. Auch den erhobenen rechten Arm oder den stigmatisierenden Stern funktionieren die Nationalsozialisten zu Zeichen des Bösen um. Ideologen setzen immer noch Symbole ein: So taucht zu Beginn des russischen Angriffskriegs gegen die Ukraine auf Panzern und Fahrzeugen ein rätselhaftes Z auf. Schnell ranken sich Mythen um seine Bedeutung - so wird ein Buchstabe zum wirkmächtigen Propagandainstrument. Auch das Q steht inzwischen für ein abstruses Weltbild und finstere Verschwörungserzählungen. Die Dokumentation begibt sich auf die Spuren von fünf Zeichen der Geschichte: Hakenkreuz, Hitlergruß, Judenstern, das Q und das Z, unter denen gehetzt und getötet wird, damals wie heute.</desc>
     <category lang="de">Doku</category>
     <image>https://tvheute.at/images/orf_iii/zeichen_des_boesen_hitlergruss_und_hakenkreuz_doku--319078445-00.jpg</image>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261205234500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205225500 +0000" stop="20261205234000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Der Nazi-Clan - Hitlers Hofstaat: Albert Speer</title>
     <desc lang="de">1933 lernt der junge Architekt Albert Speer Hitler kennen. Dessen Gunst dient Speer als Karrieresprungbrett. Vom Baumeister des Diktators steigt er zum mächtigen Rüstungsminister auf. In seinen Fabriken sterben Millionen. Speers Ehrgeiz verlängert den Krieg. Albert Speer versteht es schon früh, von sich reden zu machen. Mit 28 entwirft er erste Machtkulissen des NS-Regimes. Hitler findet Gefallen an dem Nachwuchsarchitekten aus gutem Hause. Speer wird zum Dekorateur der Diktatur. Hitler hält Speer für ein Organisationstalent, sieht in ihm einen ebenbürtigen Künstler, der seinen Größenwahn in Stein meißeln soll. Am Modelltisch planen beide die neue "Reichshauptstadt Germania". Wie das antike Rom soll sie Jahrtausende überdauern. Mit seinem Charme und Auftreten sticht Speer aus dem Nazi-Clan heraus. Wenn Hitler einen Freund gehabt hätte, dann sei er es gewesen, wird Speer später sagen. Der Diktator ernennt ihn 1942, mitten im Krieg, zum Rüstungsminister. Speer setzt alles daran, vor Hitler zu brillieren. Die NS-Propaganda feiert ein "Rüstungswunder". Doch Speer lässt die Zahlen seines Ministeriums frisieren - nur eine der vielen Lügen in der Karriere eines NS-Täters. Nach dem Krieg gibt sich Speer als "geläuterter Künstler". Bei den Nürnberger Prozessen übernimmt er scheinbar geläutert moralische Verantwortung, bestreitet aber, von den Verbrechen gewusst zu haben. Eine glatte Lüge, die ihn vor der Todesstrafe bewahrt. Speer muss für 20 Jahre in Haft. In seinen Memoiren und zahlreichen Interviews stilisiert er sich später zum "anständigen Nazi" - ein Mythos, der erst lange nach seinem Tod entlarvt wird. Die Dokumentation zeigt auch, wie es Speer gelang, die Bewertung seiner Rolle in der NS-Diktatur über Jahrzehnte nachhaltig zu manipulieren.</desc>
     <category lang="de">Doku</category>
     <image>https://tvheute.at/images/orf_iii/der_nazi_clan_hitlers_hofstaat_albert_speer_doku--693651918-00.jpg</image>
   </programme>
-  <programme start="20261205234500 +0000" stop="20261206003500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261205234000 +0000" stop="20261206003000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Der Nazi-Clan - Hitlers Hofstaat: Hermann Göring</title>
     <desc lang="de">Im Ersten Weltkrieg macht sich Göring als Kampfpilot einen Namen. Danach trägt er maßgeblich zu Hitlers Aufstieg bei und hilft 1933 entscheidend mit, die Demokratie zu zerstören. Vor seinem Selbstmord 1946 sagt er: "Wenigstens zwölf Jahre anständig gelebt". Als Gründer der Gestapo lässt Göring 1933 Kommunisten, Sozialdemokraten und politische Gegner verfolgen. So festigt er das Naziregime - und damit auch seine eigene Machtposition, die er kontinuierlich ausbaut. Er übernimmt eine ganze Reihe von Funktionen im NS-Staat, die er in Hitlers Sinne ausübt. So sichert er sich und seiner Familie beinahe uneingeschränkte Privilegien. Seinen Anspruch als zweiter Mann im Nazireich zeigen symbolträchtig Görings Bauprojekte. Als Erster im Clan der Topnazis hat er neben Hitler ein Privathaus auf dem Obersalzberg. In der Schorfheide nordöstlich von Berlin lässt er seine Residenz "Carinhall" errichten - benannt nach seiner verstorbenen ersten Frau Carin. Das 1935 neu errichtete Gebäude des Reichsluftfahrtministeriums ist damals der größte Bau Berlins. Hitler erwartet, dass Görings Luftwaffe im geplanten Krieg eine entscheidende Rolle spielt. In der Bevölkerung genießt der hochdekorierte Jagdpilot aus dem Ersten Weltkrieg große Sympathien. Er inszeniert sich volksnah, als "guter Onkel", umgeben von Luxus und Pomp. Göring umgibt ein Hauch von Glamour, der in den oberen Nazi-Rängen sonst kaum zu finden ist. Dass der "Reichsmarschall" schwer drogenabhängig ist, wissen nur wenige. Bis zuletzt gilt Göring als einer der mächtigsten Nazi-Größen. Doch in den letzten Jahren des Zweiten Weltkrieges hat er Hitlers Gunst und viel von seiner Macht verloren. Geblendet vom Glauben an die eigene Bedeutung, gibt er sich in den Nürnberger Prozessen mit viel Theatralik als Wortführer der Angeklagten. Göring zeigt keine Spur von Reue oder Einsicht.</desc>
     <category lang="de">Doku</category>
     <image>https://tvheute.at/images/orf_iii/der_nazi_clan_hitlers_hofstaat_hermann_goering_doku--1463086360-00.jpg</image>
   </programme>
-  <programme start="20261206003500 +0000" stop="20261206012000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261206003000 +0000" stop="20261206011500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Der Nazi-Clan - Hitlers Hofstaat: Joseph Goebbels</title>
     <desc lang="de">Goebbels predigt Judenhass und Durchhalteparolen. Der mitleidlose Demagoge ist Hitler bedingungslos ergeben. Seine Frau Magda darf die Rolle der "Ersten Dame" des Reiches spielen. 1943 fordert ihr Mann den "totalen Krieg". Joseph Goebbels leidet seit seiner Kindheit an einer Gehbehinderung, die ihn zum Außenseiter macht. Als er 1924 mit 26 Jahren auf die noch wenig bekannte NSDAP stößt, hat er seine Lebensaufgabe gefunden. Hitler ist für ihn der Messias, der Deutschland retten soll. Nach der Machtübernahme 1933 wird Goebbels Propagandaminister. Sein Hauptziel: die Deutschen auf das Programm der NSDAP einzuschwören. Im Mittelpunkt der Propaganda steht Hitler, der als übermenschlicher Heilsbringer inszeniert wird. Privat führt Goebbels ein luxuriöses Leben und nutzt seine Machtposition für zahlreiche Affären, auch nach seiner Heirat mit Magda Quandt. Seit Kriegsbeginn 1939 konzentriert Goebbels seine Propaganda darauf, die Kampfmoral der Deutschen zu stärken. Er hetzt gegen den Feind, gegen Juden und Andersdenkende. Persönlich setzt er sich für die Deportation der Juden von Berlin ein. Nach der Niederlage von Stalingrad fordert Goebbels 1943 im Berliner Sportpalast den "totalen Krieg". Wenig später treibt er die Bildung des "Volkssturms" voran - alle "waffenfähigen" Männer von 16 bis 60 Jahren - und schürt die Angst vor der Rache der Sieger. Das Ende des Naziregimes kann Goebbels mit seiner Propaganda nicht verhindern. Im Frühjahr 1945 folgt er Hitler im Berliner "Führerbunker" in den Tod. Auch Goebbels' Ehefrau Magda will in einer Welt ohne den Diktator nicht mehr leben. Ihre sechs Kinder seien ihr zu "schade" für das, was komme, sagt sie. Magda und Joseph Goebbels bringen ihre eigenen Kinder um. Die Dokumentationsreihe "Der Nazi-Clan - Hitlers Hofstaat" setzt sich mit den engsten Vertrauten des Diktators auseinander. Auf Grundlage aktueller Forschungen und mit koloriertem Archivmaterial werden die Biografien der wichtigsten Figuren aus Hitlers Machtzirkel erzählt.</desc>
     <category lang="de">Doku</category>
     <image>https://tvheute.at/images/orf_iii/der_nazi_clan_hitlers_hofstaat_joseph_goebbels_doku-416351604-00.jpg</image>
   </programme>
-  <programme start="20261206012000 +0000" stop="20261206021000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261206011500 +0000" stop="20261206020000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Der Nazi-Clan - Hitlers Hofstaat: Eva Braun</title>
     <desc lang="de">Eva Brauns Privatfilme zeigen eine scheinbar glückliche Frau, die in Hitlers Berghof die Hausherrin spielt. Doch was weiß sie über die verbrecherische Politik ihres Geliebten? Welchen Einfluss hat das Privatleben des Paares auf die Entscheidungen des Diktators? Eva Braun ist 17, als sie den 40-jährigen Hitler in München kennenlernt. Von da an steht sie ihm bedingungslos loyal zur Seite. Von der Propaganda lässt sich Hitler zum selbstlosen "Führer" stilisieren, dessen ruheloser Einsatz für Deutschland keinen Platz für eine Frau an seiner Seite lässt. Eva Braun spielt das Spiel mit, verzichtet auf Ehe und Familie und lebt eine zwar privilegierte, aber gleichzeitig verheimlichte Existenz. Nur die Eingeweihten in Hitlers Hofstaat wissen Bescheid. Eva Braun hinterlässt fünf Stunden Filmmaterial, in denen sie das luxuriöse Leben von Hitlers engstem Zirkel auf dem Berghof in den bayerischen Alpen festhält. Über die Jahre stärkt sich ihre Stellung an der Seite des Diktators. Je aussichtsloser die Kriegslage von Hitlers Armeen, desto stärker wird seine Verbindung zu Eva Braun. Am Ende belohnt der Diktator die Geliebte und macht sie doch noch zu "Frau Hitler". Wenige Stunden später nehmen sich Eva und Adolf Hitler im Berliner Bunker das Leben. Lange gilt Eva Braun in der Nachkriegszeit als Prototyp der im Grunde unschuldigen Frau an der Seite männlicher NS-Täter. Neuere Forschungen zeichnen ein anderes Bild. Sie entlarven Eva Braun als Antisemitin und Mitwisserin. Damit steht sie in gewisser Weise stellvertretend für das moralische Versagen einer ganzen Generation.</desc>
     <category lang="de">Doku</category>
     <image>https://tvheute.at/images/orf_iii/der_nazi_clan_hitlers_hofstaat_eva_braun_doku-826131404-00.jpg</image>
   </programme>
-  <programme start="20261206021000 +0000" stop="20261206025500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261206020000 +0000" stop="20261206024500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Die kranken Schwestern</title>
     <desc lang="de">Satirisches Gag-Feuerwerk rund um Andrea Händler, Sigrid Hauser und Elke Winkens. Mit: Bettina Soriat, Reinhard Novak, Thomas Maurer, Werner Sobotka, Viktor Gernot, Florian Scheuba, Christoph Fälbl, Sigrid Hauser, Andrea Händler, Sigrid Hauser, Elke Winkens, uva. Österreich 1995</desc>
     <category lang="de">Show</category>
     <image>https://tvheute.at/images/orf_iii/die_kranken_schwestern_show-675807827-00.jpg</image>
   </programme>
-  <programme start="20261206025500 +0000" stop="20261206034500 +0000" channel="ORFIII.at@SD">
+  <programme start="20261206024500 +0000" stop="20261206033500 +0000" channel="ORFIII.at@SD">
     <title lang="de">Land der Berge</title>
     <desc lang="de">Diese "Land der Berge"-Neuproduktion besucht die beiden Bergsteigerdörfer Steinbach am Attersee und Grünau im Almtal. Auf der "Sonnenseite des Attersees" trifft der Film auf Menschen, die tief mit ihrer Heimat verwurzelt sind: Naturpark-Geschäftsführerin Sabine Pumberger zeigt die schönsten Seiten der Region, während der pensionierte Forstarbeiter Helmut Auerbach als waschechter "Holzknecht" von seiner lebenslangen Leidenschaft für den Wald erzählt. Weiter geht es ins wilde Almtal, wo Lisbet Kastner in der Grünau die geschichtsträchtige Waldpension Göschlseben bereits in dritter Generation führt. Ein unerwartetes Kontrastprogramm bietet schließlich der professionelle Märchenerzähler Helmut Wittmann - ein Weltenbummler, der immer wieder in seine Wahlheimat und deren herzliche Dorfgemeinschaft zurückkehrt.</desc>
     <category lang="de">Doku</category>
   </programme>
-  <programme start="20261206034500 +0000" stop="20261206043000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261206033500 +0000" stop="20261206042000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Schladminger Bergwelten - Von Gipfeln und Gämsen</title>
     <desc lang="de">Die Sendung gibt einen fantastischen Einblick in die vielfältige Tierwelt zwischen Dachstein und Niederen Tauern: Am Rande der Skipisten finden aber nicht nur die Gämsen, sondern auch Auerhähne, Steinadler, prächtige Rothirsche oder Luchse ideale Lebensbedingungen. Und ab und zu verirrt sich sogar ein Wolf in die unüberschaubaren Bergwälder und finsteren Schluchten dieser Region. In den klaren Gewässern rund um Schladming leben Äschen und Steinkrebse, und die Moore der Niederen Tauern bilden ein kleines Universum für eine ganz andere Tier- und Pflanzenwelt, die sich oft nur durchs Mikroskop erschließt. Eine Dokumentation von Franz Hafner</desc>
     <category lang="de">Doku</category>
   </programme>
-  <programme start="20261206043000 +0000" stop="20261206053000 +0000" channel="ORFIII.at@SD">
+  <programme start="20261206042000 +0000" stop="20261206053000 +0000" channel="ORFIII.at@SD">
     <title lang="de">Schladminger Bergwelten - Zwischen Jahrhunderten und Hundertstelsekunden</title>
     <desc lang="de">Die Dokumentation zeigt, wie der Mensch aus der großartigen Naturlandschaft dieser Region auch eine Kulturlandschaft gemacht hat - und zwar eine Kulturlandschaft, die mit und von der wilden Natur lebt: Zur Vielfalt dieser beeindruckenden Landschaft hat nicht nur die uralte Almwirtschaft wesentlich beigetragen, auch der Bergbau hat die Menschen und das Gebiet geprägt - und sie zu Vorreitern im Bereich der Seilbahntechnik werden lassen. Menschen haben sich offensichtlich hier immer wohl gefühlt, und vielen war und ist Schladming ein Tor für intensive Naturerlebnisse in den Alpen. Diese Universum-Doku ist ein Film über eine einzigartige Naturlandschaft, an die sich der Mensch angepasst hat - und die er sich angepasst hat. Eine Dokumentation von Gernot Lercher</desc>
     <category lang="de">Doku</category>
@@ -234985,8 +235019,7 @@
     <country lang="de">DE</country>
   </programme>
   <channel id="babytv.de">
-    <display-name>Baby TV</display-name>
-  <display-name>DE baby</display-name><display-name>DE Baby TV</display-name><!--dispatcharr-equivalent-ids-v1:5b226261627974762e6465222c224261627954562e6465405344225d--></channel>
+    <display-name>DE baby</display-name><display-name>DE Baby TV</display-name><!--dispatcharr-equivalent-ids-v1:5b226261627974762e6465222c224261627954562e6465405344225d--></channel>
   <programme start="20261203235800 +0000" stop="20261204000200 +0000" channel="babytv.de">
     <title lang="de">Schließe deine Augen</title>
     <desc lang="de">Es wird entspannende Musik gespielt, um dabei zu helfen, friedlich einzuschlafen.</desc>
@@ -252064,8 +252097,7 @@
     <category lang="de">600-Musik</category>
   </programme>
   <channel id="discoverychannel.de">
-    <display-name>Discovery Channel</display-name>
-  <display-name>DE Discovery Channel</display-name><display-name>DE Discovery Channel 4K</display-name><display-name>DE Discovery Channel HD</display-name><!--dispatcharr-equivalent-ids-v1:5b22646973636f766572796368616e6e656c2e6465222c22446973636f766572794368616e6e656c2e6465405344225d--></channel>
+    <display-name>DE Discovery Channel</display-name><display-name>DE Discovery Channel 4K</display-name><display-name>DE Discovery Channel HD</display-name><!--dispatcharr-equivalent-ids-v1:5b22646973636f766572796368616e6e656c2e6465222c22446973636f766572794368616e6e656c2e6465405344225d--></channel>
   <programme start="20261203235100 +0000" stop="20261204003800 +0000" channel="discoverychannel.de">
     <title lang="de">Der gefährlichste Job Alaskas</title>
     <sub-title lang="de">Kran außer Kontrolle</sub-title>
@@ -257864,15 +257896,15 @@
   <display-name>DE Kabel 1 [KABEL EINS] 4K</display-name><display-name>DE Kabel 1 [KABEL EINS] HD</display-name><!--dispatcharr-equivalent-ids-v1:5b226b6162656c312e6465222c226b6162656c65696e732e6465404765726d616e79225d--></channel>
   <programme start="20261203231800 +0000" stop="20261204005800 +0000" channel="kabel1.de">
     <title lang="de">Morlock Motors - Big Deals im Westerwald</title>
-    <sub-title lang="de">Startklar für Amerika? In Peterslahr gerät der Plan ins Stocken</sub-title>
-    <desc lang="de">Michael Manousakis plant eine US-Bergungstour mit 18 Schraubern. In Peterslahr gibt es jedoch Probleme mit seinem Flugzeug und den Behörden. Während Günther mit seinem Twingo strandet, versucht Neuzugang Mika, das Schrottplatz-Chaos zu ordnen.</desc>
+    <sub-title lang="de">Kein Prüfer, wenig Zeit: Können die Morlocks den USA-Trip retten?</sub-title>
+    <desc lang="de">Der USA-Trip droht zu platzen: Die Beech ist fast repariert, doch ein Prüfer ist nicht in Sicht. Die Morlocks improvisieren und fliegen die Verstärkung ein. In Alabama wartet ein blind gekaufter Oshkosh-Knicklenker mit 450 PS, der seit fast zwei Jahrzehnten ungeschützt auf einem alten Militärgelände steht. Kann das Team den Koloss rechtzeitig fahrtüchtig machen und zum Hafen in Georgia bringen? Die Schiffspassage ist bereits gebucht.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Dokumentation</category>
     <category lang="de">Auto</category>
     <country lang="de">DE</country>
-    <episode-num system="xmltv_ns">4.4.0/1</episode-num>
-    <episode-num system="onscreen">S05E05</episode-num>
+    <episode-num system="xmltv_ns">4.5.0/1</episode-num>
+    <episode-num system="onscreen">S05E06</episode-num>
   </programme>
   <programme start="20261204005800 +0000" stop="20261204010100 +0000" channel="kabel1.de">
     <title lang="de">Kabel Eins :newstime</title>
@@ -264547,7 +264579,7 @@
   </programme>
   <programme start="20261204174500 +0000" stop="20261204183000 +0000" channel="ndr.de">
     <title lang="de">DAS! Rote Sofa</title>
-    <desc lang="de">Es wird gehörig turbulent im neuesten Film von Chiara Schoras, zu sehen am 4. Dezember im Ersten: Der im Jahr zuvor an Heiligabend verstorbene Ehemann ihrer Rollenfigur kehrt rechtzeitig zum Fest als humanoider Roboter zu den Kindern und ihr zurück - und löst als täuschend echtes und auch verbessertes Replikat im vielschichtig, warmherzig, besinnlich und humorvoll erzählten ARD-Weihnachtsstreifen "Der größte Wunsch" allerhand Komplikationen aus. Welche genau das sind, darüber wird Chiara Schoras auf dem Roten Sofa erzählen. Es gibt aber auch einen Blick auf ihre Arbeit als Commissario in der beliebten Reihe "Der Bozen-Krimi", wo sie schon seit über zehn Jahren Bösewichter in Südtirol jagt.</desc>
+    <desc lang="de">Jeden Abend pünktlich 18:45 Uhr nimmt ein prominenter Gast bei uns Platz - dazu informiert DAS! Rote Sofa täglich, was im Norden Gesprächsthema ist.</desc>
     <category lang="de">Info</category>
   </programme>
   <programme start="20261204183000 +0000" stop="20261204190000 +0000" channel="ndr.de">
@@ -264609,7 +264641,7 @@
   </programme>
   <programme start="20261205041500 +0000" stop="20261205050000 +0000" channel="ndr.de">
     <title lang="de">DAS! Rote Sofa</title>
-    <desc lang="de">Es wird gehörig turbulent im neuesten Film von Chiara Schoras, zu sehen am 4. Dezember im Ersten: Der im Jahr zuvor an Heiligabend verstorbene Ehemann ihrer Rollenfigur kehrt rechtzeitig zum Fest als humanoider Roboter zu den Kindern und ihr zurück - und löst als täuschend echtes und auch verbessertes Replikat im vielschichtig, warmherzig, besinnlich und humorvoll erzählten ARD-Weihnachtsstreifen "Der größte Wunsch" allerhand Komplikationen aus. Welche genau das sind, darüber wird Chiara Schoras auf dem Roten Sofa erzählen. Es gibt aber auch einen Blick auf ihre Arbeit als Commissario in der beliebten Reihe "Der Bozen-Krimi", wo sie schon seit über zehn Jahren Bösewichter in Südtirol jagt.</desc>
+    <desc lang="de">Jeden Abend pünktlich 18:45 Uhr nimmt ein prominenter Gast bei uns Platz - dazu informiert DAS! Rote Sofa täglich, was im Norden Gesprächsthema ist.</desc>
     <category lang="de">Info</category>
   </programme>
   <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="ndr.de">
@@ -271180,12 +271212,12 @@
     <desc lang="de">live aus Wisla Kommentar: Michael Roscher Co-Kommentar: Martin Koch Moderation: Anton Oberndorfer</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204162500 +0000" stop="20261204164600 +0000" channel="orf1.de">
+  <programme start="20261204162500 +0000" stop="20261204164500 +0000" channel="orf1.de">
     <title lang="de">FIS Nordische Kombination Weltcup</title>
     <desc lang="de">aus Trondheim</desc>
     <category lang="de">Sport</category>
   </programme>
-  <programme start="20261204164600 +0000" stop="20261204165000 +0000" channel="orf1.de">
+  <programme start="20261204164500 +0000" stop="20261204165000 +0000" channel="orf1.de">
     <title lang="de">ZIB Flash</title>
     <desc lang="de">In nur wenigen Minuten können sich die Zuschauer in dieser Sendung auf den neuesten Stand bringen lassen, was Bereiche wie Sport, Kultur, Gesellschaft oder Sport angeht.</desc>
     <category lang="de">Info</category>
@@ -272353,16 +272385,8 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205074500 +0000" stop="20261205080000 +0000" channel="phoenix.de">
-    <title lang="de">Abenteuer Freiheit</title>
-    <sub-title lang="de">Abenteuer Freiheit - Vanlife in Südamerika</sub-title>
-    <desc lang="de">Ein Paar reist mit ihrem Camper quer durch Südamerika. Dabei sehen sie Canyons oder Lagunen und manchmal 6000 Meter hohe Berge. Sie steigen auf einen Tropengletscher und kriechen die bolivianische Death Road hinab in den tropischen Nebelwald.</desc>
-    <date>20240101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Natur und Tiere</category>
-    <category lang="de">Wissen</category>
-    <category lang="de">Dokumentation</category>
-    <category lang="de">Geschichte</category>
-    <country lang="de">DE</country>
+    <title lang="de">Zündet KI den Bauturbo?</title>
+    <desc lang="de">Die Bauwirtschaft steckt in der Krise. Dabei müssen dringend Wohnungen, Schulen und Kitas gebaut werden. Wie Künstliche Intelligenz hilft, Zeit und Kosten zu sparen, zeigen zwei Unternehmen. Was ist der Status Quo in der KI-Nutzung? Wo geht noch mehr und welche Entwicklungen können zukünftig helfen, den Bauturbo zu zünden?</desc>
   </programme>
   <programme start="20261205080000 +0000" stop="20261205094500 +0000" channel="phoenix.de">
     <title lang="de">ARD-aktuell</title>
@@ -278496,7 +278520,7 @@
   </programme>
   <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="rtluhd.de">
     <title lang="de">Explosiv - Das Magazin</title>
-    <desc lang="de">Aktuell, mitreißend und gefährlich ehrlich - das ist Deutschlands beliebtestes tägliches Boulevard-Magazin. "Explosiv" präsentiert die Geschichten, die Deutschland bewegen und regelmäßig für öffentliche Diskussionen sorgen.</desc>
+    <desc lang="de">"Kackmann": Kaan Çagman macht Namens-Versprecher zur Marke / Spott für Meghan Markles Adventskalender / Teenager aus Hamburg zwingt Mädchen in den USA zum Selbstmord. Jetzt spricht die Mutter des Opfers!</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Magazin</category>
