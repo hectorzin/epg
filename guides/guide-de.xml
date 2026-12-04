@@ -2507,7 +2507,11 @@
   </programme>
   <programme start="20261204013900 +0000" stop="20261204031100 +0000" channel="3sat.de@Germany">
     <title lang="de">Kundschafter des Friedens - Kubanische Nächte</title>
-    <desc lang="de">Deutschland 2025 Einst waren sie die Crème de la Crème unter den Geheimagenten, die Kundschafter des Friedens haben sogar Fidel Castro beim Staatsbesuch an der Ostsee das Leben gerettet. Ausgerechnet auf Kuba schlittern die pensionierten Auslandsspione der DDR jetzt noch einmal in ein großes neues Abenteuer, als sie anlässlich der Beerdigung ihres alten Mentors in ihren Idealen herausgefordert werden. Darsteller: Falk - Henry Hübchen Tamara - Katharina Thalbach Helene - Corinna Harfouch Locke - Thomas Thieme Harry - Winfried Glatzeder Soler - Alberto Ruano Regie: Robert Thalheim Buch/Autor: Peer Klehmet, Robert Talheim HD-Produktion</desc>
+    <desc lang="de">Die pensionierten DDR-Spione Falk, Locke und Harry haben gerade an der Beerdigung ihres Mentors teilgenommen, als eine neue Aufgabe ihr Eingreifen erfordert: Sie nehmen sich vor, die allerletzte Bastion des Sozialismus vor dem nahenden Ausverkauf zu bewahren. Die Mission läuft jedoch nicht ganz reibungslos, denn mit ihrem bisher größten Gegner haben sie nicht gerechnet: Vollpension und Cuba Libre.</desc>
+    <date>20250101</date>
+    <category lang="de">100-Spielfilm</category>
+    <category lang="de">Comedy</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204031100 +0000" stop="20261204034000 +0000" channel="3sat.de@Germany">
     <title lang="de">Winterliche Schweiz per Bahn II (1/4)</title>
@@ -5167,8 +5171,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204173000 +0000" stop="20261204174500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Lug ins Land</title>
@@ -5189,8 +5199,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261204180000 +0000" stop="20261204183000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204183000 +0000" stop="20261204184500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">allgäu.tv Spezial Ernährung (Wh.)</title>
@@ -5207,8 +5223,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261204190000 +0000" stop="20261204193000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Bei BAUEN &amp; WOHNEN bekommen Sie Hintergrundinformationen, News und Wissenswertes rund um Themen, die das Leben schöner gestalten. (Wh.)</title>
@@ -5220,8 +5242,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261204200000 +0000" stop="20261204203000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204203000 +0000" stop="20261204204500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Westallgäu und vom Bodensee 3. Dezember 2026 (Wh.)</title>
@@ -5242,8 +5270,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261204210000 +0000" stop="20261204213000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204213000 +0000" stop="20261204214500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Land und Leute aus Mindelheim (Wh.)</title>
@@ -5265,24 +5299,54 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261204220000 +0000" stop="20261204223000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204223000 +0000" stop="20261204230000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204230000 +0000" stop="20261204233000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204233000 +0000" stop="20261205000000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205000000 +0000" stop="20261205003000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205003000 +0000" stop="20261205004500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Oberallgäu und Kempten vom 26. November 2026 (Wh.)</title>
@@ -5303,8 +5367,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205010000 +0000" stop="20261205013000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205013000 +0000" stop="20261205014500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Westallgäu und vom Bodensee 3. Dezember 2026 (Wh.)</title>
@@ -5325,8 +5395,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205023000 +0000" stop="20261205024500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Oberallgäu und Kempten vom 26. November 2026 (Wh.)</title>
@@ -5347,8 +5423,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205033000 +0000" stop="20261205034500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Westallgäu und vom Bodensee 3. Dezember 2026 (Wh.)</title>
@@ -5369,8 +5451,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Der Allgäuer Sporttalk mit Extremsportler Thomas Köppl (Wh.)</title>
@@ -5382,8 +5470,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205053000 +0000" stop="20261205054500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Oberallgäu und Kempten vom 26. November 2026 (Wh.)</title>
@@ -5404,8 +5498,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Der Allgäuer Sporttalk mit Extremsportler Thomas Köppl (Wh.)</title>
@@ -5417,8 +5517,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205070000 +0000" stop="20261205073000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205073000 +0000" stop="20261205074500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Land und Leute aus Mindelheim (Wh.)</title>
@@ -5439,8 +5545,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205080000 +0000" stop="20261205083000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205083000 +0000" stop="20261205084500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Ostallgäu und Kaufbeuren: Die Entwicklung der E-Mobilität im privaten Bereich. (Wh.)</title>
@@ -5461,8 +5573,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205093000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205093000 +0000" stop="20261205100000 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Der Allgäuer Sporttalk mit Extremsportler Thomas Köppl (Wh.)</title>
@@ -5474,12 +5592,24 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205100000 +0000" stop="20261205103000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205111500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Oberallgäu und Kempten vom 26. November 2026 (Wh.)</title>
@@ -5518,8 +5648,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205123000 +0000" stop="20261205124500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Oberallgäu und Kempten vom 26. November 2026 (Wh.)</title>
@@ -5540,8 +5676,14 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205130000 +0000" stop="20261205133000 +0000" channel="AllgauTV.de@SD">
-    <title lang="de">allgäu.tv Nachrichten vom 4. Dezember 2026 (Wh.)</title>
-    <desc lang="de">Was bewegt das Allgäu? Diese Frage beantworten wir Ihnen täglich in den allgäu.tv Nachrichten. In einer halben Stunde berichten wir Ihnen von politischen Entscheidungen, geben Ihnen Einblicke in die Allgäuer Kulturlandschaft, nehmen Sie mit zu faszinierenden Menschen und zeigen Ihnen die schönen Seiten des Allgäus. (Eine Sendung von allgäu.tv)\nProduziert in HD. Informationen zu Sender und Programm unter www.allgäu.tv</desc>
+    <title lang="de">Die allgäu.tv Nachrichten am 04.12.2026 - Heute mit Moderatorin Angelina Reusch (Wh.)</title>
+    <sub-title lang="de">Die allgäu.tv Nachrichten</sub-title>
+    <desc lang="de">Die Sendung präsentiert die wichtigsten Nachrichten und Geschehnisse aus der Allgäuer Region.</desc>
+    <date>20220101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Gesellschaft</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205133000 +0000" stop="20261205134500 +0000" channel="AllgauTV.de@SD">
     <title lang="de">Aus dem Westallgäu und vom Bodensee 3. Dezember 2026 (Wh.)</title>
@@ -23254,26 +23396,26 @@
     <category lang="de">500-Information</category>
     <category lang="de">Reportage</category>
   </programme>
-  <programme start="20261204074000 +0000" stop="20261204090700 +0000" channel="BeINMoviesTurk.de@SD">
+  <programme start="20261204074000 +0000" stop="20261204090800 +0000" channel="BeINMoviesTurk.de@SD">
     <title lang="de">Kayıp Kızlar</title>
     <desc lang="de">Kolluk kuvvetleri onları ailelerine teslim eder ancak sonradan tekrar kendilerini kötü ellerde bulur. Oradan kurtulmak hiç de kolay olmayacaktır.</desc>
     <date>19840101</date>
     <category lang="de">100-Spielfilm</category>
     <category lang="de">Drama</category>
   </programme>
-  <programme start="20261204090700 +0000" stop="20261204104800 +0000" channel="BeINMoviesTurk.de@SD">
+  <programme start="20261204090800 +0000" stop="20261204104800 +0000" channel="BeINMoviesTurk.de@SD">
     <title lang="de">İstiyorum</title>
     <desc lang="de">Burada Hakan adında manken bir gençle tanışır. İkili kısa sürede duygusal olarak yakınlaşır. Ancak Turgut bu sırada yerini tespit ettiği Bülent'i zorla İstanbul'a getirir.</desc>
     <date>20260101</date>
   </programme>
-  <programme start="20261204104800 +0000" stop="20261204121400 +0000" channel="BeINMoviesTurk.de@SD">
+  <programme start="20261204104800 +0000" stop="20261204121200 +0000" channel="BeINMoviesTurk.de@SD">
     <title lang="de">Yumurcak KÜÇÜk Şahİt</title>
     <date>19720101</date>
     <category lang="de">100-Spielfilm</category>
     <category lang="de">Krimi</category>
     <category lang="de">Thriller</category>
   </programme>
-  <programme start="20261204121400 +0000" stop="20261204134900 +0000" channel="BeINMoviesTurk.de@SD">
+  <programme start="20261204121200 +0000" stop="20261204134700 +0000" channel="BeINMoviesTurk.de@SD">
     <title lang="de">Vahsi Gelin</title>
     <desc lang="de">Üniversite ögrencisi Necmiye'yi ailesi zorlayarak, aga ogly Temel ile evlendirmek ister. Necmiye nisan töreninden kacar ve bir otele sıgınır, burada, yakısıklı ama kaba yazar Murat ile yolları kesisir.</desc>
     <date>19780101</date>
@@ -23283,14 +23425,14 @@
     <category lang="de">Comedy</category>
     <country lang="de">TR</country>
   </programme>
-  <programme start="20261204134900 +0000" stop="20261204153600 +0000" channel="BeINMoviesTurk.de@SD">
+  <programme start="20261204134700 +0000" stop="20261204153400 +0000" channel="BeINMoviesTurk.de@SD">
     <title lang="de">Ceylin</title>
     <date>20220101</date>
     <category lang="de">100-Spielfilm</category>
     <category lang="de">Drama</category>
     <country lang="de">TR</country>
   </programme>
-  <programme start="20261204153600 +0000" stop="20261204170600 +0000" channel="BeINMoviesTurk.de@SD">
+  <programme start="20261204153400 +0000" stop="20261204170500 +0000" channel="BeINMoviesTurk.de@SD">
     <title lang="de">Gelincik</title>
     <desc lang="de">Buyuk bir sehrin pembe sahteligi ve kokusmuslugunda insanligini unutan Fato bundan kurtulmak icin sakin bir tatil kasabasina gelir.</desc>
     <date>19780101</date>
@@ -23299,14 +23441,14 @@
     <category lang="de">Abenteuer</category>
     <country lang="de">TR</country>
   </programme>
-  <programme start="20261204170600 +0000" stop="20261204190000 +0000" channel="BeINMoviesTurk.de@SD">
+  <programme start="20261204170500 +0000" stop="20261204190000 +0000" channel="BeINMoviesTurk.de@SD">
     <title lang="de">Cemil Şov</title>
     <date>20210101</date>
     <category lang="de">100-Spielfilm</category>
     <category lang="de">Thriller</category>
     <country lang="de">TR</country>
   </programme>
-  <programme start="20261204190000 +0000" stop="20261204210000 +0000" channel="BeINMoviesTurk.de@SD">
+  <programme start="20261204190000 +0000" stop="20261204205900 +0000" channel="BeINMoviesTurk.de@SD">
     <title lang="de">Neseli Hayat</title>
     <desc lang="de">Saadet zincirinden yedigi darbenin ardindan hayati çöküse geçen Riza, geçimini saglamak için Noel Baba kiliginda bir oyuncakcida çalismaya baslar.</desc>
     <date>20090101</date>
@@ -23314,7 +23456,7 @@
     <category lang="de">Comedy</category>
     <country lang="de">TR</country>
   </programme>
-  <programme start="20261204210000 +0000" stop="20261204223200 +0000" channel="BeINMoviesTurk.de@SD">
+  <programme start="20261204205900 +0000" stop="20261204223200 +0000" channel="BeINMoviesTurk.de@SD">
     <title lang="de">Kayıp Kızlar</title>
     <desc lang="de">Kolluk kuvvetleri onları ailelerine teslim eder ancak sonradan tekrar kendilerini kötü ellerde bulur. Oradan kurtulmak hiç de kolay olmayacaktır.</desc>
     <date>19840101</date>
@@ -48194,7 +48336,7 @@
   <programme start="20261204131000 +0000" stop="20261204140000 +0000" channel="DasErste.de@Germany">
     <title lang="de">Rote Rosen (4434)</title>
     <sub-title lang="de">Folge 4434</sub-title>
-    <desc lang="de">Starke Frauen stehen vor den Trümmern ihres Lebens und wollen sich beruflich sowie privat selbst verwirklichen. Dabei zentrieren sich Geschichten um Liebe und Familienchaos, um das Hotel "Drei Könige" in Lüneburg sowie das Rosenhaus.</desc>
+    <desc lang="de">Flora beendet die Freundschaft zu Franka, weil sie ihr die Schuld an der Trennung von Raphael gibt. Nach einem missglückten Telefonat mit Raphael will Flora Franka zur Rede stellen und gerät dabei mitten in einen Überfall in der Gärtnerei.</desc>
     <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Soap</category>
@@ -48507,10 +48649,11 @@
   <programme start="20261205074500 +0000" stop="20261205075500 +0000" channel="DasErste.de@Germany">
     <title lang="de">POV - Deine Geschichte zählt</title>
     <sub-title lang="de">Meine Gaming-Sucht · Das Leben verzockt?</sub-title>
-    <desc lang="de">Gezeigt werden die Geschichten von verschiedenen Menschen mit außergewöhnlichen Lebensgeschichten, die mutig über ihre Erfahrungen und Erlebnisse sprechen. Man lernt ihr direktes Umfeld kennen und damit unterschiedliche Blickwinkel.</desc>
+    <desc lang="de">Innerhalb von vier Jahren sammelte Lucas rund 15.000 Spielstunden an. In einem Gespräch zeigt er auf, wie er seine Gamingsucht schließlich besiegt hat und was ihm bis heute dabei hilft, den Alltag ohne ständiges Spielen zu meistern.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
     <episode-num system="xmltv_ns">0.43.0/1</episode-num>
     <episode-num system="onscreen">S01E44</episode-num>
   </programme>
@@ -48732,8 +48875,12 @@
   </programme>
   <programme start="20261205224000 +0000" stop="20261205234000 +0000" channel="DasErste.de@Germany">
     <title lang="de">Mike Krüger - Ein Porträt</title>
-    <desc lang="de">Die Zuschauer kennen und schätzen Mike Krüger als humorvollen, sympathischen Entertainer, der sie seit Jahrzehnten mit seinen Liedern, TV-Shows, Bühnenprogrammen und Filmen begeistert. Mit seinem eigenen YouTube-Kanal erreicht er inzwischen auch ein deutlich jüngeres Publikum. Die Dokumentation zeigt Mike Krüger u. a. mit seiner Frau Birgit, begleitet ihn ins Musikstudio, wo er mit seinem besten Freund Slizzy Bob am laufenden Band Gags und Songs für das Internet produziert, und zeigt ihn beim Golf mit Freund und HSV-Legende Bernd Wehmeyer. Es kommen enge Freund*innen, Kolleg*innen und Wegbegleiter*innen zu Wort.</desc>
+    <desc lang="de">Seit Jahrzehnten begeistert der Entertainer Mike Krüger mit seinen Liedern und Bühnenprogrammen. Über YouTube erreicht er auch jüngere Fans. Nun gewährt er private Einblicke in seinen Alltag. Zudem äußern sich Freunde über ihn.</desc>
     <date>20260101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Dokumentation</category>
+    <category lang="de">Biografie</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205234000 +0000" stop="20261205234500 +0000" channel="DasErste.de@Germany">
     <title lang="de">Tagesschau</title>
@@ -49170,7 +49317,7 @@
     <category lang="de">Dokumentation</category>
     <country lang="de">AT</country>
   </programme>
-  <programme start="20261204114000 +0000" stop="20261204124500 +0000" channel="DF1.de@SD">
+  <programme start="20261204114000 +0000" stop="20261204124000 +0000" channel="DF1.de@SD">
     <title lang="de">Genius</title>
     <desc lang="de">Entdecken Sie geniale Produkte, die Ihren Alltag erleichtern! Genius Shopping bietet innovative Lösungen, die Ihr Leben verbessern - von praktischen Haushaltshelfern bis zu Lifestyle-Produkten.</desc>
     <date>20250101</date>
@@ -49178,7 +49325,16 @@
     <category lang="de">Lifestyle</category>
     <country lang="de">US</country>
   </programme>
-  <programme start="20261204124500 +0000" stop="20261204150500 +0000" channel="DF1.de@SD">
+  <programme start="20261204124000 +0000" stop="20261204125500 +0000" channel="DF1.de@SD">
+    <title lang="de">Horizont</title>
+    <sub-title lang="de">Schönheit aus aller Welt - Der Schmucksteinschleifer</sub-title>
+    <desc lang="de">Mit Feingefühl und gutem Auge bringt Ernstotto Biehl in einer 500 Jahre alten Werkstatt Edelsteine zum Glänzen.</desc>
+    <date>20170101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">AT,DE</country>
+  </programme>
+  <programme start="20261204125500 +0000" stop="20261204150500 +0000" channel="DF1.de@SD">
     <title lang="de">U23 Nationalmannschaft der Frauen</title>
   </programme>
   <programme start="20261204150500 +0000" stop="20261204151500 +0000" channel="DF1.de@SD">
@@ -107733,6 +107889,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -107927,6 +108084,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -108280,6 +108438,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -108662,6 +108821,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -116823,7 +116983,7 @@
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="ntv.de@Germany">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -116851,7 +117011,7 @@
   </programme>
   <programme start="20261204123000 +0000" stop="20261204130000 +0000" channel="ntv.de@Germany">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -116879,7 +117039,7 @@
   </programme>
   <programme start="20261204133000 +0000" stop="20261204140000 +0000" channel="ntv.de@Germany">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -116936,7 +117096,7 @@
   </programme>
   <programme start="20261204153000 +0000" stop="20261204160000 +0000" channel="ntv.de@Germany">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -117021,7 +117181,7 @@
   </programme>
   <programme start="20261204183000 +0000" stop="20261204190000 +0000" channel="ntv.de@Germany">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -124373,7 +124533,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204093000 +0000" stop="20261204103000 +0000" channel="phoenix.de@HD">
+  <programme start="20261204093000 +0000" stop="20261204103500 +0000" channel="phoenix.de@HD">
     <title lang="de">Maybrit Illner</title>
     <sub-title lang="de">maybrit illner</sub-title>
     <desc lang="de">Die Moderatorin Maybrit Illner präsentiert Gäste aus Politik und Gesellschaft. Gemeinsam mit ihrer Gesprächsrunde diskutiert sie die aktuellen Themen aus Deutschland und der Welt. Dabei geht es oft kontrovers und schlagfertig zu.</desc>
@@ -124383,7 +124543,7 @@
     <category lang="de">Talkshow</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204103000 +0000" stop="20261204104500 +0000" channel="phoenix.de@HD">
+  <programme start="20261204103500 +0000" stop="20261204105000 +0000" channel="phoenix.de@HD">
     <title lang="de">phoenix plus</title>
     <sub-title lang="de">ZDF Produktion zu Klimakonferenz</sub-title>
     <desc lang="de">Aktuelle gesellschaftliche, politische und wirtschaftliche Themen stehen im Mittelpunkt einer vertiefenden Betrachtung. Durch sachliche Reportagen, fundierte Hintergrundberichte und Analysen werden relevante Ereignisse umfassend beleuchtet.</desc>
@@ -124393,7 +124553,7 @@
     <category lang="de">Dokumentation</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204104500 +0000" stop="20261204110000 +0000" channel="phoenix.de@HD">
+  <programme start="20261204105000 +0000" stop="20261204110000 +0000" channel="phoenix.de@HD">
     <title lang="de">phoenix plus</title>
     <sub-title lang="de">Europas atomare Abschreckung</sub-title>
     <desc lang="de">Kann die EU sich noch auf den atomaren Schutzschirm der Amerikaner verlassen? Emmanuel Macron kündigt bei seiner Grundsatzrede auf dem Marinestützpunkt Ile Longue an, dass er sein Nukleararsenal ausbauen will, um Frankreich und Europa zu schützen.</desc>
@@ -124423,7 +124583,17 @@
     <category lang="de">Dokumentation</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261204190000 +0000" channel="phoenix.de@HD">
+  <programme start="20261204130000 +0000" stop="20261204140000 +0000" channel="phoenix.de@HD">
+    <title lang="de">phoenix vor ort</title>
+    <sub-title lang="de">vom 04.12.2026, 14:00:00 Uhr</sub-title>
+    <desc lang="de">Informiert wird ausführlich über das politische und gesellschaftliche Geschehen in Deutschland, Europa und der Welt. Neben den Übertragungen wichtiger politischer Ereignisse werden in Gesprächen mit Experten aktuelle Debatten analysiert.</desc>
+    <date>20260101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Politik</category>
+    <category lang="de">Nachrichten</category>
+    <country lang="de">DE</country>
+  </programme>
+  <programme start="20261204140000 +0000" stop="20261204190000 +0000" channel="phoenix.de@HD">
     <title lang="de">phoenix vor ort</title>
     <sub-title lang="de">vom 04.12.2026, 14:00:00 Uhr</sub-title>
     <desc lang="de">Informiert wird ausführlich über das politische und gesellschaftliche Geschehen in Deutschland, Europa und der Welt. Neben den Übertragungen wichtiger politischer Ereignisse werden in Gesprächen mit Experten aktuelle Debatten analysiert.</desc>
@@ -128827,8 +128997,11 @@
   </programme>
   <programme start="20261205210000 +0000" stop="20261205220000 +0000" channel="QVC.de@SD">
     <title lang="de">SCHWARZWALD-MANUFAKTUR TANNENGLÜCK Fleisch- &amp; Wurstwaren</title>
-    <desc lang="de">Genussküche.</desc>
+    <desc lang="de">Tannenglück bietet traditionelle Fleisch- und Wurstspezialitäten aus dem Schwarzwald an. Das Sortiment umfasst sowohl vorgegarte Gerichte wie Schäufele und Wildgulasch als auch Salami- und Wurstwaren, die über Plattformen wie QVC vertrieben werden.</desc>
     <date>20260101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Lifestyle</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="QVC.de@SD">
     <title lang="de">AFFENTALER Wein</title>
@@ -130120,7 +130293,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261204060000 +0000" stop="20261204061000 +0000" channel="Rai1.de@SD">
+  <programme start="20261204060000 +0000" stop="20261204060800 +0000" channel="Rai1.de@SD">
     <title lang="de">Tg1</title>
     <sub-title lang="de">04.12.2026, 07:00</sub-title>
     <desc lang="de">Edizione del notiziario televisivo a cura della redazione giornalistica di Rai 1. Ogni giorno, le informazioni più importanti a livello nazionale e internazionale: cronaca, politica, cultura, società e sport.</desc>
@@ -130129,9 +130302,9 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261204061000 +0000" stop="20261204070000 +0000" channel="Rai1.de@SD">
+  <programme start="20261204060800 +0000" stop="20261204070000 +0000" channel="Rai1.de@SD">
     <title lang="de">Che tempo fa</title>
-    <sub-title lang="de">04.12.2026, 07:10</sub-title>
+    <sub-title lang="de">04.12.2026, 07:08</sub-title>
     <desc lang="de">Programma di informazione in merito alle previsioni meteo. Aggiornamenti sulla situazione nazionale a cura del servizio meteorologico dell'Aeronautica Militare.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -130295,7 +130468,7 @@
     <category lang="de">Unterhaltung</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261204203000 +0000" stop="20261204230000 +0000" channel="Rai1.de@SD">
+  <programme start="20261204203000 +0000" stop="20261204231500 +0000" channel="Rai1.de@SD">
     <title lang="de">Festival dello Zecchino d'Oro 2026</title>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -130303,16 +130476,16 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
   </programme>
-  <programme start="20261204230000 +0000" stop="20261204230500 +0000" channel="Rai1.de@SD">
+  <programme start="20261204231500 +0000" stop="20261204232000 +0000" channel="Rai1.de@SD">
     <title lang="de">Tg1</title>
-    <sub-title lang="de">05.12.2026, 00:00</sub-title>
+    <sub-title lang="de">05.12.2026, 00:15</sub-title>
     <desc lang="de">Edizione del notiziario televisivo a cura della redazione giornalistica di Rai 1. Ogni giorno, le informazioni più importanti a livello nazionale e internazionale: cronaca, politica, cultura, società e sport.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261204230500 +0000" stop="20261205001500 +0000" channel="Rai1.de@SD">
+  <programme start="20261204232000 +0000" stop="20261205003000 +0000" channel="Rai1.de@SD">
     <title lang="de">Tv7</title>
     <desc lang="de">Una finestra sul mondo: settimanale di approfondimento a cura della redazione del Tg1. Ininterrottamente dal gennaio 1963, il rotocalco informa gli italiani in merito a politica, cultura, spettacolo, cronaca e sport.</desc>
     <date>20260101</date>
@@ -130321,22 +130494,22 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205001500 +0000" stop="20261205011000 +0000" channel="Rai1.de@SD">
+  <programme start="20261205003000 +0000" stop="20261205012500 +0000" channel="Rai1.de@SD">
     <title lang="de">La Nottatanza</title>
     <desc lang="de">I contenuti inediti di Rosario Fiorello, Fabrizio Biggio e dei loro ospiti, che mescolano notizie, comicità, musica e improvvisazione.</desc>
     <date>20260101</date>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205011000 +0000" stop="20261205011500 +0000" channel="Rai1.de@SD">
+  <programme start="20261205012500 +0000" stop="20261205013000 +0000" channel="Rai1.de@SD">
     <title lang="de">Che tempo fa</title>
-    <sub-title lang="de">05.12.2026, 02:10</sub-title>
+    <sub-title lang="de">05.12.2026, 02:25</sub-title>
     <desc lang="de">Programma di informazione in merito alle previsioni meteo. Aggiornamenti sulla situazione nazionale a cura del servizio meteorologico dell'Aeronautica Militare.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205011500 +0000" stop="20261205024500 +0000" channel="Rai1.de@SD">
+  <programme start="20261205013000 +0000" stop="20261205030000 +0000" channel="Rai1.de@SD">
     <title lang="de">Sottovoce e dintorni</title>
     <desc lang="de">Gigi Marzullo discute con i suoi ospiti di arte, cinema, musica e libri. Inoltre, ripercorre l'itinerario umano, artistico e professionale di personaggi dello sport, dello spettacolo o della cultura.</desc>
     <date>20260101</date>
@@ -130345,7 +130518,7 @@
     <category lang="de">Reportage</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205024500 +0000" stop="20261205033000 +0000" channel="Rai1.de@SD">
+  <programme start="20261205030000 +0000" stop="20261205034500 +0000" channel="Rai1.de@SD">
     <title lang="de">Doc Martin</title>
     <sub-title lang="de">Driving Mr. McLynn</sub-title>
     <desc lang="de">Martin esorta Louisa a darsi una calmata dopo averla beccata a spostare mobili. Martin rifiuta di concedere un permesso di parcheggio per disabili a una coppia di anziani, che non sembra averne diritto.</desc>
@@ -130358,9 +130531,9 @@
     <episode-num system="xmltv_ns">3.3.0/1</episode-num>
     <episode-num system="onscreen">S04E04</episode-num>
   </programme>
-  <programme start="20261205033000 +0000" stop="20261205050000 +0000" channel="Rai1.de@SD">
+  <programme start="20261205034500 +0000" stop="20261205050000 +0000" channel="Rai1.de@SD">
     <title lang="de">RAI News</title>
-    <sub-title lang="de">05.12.2026, 04:30</sub-title>
+    <sub-title lang="de">05.12.2026, 04:45</sub-title>
     <desc lang="de">Edizione del notiziario televisivo a cura della redazione giornalistica di RAI News. Ogni giorno, le informazioni più importanti a livello nazionale e internazionale: cronaca, politica, cultura, società e sport.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -130393,7 +130566,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205060500 +0000" stop="20261205065500 +0000" channel="Rai1.de@SD">
+  <programme start="20261205060500 +0000" stop="20261205070000 +0000" channel="Rai1.de@SD">
     <title lang="de">Settegiorni Parlamento</title>
     <desc lang="de">Inchieste, servizi e interviste sui temi più importanti in discussione al Senato e alla Camera. Una finestra aperta sui lavori parlamentari italiani, dalle proposte di legge alle riunioni di commissione.</desc>
     <date>20260101</date>
@@ -130401,15 +130574,6 @@
     <category lang="de">Politik</category>
     <category lang="de">Nachrichten</category>
     <category lang="de">Reportage</category>
-    <country lang="de">IT</country>
-  </programme>
-  <programme start="20261205065500 +0000" stop="20261205070000 +0000" channel="Rai1.de@SD">
-    <title lang="de">Che tempo fa</title>
-    <sub-title lang="de">05.12.2026, 07:55</sub-title>
-    <desc lang="de">Programma di informazione in merito alle previsioni meteo. Aggiornamenti sulla situazione nazionale a cura del servizio meteorologico dell'Aeronautica Militare.</desc>
-    <date>20260101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
   <programme start="20261205070000 +0000" stop="20261205072000 +0000" channel="Rai1.de@SD">
@@ -130429,9 +130593,20 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205073500 +0000" stop="20261205080000 +0000" channel="Rai1.de@SD">
+  <programme start="20261205073500 +0000" stop="20261205075500 +0000" channel="Rai1.de@SD">
     <title lang="de">Uno mattina in famiglia</title>
-    <sub-title lang="de">05.12.2026, 08:35</sub-title>
+    <sub-title lang="de">05.12.2026, 08:55</sub-title>
+    <desc lang="de">In diretta dagli studi RAI, una serie di rubriche dedicate all'approfondimento su vari temi d'attualità e non. I conduttori ci accompagnano così alla scoperta di ricette, consigli salutari e delle notizie del momento.</desc>
+    <date>20260101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Unterhaltung</category>
+    <category lang="de">Talkshow</category>
+    <country lang="de">IT</country>
+  </programme>
+  <programme start="20261205075500 +0000" stop="20261205080000 +0000" channel="Rai1.de@SD">
+    <title lang="de">Uno mattina in famiglia</title>
+    <sub-title lang="de">05.12.2026, 08:55</sub-title>
     <desc lang="de">In diretta dagli studi RAI, una serie di rubriche dedicate all'approfondimento su vari temi d'attualità e non. I conduttori ci accompagnano così alla scoperta di ricette, consigli salutari e delle notizie del momento.</desc>
     <date>20260101</date>
     <category lang="de">400-Show</category>
@@ -130693,12 +130868,15 @@
   </programme>
   <programme start="20261204030500 +0000" stop="20261204031500 +0000" channel="Rai2.de@SD">
     <title lang="de">Impazienti</title>
-    <desc lang="de">Nessuna ferita, per fortuna, ma da un incidente automobilistico ha inizio un'interminabile controversia tra due uomini con l'unico obiettivo di incassare il risarcimento.</desc>
+    <sub-title lang="de">Sorrisini; Arrivederci</sub-title>
+    <desc lang="de">Anche per Alberto e Chicco è arrivato, alla fine, il tempo di lasciare definitivamente l'ospedale e di essere dimessi.</desc>
     <date>20140101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Comedy</category>
     <category lang="de">Sitcom</category>
     <country lang="de">IT</country>
+    <episode-num system="xmltv_ns">0.39.0/1</episode-num>
+    <episode-num system="onscreen">S01E40</episode-num>
   </programme>
   <programme start="20261204031500 +0000" stop="20261204032000 +0000" channel="Rai2.de@SD">
     <title lang="de">Piloti</title>
@@ -130999,7 +131177,7 @@
     <category lang="de">Reportage</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261204234500 +0000" stop="20261205020200 +0000" channel="Rai2.de@SD">
+  <programme start="20261204234500 +0000" stop="20261205015400 +0000" channel="Rai2.de@SD">
     <title lang="de">Sulle ali della musica</title>
     <desc lang="de">Ripercorriamo la vera storia di Antonia Brico, prima donna a dirigere un'orchestra sinfonica, arrivata in America dall'Olanda ancora bambina. Antonia voleva diventare direttrice d'orchestra, ma nessuno la prendeva sul serio poiché donna.</desc>
     <date>20180101</date>
@@ -131009,7 +131187,7 @@
     <category lang="de">Biografie</category>
     <country lang="de">NL,BE</country>
   </programme>
-  <programme start="20261205020200 +0000" stop="20261205020500 +0000" channel="Rai2.de@SD">
+  <programme start="20261205015400 +0000" stop="20261205020000 +0000" channel="Rai2.de@SD">
     <title lang="de">Meteo 2</title>
     <desc lang="de">Uno sguardo alle previsioni del tempo di oggi e dei prossimi giorni in Italia, con indicazioni delle temperature minime e massime in tutta la penisola.</desc>
     <date>20140101</date>
@@ -131017,7 +131195,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205020500 +0000" stop="20261205021000 +0000" channel="Rai2.de@SD">
+  <programme start="20261205020000 +0000" stop="20261205020500 +0000" channel="Rai2.de@SD">
     <title lang="de">Appuntamento al cinema</title>
     <desc lang="de">Guida alle produzioni cinematografiche nazionali e straniere per essere sempre informati, in anteprima, sulle pellicole in uscita in italia. Uno sguardo ai trailer dei film che ci attendono al cinema.</desc>
     <date>20260101</date>
@@ -131025,7 +131203,7 @@
     <category lang="de">Magazin</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205021000 +0000" stop="20261205030000 +0000" channel="Rai2.de@SD">
+  <programme start="20261205020500 +0000" stop="20261205025500 +0000" channel="Rai2.de@SD">
     <title lang="de">Hotel Portofino</title>
     <desc lang="de">Durante la festa per il lancio del profumo di Claudine, Bella lotta per ottenere la sovvenzione aziendale di cui ha bisogno. Mentre Lucian e Constance si preparano a fuggire, il piano di Cecil per uccidere Danioni fallisce.</desc>
     <date>20240101</date>
@@ -131037,7 +131215,7 @@
     <episode-num system="xmltv_ns">2.5.0/1</episode-num>
     <episode-num system="onscreen">S03E06</episode-num>
   </programme>
-  <programme start="20261205030000 +0000" stop="20261205031000 +0000" channel="Rai2.de@SD">
+  <programme start="20261205025500 +0000" stop="20261205030000 +0000" channel="Rai2.de@SD">
     <title lang="de">Zio Gianni</title>
     <desc lang="de">Perso il lavoro e cacciato di casa dalla moglie, Gianni Coletti, a cinquant'anni, si ritrova a dover reinventare la sua vita. Va a vivere in un piccolo appartamento, ma lo deve condividere con tre ragazzi ventenni.</desc>
     <date>20140101</date>
@@ -131046,16 +131224,7 @@
     <category lang="de">Sitcom</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205031000 +0000" stop="20261205032000 +0000" channel="Rai2.de@SD">
-    <title lang="de">Impazienti</title>
-    <desc lang="de">Nessuna ferita, per fortuna, ma da un incidente automobilistico ha inizio un'interminabile controversia tra due uomini con l'unico obiettivo di incassare il risarcimento.</desc>
-    <date>20140101</date>
-    <category lang="de">200-Serie</category>
-    <category lang="de">Comedy</category>
-    <category lang="de">Sitcom</category>
-    <country lang="de">IT</country>
-  </programme>
-  <programme start="20261205032000 +0000" stop="20261205033500 +0000" channel="Rai2.de@SD">
+  <programme start="20261205030000 +0000" stop="20261205033500 +0000" channel="Rai2.de@SD">
     <title lang="de">Piloti</title>
     <desc lang="de">Max Tortora ed Enrico Bertolino sono i due piloti della 'Piccione Airlines', la compagnia aerea del commendatore Aurelio Piccione.</desc>
     <date>20070101</date>
@@ -131257,15 +131426,15 @@
   </programme>
   <programme start="20261205184500 +0000" stop="20261205193000 +0000" channel="Rai2.de@SD">
     <title lang="de">Blue Bloods</title>
-    <sub-title lang="de">Alla maniera dei Reagan</sub-title>
-    <desc lang="de">L'arcivescovo Kearns sa che un uomo che si è dichiarato colpevole di omicidio è in realtà innocente, ma non può tradire il segreto confessionale. Jamie affronta Joe Hill.</desc>
+    <sub-title lang="de">Ladri di libri</sub-title>
+    <desc lang="de">Un poliziotto viene aggredito brutalmente in un quartiere malfamato, la moglie chiede a Frank di rendergli onore, ma Frank intuisce che c'è qualcosa che non va. Eddie e Badillo indagano su un furto di libri rari.</desc>
     <date>20220101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Krimi</category>
     <category lang="de">Action</category>
     <country lang="de">US</country>
-    <episode-num system="xmltv_ns">11.11.0/1</episode-num>
-    <episode-num system="onscreen">S12E12</episode-num>
+    <episode-num system="xmltv_ns">11.12.0/1</episode-num>
+    <episode-num system="onscreen">S12E13</episode-num>
   </programme>
   <programme start="20261205193000 +0000" stop="20261205200000 +0000" channel="Rai2.de@SD">
     <title lang="de">Tg2</title>
@@ -131314,6 +131483,7 @@
   </programme>
   <programme start="20261204000500 +0000" stop="20261204001500 +0000" channel="Rai3.de@SD">
     <title lang="de">Parlamento Magazine</title>
+    <sub-title lang="de">Tg Parlamento</sub-title>
     <desc lang="de">Lo spazio di Rai Parlamento che ospita dal lunedì al venerdì una diversa rubrica al giorno, ovvero "Filo Diretto con i Territori", "Orizzonti d'Europa", "Le parole della politica" e "Lavori in corso".</desc>
     <date>20210101</date>
     <category lang="de">500-Information</category>
@@ -131423,6 +131593,7 @@
   </programme>
   <programme start="20261204114500 +0000" stop="20261204122000 +0000" channel="Rai3.de@SD">
     <title lang="de">Quante storie</title>
+    <sub-title lang="de">Ivano Dionigi e Matteo Zuppi</sub-title>
     <desc lang="de">Fatti, vicende, libri, film e mostre che raccontano i cambiamenti dell'Italia contemporanea. Tra interviste, dibattiti, recensioni e stroncature, è possibile osservare uno spaccato del paese.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -131501,7 +131672,6 @@
   </programme>
   <programme start="20261204142000 +0000" stop="20261204142500 +0000" channel="Rai3.de@SD">
     <title lang="de">Tg Parlamento</title>
-    <sub-title lang="de">Parlamento Magazine</sub-title>
     <desc lang="de">Una completa panoramica quotidiana sulle sedute della Camera dei Deputati e del Senato, con un'agenda delle attività parlamentari della giornata e sezioni informative sui principali progetti di legge.</desc>
     <date>20030101</date>
     <category lang="de">500-Information</category>
@@ -131613,12 +131783,31 @@
     <episode-num system="xmltv_ns">29.7084.0/1</episode-num>
     <episode-num system="onscreen">S30E7085</episode-num>
   </programme>
-  <programme start="20261204202000 +0000" stop="20261204230000 +0000" channel="Rai3.de@SD">
-    <title lang="de">Mi manda Rai Tre presenta</title>
-    <desc lang="de">Inchieste giornalistiche raccolte sul campo da Federico Ruffo e dalla sua squadra, reportage filmati e immagini esclusive.</desc>
+  <programme start="20261204202000 +0000" stop="20261204220000 +0000" channel="Rai3.de@SD">
+    <title lang="de">Fuga in Normandia</title>
+    <desc lang="de">Bernard Jordan, veterano della Seconda Guerra Mondiale, esce di nascosto dalla sua casa di cura per partecipare alla commemorazione del settantesimo anniversario dello sbarco in Normandia.</desc>
+    <date>20230101</date>
+    <category lang="de">100-Spielfilm</category>
+    <category lang="de">Komödie</category>
+    <category lang="de">Biografie</category>
+    <country lang="de">GB,FR,SE</country>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261204224500 +0000" channel="Rai3.de@SD">
+    <title lang="de">O anche no</title>
+    <desc lang="de">Ospiti illustri raccontano la vita di un gruppo di ragazzi disabili tra aspettative e realizzazione personale, e le loro attese, conquiste, tra difficoltà e lavoro, amore, bullismo e speranze di giovani come gli altri.</desc>
     <date>20260101</date>
-    <category lang="de">400-Show</category>
+    <category lang="de">500-Information</category>
+    <category lang="de">Gesellschaft</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">IT</country>
+  </programme>
+  <programme start="20261204224500 +0000" stop="20261204230000 +0000" channel="Rai3.de@SD">
+    <title lang="de">Blob</title>
+    <desc lang="de">Venti minuti di surrogato televisivo. La TV smontata, rimontata e messa a nudo attraverso un collage di frammenti per svelare cosa i video e i loro protagonisti di tutti i giorni ci dicono della realtà.</desc>
+    <date>20260101</date>
+    <category lang="de">200-Serie</category>
     <category lang="de">Unterhaltung</category>
+    <category lang="de">Verschiedenes</category>
     <country lang="de">IT</country>
   </programme>
   <programme start="20261204230000 +0000" stop="20261205000000 +0000" channel="Rai3.de@SD">
@@ -131647,6 +131836,7 @@
   </programme>
   <programme start="20261205002000 +0000" stop="20261205003000 +0000" channel="Rai3.de@SD">
     <title lang="de">Parlamento Magazine</title>
+    <sub-title lang="de">Tg Parlamento</sub-title>
     <desc lang="de">Lo spazio di Rai Parlamento che ospita dal lunedì al venerdì una diversa rubrica al giorno, ovvero "Filo Diretto con i Territori", "Orizzonti d'Europa", "Le parole della politica" e "Lavori in corso".</desc>
     <date>20210101</date>
     <category lang="de">500-Information</category>
@@ -131939,15 +132129,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">IT</country>
   </programme>
-  <programme start="20261205233000 +0000" stop="20261205233500 +0000" channel="Rai3.de@SD">
-    <title lang="de">Meteo 3</title>
-    <desc lang="de">Previsioni meteorologiche a cura della redazione del TG3 e dell'Aeronautica Militare. Dal 1993 la trasmissione si propone di informare il pubblico in modo semplice e diretto grazie a videografiche e letture fuori campo.</desc>
-    <date>20130101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Nachrichten</category>
-    <country lang="de">IT</country>
-  </programme>
-  <programme start="20261205233500 +0000" stop="20261206012000 +0000" channel="Rai3.de@SD">
+  <programme start="20261205233000 +0000" stop="20261206011000 +0000" channel="Rai3.de@SD">
     <title lang="de">Vieni Come Sei</title>
     <desc lang="de">Un'infermiera accompagna tre uomini diversamente abili in un viaggio a Montreal, per far sì che perdano la verginità in un bordello che si occupa di persone con bisogni speciali.</desc>
     <date>20190101</date>
@@ -137548,7 +137730,7 @@
     <category lang="de">Gesellschaft</category>
   </programme>
   <programme start="20261205170000 +0000" stop="20261205171000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026</title>
+    <title lang="de">Süd Blick Teil 1</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137558,7 +137740,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205171000 +0000" stop="20261205172000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026</title>
+    <title lang="de">Süd Blick Teil 2</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137568,7 +137750,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205172000 +0000" stop="20261205173000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026</title>
+    <title lang="de">Süd Blick Teil 3</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137578,7 +137760,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205173000 +0000" stop="20261205174500 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026</title>
+    <title lang="de">Süd Blick Teil 4</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137588,7 +137770,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205174500 +0000" stop="20261205180000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026</title>
+    <title lang="de">Süd Blick Teil 5</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137598,7 +137780,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205180000 +0000" stop="20261205181000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 1 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137608,7 +137790,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205181000 +0000" stop="20261205182000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 2 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137618,7 +137800,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205182000 +0000" stop="20261205183000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 3 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137628,7 +137810,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205183000 +0000" stop="20261205184500 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 4 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137638,7 +137820,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205184500 +0000" stop="20261205190000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 5 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137648,7 +137830,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205191000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 1 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137658,7 +137840,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205191000 +0000" stop="20261205192000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 2 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137668,7 +137850,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205192000 +0000" stop="20261205193000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 3 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137678,7 +137860,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205193000 +0000" stop="20261205194500 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 4 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137688,7 +137870,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205194500 +0000" stop="20261205200000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 5 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137698,7 +137880,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205200000 +0000" stop="20261205201000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 1 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137708,7 +137890,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205201000 +0000" stop="20261205202000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 2 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137718,7 +137900,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205202000 +0000" stop="20261205203000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 3 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137728,7 +137910,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205203000 +0000" stop="20261205204500 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 4 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137738,7 +137920,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205204500 +0000" stop="20261205210000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 5 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137748,7 +137930,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205210000 +0000" stop="20261205211000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 1 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137758,7 +137940,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205211000 +0000" stop="20261205212000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 2 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137768,7 +137950,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205212000 +0000" stop="20261205213000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 3 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137778,7 +137960,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205213000 +0000" stop="20261205214500 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 4 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137788,7 +137970,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205214500 +0000" stop="20261205220000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 5 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137798,7 +137980,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205220000 +0000" stop="20261205221000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 1 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137808,7 +137990,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205221000 +0000" stop="20261205222000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 2 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137818,7 +138000,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205222000 +0000" stop="20261205223000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 3 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137828,7 +138010,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205223000 +0000" stop="20261205224500 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 4 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137838,7 +138020,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205224500 +0000" stop="20261205230000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 5 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137848,7 +138030,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205230000 +0000" stop="20261205231000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 1 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137858,7 +138040,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205231000 +0000" stop="20261205232000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 2 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137868,7 +138050,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205232000 +0000" stop="20261205233000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 3 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137878,7 +138060,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205233000 +0000" stop="20261205234500 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 4 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -137888,7 +138070,7 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261205234500 +0000" stop="20261206000000 +0000" channel="RFO.de@SD">
-    <title lang="de">Süd Blick vom 5.12.2026 (Wh.)</title>
+    <title lang="de">Süd Blick Teil 5 (Wh.)</title>
     <sub-title lang="de">Süd Blick</sub-title>
     <desc lang="de">Das Sonntagsjournal informiert über Neuigkeiten in den Landkreisen Mühldorf und Altötting.</desc>
     <date>20210101</date>
@@ -165528,9 +165710,9 @@
   </programme>
   <programme start="20261204143000 +0000" stop="20261204150000 +0000" channel="SkySportBundesliga1.de@SD">
     <title lang="de">Fußball: Spielmacher Podcast von Sports 360 mit Sebastian Hellmann (Gast: Miron Muslic)</title>
-    <sub-title lang="de">Spielmacher Podcast von Sports 360 mit Sebastian Hellmann</sub-title>
-    <desc lang="de">Bei den Podcasts kommen diejenigen zu Wort, die den Fußball in Deutschland aktiv gestalten.</desc>
-    <date>20240101</date>
+    <sub-title lang="de">Gast: Miron Muslic</sub-title>
+    <desc lang="de">Vom Fußballplatz an das Mikro: Im Spielmacher-Vodcast mit Sebastian Hellmann kommen Persönlichkeiten zu Wort, die den Fußball in Deutschland gestalten.</desc>
+    <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Talkshow</category>
     <category lang="de">Fußball</category>
@@ -165613,7 +165795,7 @@
   <programme start="20261204224500 +0000" stop="20261204233000 +0000" channel="SkySportBundesliga1.de@SD">
     <title lang="de">2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show 14. Spieltag, Freitag</title>
     <sub-title lang="de">14. Spieltag, Freitag</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Es geht um Arminia Bielefeld gegen Dynamo Dresden sowie Energie Cottbus gegen VfL Osnabrück.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -165673,7 +165855,7 @@
   <programme start="20261205090000 +0000" stop="20261205094500 +0000" channel="SkySportBundesliga1.de@SD">
     <title lang="de">2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show 14. Spieltag, Freitag</title>
     <sub-title lang="de">14. Spieltag, Freitag</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Es geht um Arminia Bielefeld gegen Dynamo Dresden sowie Energie Cottbus gegen VfL Osnabrück.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -165751,7 +165933,7 @@
   <programme start="20261205201500 +0000" stop="20261205214500 +0000" channel="SkySportBundesliga1.de@SD">
     <title lang="de">BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 12. Spieltag, Samstag komplett</title>
     <sub-title lang="de">12. Spieltag, Samstag komplett</sub-title>
-    <desc lang="de">Die Zusammenfassung berichtet über alle Spiele und Tore des aktuellen Bundesliga-Spieltags.</desc>
+    <desc lang="de">Der zwölfte Spieltag zeigt die Spiele Bayer Leverkusen gegen Borussia Mönchengladbach, 1. FC Union Berlin gegen Hamburger SV, RB Leipzig gegen 1. FSV Mainz 05, FC Augsburg gegen 1. FC Köln und SC Freiburg gegen 1899 Hoffenheim.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -165787,7 +165969,7 @@
   <programme start="20261205234500 +0000" stop="20261206004500 +0000" channel="SkySportBundesliga1.de@SD">
     <title lang="de">2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 14. Spieltag, Samstag komplett</title>
     <sub-title lang="de">14. Spieltag, Samstag komplett</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Es geht um die Begegnungen 1. FC Nürnberg gegen VfL Bochum, 1. FC Kaiserslautern gegen SpVgg Greuther Fürth, Karlsruher SC gegen Holstein Kiel sowie Hannover 96 gegen Hertha BSC am 14. Spieltag.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -165879,7 +166061,7 @@
   <programme start="20261204193000 +0000" stop="20261204204500 +0000" channel="SkySportBundesliga3.de@SD">
     <title lang="de">Live 2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show 14. Spieltag, Freitag</title>
     <sub-title lang="de">14. Spieltag, Freitag</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Es geht um Arminia Bielefeld gegen Dynamo Dresden sowie Energie Cottbus gegen VfL Osnabrück.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -165938,7 +166120,7 @@
   <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="SkySportBundesliga3.de@SD">
     <title lang="de">2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 14. Spieltag, Samstag</title>
     <sub-title lang="de">14. Spieltag, Samstag</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Berichtet wird von den Highlights des 14. Spieltags.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -165955,7 +166137,7 @@
   <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="SkySportBundesliga3.de@SD">
     <title lang="de">2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 14. Spieltag, Samstag komplett</title>
     <sub-title lang="de">14. Spieltag, Samstag komplett</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Es geht um die Begegnungen 1. FC Nürnberg gegen VfL Bochum, 1. FC Kaiserslautern gegen SpVgg Greuther Fürth, Karlsruher SC gegen Holstein Kiel sowie Hannover 96 gegen Hertha BSC am 14. Spieltag.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -166189,7 +166371,7 @@
   <programme start="20261205140000 +0000" stop="20261205144500 +0000" channel="SkySportBundesliga8.de@SD">
     <title lang="de">Live 2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 14. Spieltag, Samstag</title>
     <sub-title lang="de">14. Spieltag, Samstag</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Berichtet wird von den Highlights des 14. Spieltags.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -166259,8 +166441,8 @@
   </programme>
   <programme start="20261204080000 +0000" stop="20261204081500 +0000" channel="SkySportF1.de@SD">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -166370,8 +166552,8 @@
   </programme>
   <programme start="20261204230000 +0000" stop="20261204231500 +0000" channel="SkySportF1.de@SD">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -166436,8 +166618,8 @@
   </programme>
   <programme start="20261205100000 +0000" stop="20261205101500 +0000" channel="SkySportF1.de@SD">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -166463,8 +166645,8 @@
   </programme>
   <programme start="20261205131500 +0000" stop="20261205133000 +0000" channel="SkySportF1.de@SD">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -167328,13 +167510,8 @@
   </programme>
   <programme start="20261204050000 +0000" stop="20261204053000 +0000" channel="SkySportNews.de@SD">
     <title lang="de">Fußball: Spielmacher Podcast von Sports 360 mit Sebastian Hellmann (Gast: Miron Muslic)</title>
-    <sub-title lang="de">Spielmacher Podcast von Sports 360 mit Sebastian Hellmann</sub-title>
-    <desc lang="de">Bei den Podcasts kommen diejenigen zu Wort, die den Fußball in Deutschland aktiv gestalten.</desc>
+    <desc lang="de">Vom Fußballplatz an das Mikro: Im "Spielmacher"-Vodcast mit Sebastian Hellmann kommen Persönlichkeiten zu Wort, die den Fußball in Deutschland gestalten.</desc>
     <date>20240101</date>
-    <category lang="de">300-Sport</category>
-    <category lang="de">Talkshow</category>
-    <category lang="de">Fußball</category>
-    <country lang="de">DE</country>
   </programme>
   <programme start="20261204053000 +0000" stop="20261204080000 +0000" channel="SkySportNews.de@SD">
     <title lang="de">Sky Sport News: Der Morgen</title>
@@ -167483,7 +167660,7 @@
   <programme start="20261204193000 +0000" stop="20261204201500 +0000" channel="SkySportNews.de@SD">
     <title lang="de">Live 2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show 14. Spieltag, Freitag</title>
     <sub-title lang="de">14. Spieltag, Freitag</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Es geht um Arminia Bielefeld gegen Dynamo Dresden sowie Energie Cottbus gegen VfL Osnabrück.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -167595,13 +167772,8 @@
   </programme>
   <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="SkySportNews.de@SD">
     <title lang="de">Fußball: Spielmacher Podcast von Sports 360 mit Sebastian Hellmann (Gast: Miron Muslic)</title>
-    <sub-title lang="de">Spielmacher Podcast von Sports 360 mit Sebastian Hellmann</sub-title>
-    <desc lang="de">Bei den Podcasts kommen diejenigen zu Wort, die den Fußball in Deutschland aktiv gestalten.</desc>
+    <desc lang="de">Vom Fußballplatz an das Mikro: Im "Spielmacher"-Vodcast mit Sebastian Hellmann kommen Persönlichkeiten zu Wort, die den Fußball in Deutschland gestalten.</desc>
     <date>20240101</date>
-    <category lang="de">300-Sport</category>
-    <category lang="de">Talkshow</category>
-    <category lang="de">Fußball</category>
-    <country lang="de">DE</country>
   </programme>
   <programme start="20261205070000 +0000" stop="20261205080000 +0000" channel="SkySportNews.de@SD">
     <title lang="de">BL: Matchplan: SGE - SVW, 12. Spieltag</title>
@@ -167679,7 +167851,7 @@
   <programme start="20261205153000 +0000" stop="20261205161500 +0000" channel="SkySportNews.de@SD">
     <title lang="de">2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show, 14. Spieltag, Samstag</title>
     <sub-title lang="de">14. Spieltag, Samstag</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Berichtet wird von den Highlights des 14. Spieltags.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -168604,8 +168776,8 @@
   </programme>
   <programme start="20261204080000 +0000" stop="20261204081500 +0000" channel="SkySport1.de@SD">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -168647,8 +168819,8 @@
   </programme>
   <programme start="20261204114500 +0000" stop="20261204120000 +0000" channel="SkySport1.de@SD">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -168756,7 +168928,7 @@
   <programme start="20261205011500 +0000" stop="20261205020000 +0000" channel="SkySport1.de@SD">
     <title lang="de">2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show 14. Spieltag, Freitag</title>
     <sub-title lang="de">14. Spieltag, Freitag</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Es geht um Arminia Bielefeld gegen Dynamo Dresden sowie Energie Cottbus gegen VfL Osnabrück.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -168780,8 +168952,8 @@
   </programme>
   <programme start="20261205060000 +0000" stop="20261205061500 +0000" channel="SkySport1.de@SD">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -168808,7 +168980,7 @@
   <programme start="20261205091500 +0000" stop="20261205100000 +0000" channel="SkySport1.de@SD">
     <title lang="de">2. BL Alle Spiele, alle Tore: Die Vodafone Highlight-Show 14. Spieltag, Freitag</title>
     <sub-title lang="de">14. Spieltag, Freitag</sub-title>
-    <desc lang="de">Das Magazin zeigt aktuelle Berichte zu allen Spielen und Toren aus der 2. Bundesliga.</desc>
+    <desc lang="de">Es geht um Arminia Bielefeld gegen Dynamo Dresden sowie Energie Cottbus gegen VfL Osnabrück.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Fußball</category>
@@ -177287,7 +177459,7 @@
   <programme start="20261205121500 +0000" stop="20261205123000 +0000" channel="RTLSuper.de@Germany">
     <title lang="de">TOGGO Touchdown</title>
     <sub-title lang="de">Folge 15</sub-title>
-    <desc lang="de">Die NFL hat bei RTL ein neues Zuhause gefunden und speziell für die Kinder-Zielgruppe kommt die beste American Football Liga der Welt nun auch zu TOGGO.</desc>
+    <desc lang="de">Die NFL-Kleidungsregeln sorgen für kuriose Strafen, während Rhamondre Stevenson von den New England Patriots für seine vier Touchdowns in einem Spiel mit der TOGGO Touchdown-Kette ausgezeichnet wird.</desc>
     <date>20230101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Magazin</category>
@@ -179012,7 +179184,7 @@
   </programme>
   <programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="tagesschau24.de@SD">
     <title lang="de">Kontraste</title>
-    <desc lang="de">Das Politmagazin informiert über politische Entwicklungen, Ereignisse und Verhältnisse in Deutschland. Mit Neugierde und sorgfältiger Recherche bezieht das Magazin Stellung, bringt Gegensätze auf den Punkt und deckt Hintergründe auf.</desc>
+    <desc lang="de">Die Themen sind "Immer jünger und hemmungsloser: Jugendgewalt und die Frage nach der Herkunft der Tatverdächtigen", "Die AfD und ihr Bundespräsidenten-Kandidat: Weltmeister der Verschwörungsideologen" und "Die Erzählung vom großen Austausch".</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Politik</category>
@@ -179390,7 +179562,7 @@
   </programme>
   <programme start="20261205163000 +0000" stop="20261205170000 +0000" channel="tagesschau24.de@SD">
     <title lang="de">Kontraste</title>
-    <desc lang="de">Das Politmagazin informiert über politische Entwicklungen, Ereignisse und Verhältnisse in Deutschland. Mit Neugierde und sorgfältiger Recherche bezieht das Magazin Stellung, bringt Gegensätze auf den Punkt und deckt Hintergründe auf.</desc>
+    <desc lang="de">Die Themen sind "Immer jünger und hemmungsloser: Jugendgewalt und die Frage nach der Herkunft der Tatverdächtigen", "Die AfD und ihr Bundespräsidenten-Kandidat: Weltmeister der Verschwörungsideologen" und "Die Erzählung vom großen Austausch".</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Politik</category>
@@ -179484,7 +179656,7 @@
   </programme>
   <programme start="20261205210000 +0000" stop="20261205214500 +0000" channel="tagesschau24.de@SD">
     <title lang="de">Wenn Rechtsextremisten freie Schulen unterwandern</title>
-    <sub-title lang="de">WDR Story</sub-title>
+    <sub-title lang="de">Die Story</sub-title>
     <desc lang="de">Gezeigt wird eine Dokumentation zum Jahrestag der Auschwitz-Befreiung und dem Holocaust-Gedenktag.</desc>
     <date>20210101</date>
     <category lang="de">500-Information</category>
@@ -213208,7 +213380,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204052000 +0000" stop="20261204054000 +0000" channel="WELT.de@Germany">
+  <programme start="20261204052000 +0000" stop="20261204053500 +0000" channel="WELT.de@Germany">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -213216,7 +213388,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204054000 +0000" stop="20261204060000 +0000" channel="WELT.de@Germany">
+  <programme start="20261204053500 +0000" stop="20261204060000 +0000" channel="WELT.de@Germany">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -213224,7 +213396,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204060000 +0000" stop="20261204061500 +0000" channel="WELT.de@Germany">
+  <programme start="20261204060000 +0000" stop="20261204062000 +0000" channel="WELT.de@Germany">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -213232,7 +213404,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204061500 +0000" stop="20261204063000 +0000" channel="WELT.de@Germany">
+  <programme start="20261204062000 +0000" stop="20261204063500 +0000" channel="WELT.de@Germany">
     <title lang="de">WELT Stimme am Morgen</title>
     <sub-title lang="de">Stimme am Morgen</sub-title>
     <desc lang="de">Bereits früh am Morgen werden die Themen, die Deutschland bewegen, von führenden Akteuren und Experten mit täglichen Interviews analysiert und eingeordnet. Dabei können auch unterschiedliche Perspektiven aufeinandertreffen.</desc>
@@ -213241,7 +213413,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204063000 +0000" stop="20261204064000 +0000" channel="WELT.de@Germany">
+  <programme start="20261204063500 +0000" stop="20261204065000 +0000" channel="WELT.de@Germany">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -213249,7 +213421,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204064000 +0000" stop="20261204064500 +0000" channel="WELT.de@Germany">
+  <programme start="20261204065000 +0000" stop="20261204070000 +0000" channel="WELT.de@Germany">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -213257,15 +213429,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204064500 +0000" stop="20261204070000 +0000" channel="WELT.de@Germany">
-    <title lang="de">Meine WELT - Meine Meinung</title>
-    <desc lang="de">Täglich bewerten die Kommentatoren Stefan Aust, Anna Schneider, Henryk M. Broder, Gunnar Schupelius und Jan Fleischhauer den Tag nach Kategorien wie: Mein Gewinner, Mein Verlierer, Meine Nachricht des Tages und Mein Aufreger des Tages.</desc>
-    <date>20260101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Nachrichten</category>
-    <country lang="de">DE</country>
-  </programme>
-  <programme start="20261204070000 +0000" stop="20261204071000 +0000" channel="WELT.de@Germany">
+  <programme start="20261204070000 +0000" stop="20261204071500 +0000" channel="WELT.de@Germany">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -213273,7 +213437,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204071000 +0000" stop="20261204073000 +0000" channel="WELT.de@Germany">
+  <programme start="20261204071500 +0000" stop="20261204073000 +0000" channel="WELT.de@Germany">
     <title lang="de">WELT Stimme am Morgen</title>
     <sub-title lang="de">Stimme am Morgen</sub-title>
     <desc lang="de">Bereits früh am Morgen werden die Themen, die Deutschland bewegen, von führenden Akteuren und Experten mit täglichen Interviews analysiert und eingeordnet. Dabei können auch unterschiedliche Perspektiven aufeinandertreffen.</desc>
@@ -213282,15 +213446,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204073000 +0000" stop="20261204074000 +0000" channel="WELT.de@Germany">
-    <title lang="de">Die Welt am Morgen</title>
-    <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
-    <date>20210101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Nachrichten</category>
-    <country lang="de">DE</country>
-  </programme>
-  <programme start="20261204074000 +0000" stop="20261204074500 +0000" channel="WELT.de@Germany">
+  <programme start="20261204073000 +0000" stop="20261204074500 +0000" channel="WELT.de@Germany">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -213299,9 +213455,9 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261204074500 +0000" stop="20261204080000 +0000" channel="WELT.de@Germany">
-    <title lang="de">Meine WELT - Meine Meinung</title>
-    <desc lang="de">Täglich bewerten die Kommentatoren Stefan Aust, Anna Schneider, Henryk M. Broder, Gunnar Schupelius und Jan Fleischhauer den Tag nach Kategorien wie: Mein Gewinner, Mein Verlierer, Meine Nachricht des Tages und Mein Aufreger des Tages.</desc>
-    <date>20260101</date>
+    <title lang="de">Die Welt am Morgen</title>
+    <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
+    <date>20210101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
@@ -214267,7 +214423,7 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
   </programme>
-  <programme start="20261205235000 +0000" stop="20261206003000 +0000" channel="WELT.de@Germany">
+  <programme start="20261205235000 +0000" stop="20261206003500 +0000" channel="WELT.de@Germany">
     <title lang="de">Hitlers Krieg im Osten - 1941-1943</title>
     <sub-title lang="de">Folge 2</sub-title>
     <desc lang="de">Am 22. Juni 1941 überfällt Deutschland die Sowjetunion. Hitler bricht den Nichtangriffspakt mit Stalin und entfesselt einen Vernichtungskrieg gegen Slawen und Juden. Er will Lebensraum im Osten schaffen – im größten Land der Welt. Was treibt Hitler an? Größenwahn, Rassenhass, militärischer Weitblick? Wie kann er seine Generäle für sein Vorhaben gewinnen? Das Wetter, der Widerstand der Roten Armee und der Kriegseintritt der USA treiben die Wehrmacht bis 1943 an der Ostfront in die Defensive.</desc>
@@ -218241,15 +218397,7 @@
   <channel id="ZDF.de@Germany">
     <display-name>ZDF</display-name>
   <display-name>DE ZDF 4K</display-name><display-name>DE ZDF HD</display-name><!--dispatcharr-equivalent-ids-v1:5b227a64662e6465222c225a44462e6465404765726d616e79225d--></channel>
-  <programme start="20261203235500 +0000" stop="20261204001000 +0000" channel="ZDF.de@Germany">
-    <title lang="de">heute journal update</title>
-    <desc lang="de">Themen der Hauptsendung werden aufgegriffen und dazu die neuesten Erkenntnisse präsentiert. Das Update verlängert dadurch die Informationsstärke der Nachrichten und setzt durch die Auswahl der Themen und Interviews eigene Akzente.</desc>
-    <date>20260101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Nachrichten</category>
-    <country lang="de">DE</country>
-  </programme>
-  <programme start="20261204001000 +0000" stop="20261204011500 +0000" channel="ZDF.de@Germany">
+  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="ZDF.de@Germany">
     <title lang="de">maybrit illner</title>
     <desc lang="de">Die Moderatorin Maybrit Illner präsentiert Gäste aus Politik und Gesellschaft. Gemeinsam mit ihrer Gesprächsrunde diskutiert sie die aktuellen Themen aus Deutschland und der Welt. Dabei geht es oft kontrovers und schlagfertig zu.</desc>
     <date>20260101</date>
@@ -218258,7 +218406,7 @@
     <category lang="de">Talkshow</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204011500 +0000" stop="20261204023000 +0000" channel="ZDF.de@Germany">
+  <programme start="20261204010000 +0000" stop="20261204021500 +0000" channel="ZDF.de@Germany">
     <title lang="de">Markus Lanz</title>
     <sub-title lang="de">Folge 2300</sub-title>
     <desc lang="de">Markus Lanz spricht in seiner Talkshow mit seinen Gästen über aktuelle und gesellschaftlich relevante Themen - unterhaltend und journalistisch hintergründig.</desc>
@@ -218268,7 +218416,7 @@
     <category lang="de">Talkshow</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="ZDF.de@Germany">
+  <programme start="20261204021500 +0000" stop="20261204024500 +0000" channel="ZDF.de@Germany">
     <title lang="de">auslandsjournal</title>
     <desc lang="de">Im Mittelpunkt stehen ein überraschender Triumph der Demokraten in Mississippi sowie radikale Siedler im Westjordanland. Zudem geht es um Kolumbiens brüchigen Frieden im Kampf gegen Drogenkartelle und das Ringen in der Mongolei.</desc>
     <date>20260101</date>
@@ -218277,7 +218425,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204030000 +0000" stop="20261204033000 +0000" channel="ZDF.de@Germany">
+  <programme start="20261204024500 +0000" stop="20261204033000 +0000" channel="ZDF.de@Germany">
     <title lang="de">WISO</title>
     <desc lang="de">Moderator Marcus Niehaves beleuchtet die Folgen des starken Dollars mit Währungsgewinnen und Zollverlusten. Zudem stehen mögliche Rentenabschläge nach 35 Beitragsjahren sowie europäische Erfahrungen mit einem Spritpreisdeckel im Fokus.</desc>
     <date>20260101</date>
@@ -230031,7 +230179,11 @@
   </programme>
   <programme start="20261204013900 +0000" stop="20261204031100 +0000" channel="3sat.de">
     <title lang="de">Kundschafter des Friedens - Kubanische Nächte</title>
-    <desc lang="de">Deutschland 2025 Einst waren sie die Crème de la Crème unter den Geheimagenten, die Kundschafter des Friedens haben sogar Fidel Castro beim Staatsbesuch an der Ostsee das Leben gerettet. Ausgerechnet auf Kuba schlittern die pensionierten Auslandsspione der DDR jetzt noch einmal in ein großes neues Abenteuer, als sie anlässlich der Beerdigung ihres alten Mentors in ihren Idealen herausgefordert werden. Darsteller: Falk - Henry Hübchen Tamara - Katharina Thalbach Helene - Corinna Harfouch Locke - Thomas Thieme Harry - Winfried Glatzeder Soler - Alberto Ruano Regie: Robert Thalheim Buch/Autor: Peer Klehmet, Robert Talheim HD-Produktion</desc>
+    <desc lang="de">Die pensionierten DDR-Spione Falk, Locke und Harry haben gerade an der Beerdigung ihres Mentors teilgenommen, als eine neue Aufgabe ihr Eingreifen erfordert: Sie nehmen sich vor, die allerletzte Bastion des Sozialismus vor dem nahenden Ausverkauf zu bewahren. Die Mission läuft jedoch nicht ganz reibungslos, denn mit ihrem bisher größten Gegner haben sie nicht gerechnet: Vollpension und Cuba Libre.</desc>
+    <date>20250101</date>
+    <category lang="de">100-Spielfilm</category>
+    <category lang="de">Comedy</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204031100 +0000" stop="20261204034000 +0000" channel="3sat.de">
     <title lang="de">Winterliche Schweiz per Bahn II (1/4)</title>
@@ -232717,7 +232869,7 @@
   <programme start="20261204131000 +0000" stop="20261204140000 +0000" channel="ard.de">
     <title lang="de">Rote Rosen (4434)</title>
     <sub-title lang="de">Folge 4434</sub-title>
-    <desc lang="de">Starke Frauen stehen vor den Trümmern ihres Lebens und wollen sich beruflich sowie privat selbst verwirklichen. Dabei zentrieren sich Geschichten um Liebe und Familienchaos, um das Hotel "Drei Könige" in Lüneburg sowie das Rosenhaus.</desc>
+    <desc lang="de">Flora beendet die Freundschaft zu Franka, weil sie ihr die Schuld an der Trennung von Raphael gibt. Nach einem missglückten Telefonat mit Raphael will Flora Franka zur Rede stellen und gerät dabei mitten in einen Überfall in der Gärtnerei.</desc>
     <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Soap</category>
@@ -233030,10 +233182,11 @@
   <programme start="20261205074500 +0000" stop="20261205075500 +0000" channel="ard.de">
     <title lang="de">POV - Deine Geschichte zählt</title>
     <sub-title lang="de">Meine Gaming-Sucht · Das Leben verzockt?</sub-title>
-    <desc lang="de">Gezeigt werden die Geschichten von verschiedenen Menschen mit außergewöhnlichen Lebensgeschichten, die mutig über ihre Erfahrungen und Erlebnisse sprechen. Man lernt ihr direktes Umfeld kennen und damit unterschiedliche Blickwinkel.</desc>
+    <desc lang="de">Innerhalb von vier Jahren sammelte Lucas rund 15.000 Spielstunden an. In einem Gespräch zeigt er auf, wie er seine Gamingsucht schließlich besiegt hat und was ihm bis heute dabei hilft, den Alltag ohne ständiges Spielen zu meistern.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
     <episode-num system="xmltv_ns">0.43.0/1</episode-num>
     <episode-num system="onscreen">S01E44</episode-num>
   </programme>
@@ -233255,8 +233408,12 @@
   </programme>
   <programme start="20261205224000 +0000" stop="20261205234000 +0000" channel="ard.de">
     <title lang="de">Mike Krüger - Ein Porträt</title>
-    <desc lang="de">Die Zuschauer kennen und schätzen Mike Krüger als humorvollen, sympathischen Entertainer, der sie seit Jahrzehnten mit seinen Liedern, TV-Shows, Bühnenprogrammen und Filmen begeistert. Mit seinem eigenen YouTube-Kanal erreicht er inzwischen auch ein deutlich jüngeres Publikum. Die Dokumentation zeigt Mike Krüger u. a. mit seiner Frau Birgit, begleitet ihn ins Musikstudio, wo er mit seinem besten Freund Slizzy Bob am laufenden Band Gags und Songs für das Internet produziert, und zeigt ihn beim Golf mit Freund und HSV-Legende Bernd Wehmeyer. Es kommen enge Freund*innen, Kolleg*innen und Wegbegleiter*innen zu Wort.</desc>
+    <desc lang="de">Seit Jahrzehnten begeistert der Entertainer Mike Krüger mit seinen Liedern und Bühnenprogrammen. Über YouTube erreicht er auch jüngere Fans. Nun gewährt er private Einblicke in seinen Alltag. Zudem äußern sich Freunde über ihn.</desc>
     <date>20260101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Dokumentation</category>
+    <category lang="de">Biografie</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205234000 +0000" stop="20261205234500 +0000" channel="ard.de">
     <title lang="de">Tagesschau</title>
@@ -264840,6 +264997,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -265034,6 +265192,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -265387,6 +265546,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -265769,6 +265929,7 @@
     <title lang="de">Rubble &amp; Crew</title>
     <sub-title lang="de">Die Crew baut einen Ausflug zum Mond</sub-title>
     <desc lang="de">Die Crew erfährt, dass Opa Gravel schon mal auf dem Mond war, und überrascht ihn, indem sie den Mond auf dem Baupfotenhof nachbauen.</desc>
+    <date>20260101</date>
     <category lang="de">200-Serie</category>
     <category lang="de">Animation</category>
     <category lang="de">Wissen</category>
@@ -269388,7 +269549,7 @@
   </programme>
   <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="ntv.de">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -269416,7 +269577,7 @@
   </programme>
   <programme start="20261204123000 +0000" stop="20261204130000 +0000" channel="ntv.de">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -269444,7 +269605,7 @@
   </programme>
   <programme start="20261204133000 +0000" stop="20261204140000 +0000" channel="ntv.de">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -269501,7 +269662,7 @@
   </programme>
   <programme start="20261204153000 +0000" stop="20261204160000 +0000" channel="ntv.de">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -269586,7 +269747,7 @@
   </programme>
   <programme start="20261204183000 +0000" stop="20261204190000 +0000" channel="ntv.de">
     <title lang="de">News Spezial</title>
-    <sub-title lang="de">Folge 12_004</sub-title>
+    <sub-title lang="de">Leere Kassen - Teure Sparpläne</sub-title>
     <desc lang="de">Die News Spezials beleuchten ein wichtiges Nachrichten-Thema umfangreich und von allen Seiten. Korrespondenten, Politiker und Experten geben ihre Einschätzungen ab.</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
@@ -271925,7 +272086,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204093000 +0000" stop="20261204103000 +0000" channel="phoenix.de">
+  <programme start="20261204093000 +0000" stop="20261204103500 +0000" channel="phoenix.de">
     <title lang="de">Maybrit Illner</title>
     <sub-title lang="de">maybrit illner</sub-title>
     <desc lang="de">Die Moderatorin Maybrit Illner präsentiert Gäste aus Politik und Gesellschaft. Gemeinsam mit ihrer Gesprächsrunde diskutiert sie die aktuellen Themen aus Deutschland und der Welt. Dabei geht es oft kontrovers und schlagfertig zu.</desc>
@@ -271935,7 +272096,7 @@
     <category lang="de">Talkshow</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204103000 +0000" stop="20261204104500 +0000" channel="phoenix.de">
+  <programme start="20261204103500 +0000" stop="20261204105000 +0000" channel="phoenix.de">
     <title lang="de">phoenix plus</title>
     <sub-title lang="de">ZDF Produktion zu Klimakonferenz</sub-title>
     <desc lang="de">Aktuelle gesellschaftliche, politische und wirtschaftliche Themen stehen im Mittelpunkt einer vertiefenden Betrachtung. Durch sachliche Reportagen, fundierte Hintergrundberichte und Analysen werden relevante Ereignisse umfassend beleuchtet.</desc>
@@ -271945,7 +272106,7 @@
     <category lang="de">Dokumentation</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204104500 +0000" stop="20261204110000 +0000" channel="phoenix.de">
+  <programme start="20261204105000 +0000" stop="20261204110000 +0000" channel="phoenix.de">
     <title lang="de">phoenix plus</title>
     <sub-title lang="de">Europas atomare Abschreckung</sub-title>
     <desc lang="de">Kann die EU sich noch auf den atomaren Schutzschirm der Amerikaner verlassen? Emmanuel Macron kündigt bei seiner Grundsatzrede auf dem Marinestützpunkt Ile Longue an, dass er sein Nukleararsenal ausbauen will, um Frankreich und Europa zu schützen.</desc>
@@ -271975,7 +272136,17 @@
     <category lang="de">Dokumentation</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261204190000 +0000" channel="phoenix.de">
+  <programme start="20261204130000 +0000" stop="20261204140000 +0000" channel="phoenix.de">
+    <title lang="de">phoenix vor ort</title>
+    <sub-title lang="de">vom 04.12.2026, 14:00:00 Uhr</sub-title>
+    <desc lang="de">Informiert wird ausführlich über das politische und gesellschaftliche Geschehen in Deutschland, Europa und der Welt. Neben den Übertragungen wichtiger politischer Ereignisse werden in Gesprächen mit Experten aktuelle Debatten analysiert.</desc>
+    <date>20260101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Politik</category>
+    <category lang="de">Nachrichten</category>
+    <country lang="de">DE</country>
+  </programme>
+  <programme start="20261204140000 +0000" stop="20261204190000 +0000" channel="phoenix.de">
     <title lang="de">phoenix vor ort</title>
     <sub-title lang="de">vom 04.12.2026, 14:00:00 Uhr</sub-title>
     <desc lang="de">Informiert wird ausführlich über das politische und gesellschaftliche Geschehen in Deutschland, Europa und der Welt. Neben den Übertragungen wichtiger politischer Ereignisse werden in Gesprächen mit Experten aktuelle Debatten analysiert.</desc>
@@ -274677,8 +274848,11 @@
   </programme>
   <programme start="20261205210000 +0000" stop="20261205220000 +0000" channel="qvc.de">
     <title lang="de">SCHWARZWALD-MANUFAKTUR TANNENGLÜCK Fleisch- &amp; Wurstwaren</title>
-    <desc lang="de">Genussküche.</desc>
+    <desc lang="de">Tannenglück bietet traditionelle Fleisch- und Wurstspezialitäten aus dem Schwarzwald an. Das Sortiment umfasst sowohl vorgegarte Gerichte wie Schäufele und Wildgulasch als auch Salami- und Wurstwaren, die über Plattformen wie QVC vertrieben werden.</desc>
     <date>20260101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Lifestyle</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="qvc.de">
     <title lang="de">AFFENTALER Wein</title>
@@ -287033,8 +287207,8 @@
   </programme>
   <programme start="20261204080000 +0000" stop="20261204081500 +0000" channel="skysportf1.de">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -287144,8 +287318,8 @@
   </programme>
   <programme start="20261204230000 +0000" stop="20261204231500 +0000" channel="skysportf1.de">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -287210,8 +287384,8 @@
   </programme>
   <programme start="20261205100000 +0000" stop="20261205101500 +0000" channel="skysportf1.de">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -287237,8 +287411,8 @@
   </programme>
   <programme start="20261205131500 +0000" stop="20261205133000 +0000" channel="skysportf1.de">
     <title lang="de">Chasing the Dream: Under the Lusail lights</title>
-    <sub-title lang="de">Chasing the Dream</sub-title>
-    <desc lang="de">Die Sendung begleitet die jungen Stars, die um die Zukunft der Formel 1 kämpfen.</desc>
+    <sub-title lang="de">Under the Lusail lights</sub-title>
+    <desc lang="de">Nachdem der bisherige WM-Favorit Rafael Câmara in die Formel 1 aufgestiegen ist, nutzt Alex Dunne die Gelegenheit in Lusail, um als neuer Tabellenführer zum F2-Finale nach Abu Dhabi zu reisen.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -289740,7 +289914,7 @@
   <programme start="20261205121500 +0000" stop="20261205123000 +0000" channel="superrtl.de">
     <title lang="de">TOGGO Touchdown</title>
     <sub-title lang="de">Folge 15</sub-title>
-    <desc lang="de">Die NFL hat bei RTL ein neues Zuhause gefunden und speziell für die Kinder-Zielgruppe kommt die beste American Football Liga der Welt nun auch zu TOGGO.</desc>
+    <desc lang="de">Die NFL-Kleidungsregeln sorgen für kuriose Strafen, während Rhamondre Stevenson von den New England Patriots für seine vier Touchdowns in einem Spiel mit der TOGGO Touchdown-Kette ausgezeichnet wird.</desc>
     <date>20230101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Magazin</category>
@@ -290207,7 +290381,7 @@
   </programme>
   <programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="tagesschau24.de">
     <title lang="de">Kontraste</title>
-    <desc lang="de">Das Politmagazin informiert über politische Entwicklungen, Ereignisse und Verhältnisse in Deutschland. Mit Neugierde und sorgfältiger Recherche bezieht das Magazin Stellung, bringt Gegensätze auf den Punkt und deckt Hintergründe auf.</desc>
+    <desc lang="de">Die Themen sind "Immer jünger und hemmungsloser: Jugendgewalt und die Frage nach der Herkunft der Tatverdächtigen", "Die AfD und ihr Bundespräsidenten-Kandidat: Weltmeister der Verschwörungsideologen" und "Die Erzählung vom großen Austausch".</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Politik</category>
@@ -290585,7 +290759,7 @@
   </programme>
   <programme start="20261205163000 +0000" stop="20261205170000 +0000" channel="tagesschau24.de">
     <title lang="de">Kontraste</title>
-    <desc lang="de">Das Politmagazin informiert über politische Entwicklungen, Ereignisse und Verhältnisse in Deutschland. Mit Neugierde und sorgfältiger Recherche bezieht das Magazin Stellung, bringt Gegensätze auf den Punkt und deckt Hintergründe auf.</desc>
+    <desc lang="de">Die Themen sind "Immer jünger und hemmungsloser: Jugendgewalt und die Frage nach der Herkunft der Tatverdächtigen", "Die AfD und ihr Bundespräsidenten-Kandidat: Weltmeister der Verschwörungsideologen" und "Die Erzählung vom großen Austausch".</desc>
     <date>20260101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Politik</category>
@@ -290679,7 +290853,7 @@
   </programme>
   <programme start="20261205210000 +0000" stop="20261205214500 +0000" channel="tagesschau24.de">
     <title lang="de">Wenn Rechtsextremisten freie Schulen unterwandern</title>
-    <sub-title lang="de">WDR Story</sub-title>
+    <sub-title lang="de">Die Story</sub-title>
     <desc lang="de">Gezeigt wird eine Dokumentation zum Jahrestag der Auschwitz-Befreiung und dem Holocaust-Gedenktag.</desc>
     <date>20210101</date>
     <category lang="de">500-Information</category>
@@ -296873,7 +297047,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204052000 +0000" stop="20261204054000 +0000" channel="welt.de">
+  <programme start="20261204052000 +0000" stop="20261204053500 +0000" channel="welt.de">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -296881,7 +297055,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204054000 +0000" stop="20261204060000 +0000" channel="welt.de">
+  <programme start="20261204053500 +0000" stop="20261204060000 +0000" channel="welt.de">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -296889,7 +297063,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204060000 +0000" stop="20261204061500 +0000" channel="welt.de">
+  <programme start="20261204060000 +0000" stop="20261204062000 +0000" channel="welt.de">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -296897,7 +297071,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204061500 +0000" stop="20261204063000 +0000" channel="welt.de">
+  <programme start="20261204062000 +0000" stop="20261204063500 +0000" channel="welt.de">
     <title lang="de">WELT Stimme am Morgen</title>
     <sub-title lang="de">Stimme am Morgen</sub-title>
     <desc lang="de">Bereits früh am Morgen werden die Themen, die Deutschland bewegen, von führenden Akteuren und Experten mit täglichen Interviews analysiert und eingeordnet. Dabei können auch unterschiedliche Perspektiven aufeinandertreffen.</desc>
@@ -296906,7 +297080,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204063000 +0000" stop="20261204064000 +0000" channel="welt.de">
+  <programme start="20261204063500 +0000" stop="20261204065000 +0000" channel="welt.de">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -296914,7 +297088,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204064000 +0000" stop="20261204064500 +0000" channel="welt.de">
+  <programme start="20261204065000 +0000" stop="20261204070000 +0000" channel="welt.de">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -296922,15 +297096,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204064500 +0000" stop="20261204070000 +0000" channel="welt.de">
-    <title lang="de">Meine WELT - Meine Meinung</title>
-    <desc lang="de">Täglich bewerten die Kommentatoren Stefan Aust, Anna Schneider, Henryk M. Broder, Gunnar Schupelius und Jan Fleischhauer den Tag nach Kategorien wie: Mein Gewinner, Mein Verlierer, Meine Nachricht des Tages und Mein Aufreger des Tages.</desc>
-    <date>20260101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Nachrichten</category>
-    <country lang="de">DE</country>
-  </programme>
-  <programme start="20261204070000 +0000" stop="20261204071000 +0000" channel="welt.de">
+  <programme start="20261204070000 +0000" stop="20261204071500 +0000" channel="welt.de">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -296938,7 +297104,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204071000 +0000" stop="20261204073000 +0000" channel="welt.de">
+  <programme start="20261204071500 +0000" stop="20261204073000 +0000" channel="welt.de">
     <title lang="de">WELT Stimme am Morgen</title>
     <sub-title lang="de">Stimme am Morgen</sub-title>
     <desc lang="de">Bereits früh am Morgen werden die Themen, die Deutschland bewegen, von führenden Akteuren und Experten mit täglichen Interviews analysiert und eingeordnet. Dabei können auch unterschiedliche Perspektiven aufeinandertreffen.</desc>
@@ -296947,15 +297113,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204073000 +0000" stop="20261204074000 +0000" channel="welt.de">
-    <title lang="de">Die Welt am Morgen</title>
-    <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
-    <date>20210101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Nachrichten</category>
-    <country lang="de">DE</country>
-  </programme>
-  <programme start="20261204074000 +0000" stop="20261204074500 +0000" channel="welt.de">
+  <programme start="20261204073000 +0000" stop="20261204074500 +0000" channel="welt.de">
     <title lang="de">Die Welt am Morgen</title>
     <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
     <date>20210101</date>
@@ -296964,9 +297122,9 @@
     <country lang="de">DE</country>
   </programme>
   <programme start="20261204074500 +0000" stop="20261204080000 +0000" channel="welt.de">
-    <title lang="de">Meine WELT - Meine Meinung</title>
-    <desc lang="de">Täglich bewerten die Kommentatoren Stefan Aust, Anna Schneider, Henryk M. Broder, Gunnar Schupelius und Jan Fleischhauer den Tag nach Kategorien wie: Mein Gewinner, Mein Verlierer, Meine Nachricht des Tages und Mein Aufreger des Tages.</desc>
-    <date>20260101</date>
+    <title lang="de">Die Welt am Morgen</title>
+    <desc lang="de">Die Nachrichtensendung gewährt einen Überblick über aktuelle Themen, die das Geschehen bestimmen.</desc>
+    <date>20210101</date>
     <category lang="de">500-Information</category>
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
@@ -297932,7 +298090,7 @@
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
   </programme>
-  <programme start="20261205235000 +0000" stop="20261206003000 +0000" channel="welt.de">
+  <programme start="20261205235000 +0000" stop="20261206003500 +0000" channel="welt.de">
     <title lang="de">Hitlers Krieg im Osten - 1941-1943</title>
     <sub-title lang="de">Folge 2</sub-title>
     <desc lang="de">Am 22. Juni 1941 überfällt Deutschland die Sowjetunion. Hitler bricht den Nichtangriffspakt mit Stalin und entfesselt einen Vernichtungskrieg gegen Slawen und Juden. Er will Lebensraum im Osten schaffen – im größten Land der Welt. Was treibt Hitler an? Größenwahn, Rassenhass, militärischer Weitblick? Wie kann er seine Generäle für sein Vorhaben gewinnen? Das Wetter, der Widerstand der Roten Armee und der Kriegseintritt der USA treiben die Wehrmacht bis 1943 an der Ostfront in die Defensive.</desc>
@@ -298352,15 +298510,7 @@
   <channel id="zdf.de">
     <display-name>ZDF</display-name>
   <display-name>DE ZDF 4K</display-name><display-name>DE ZDF HD</display-name><!--dispatcharr-equivalent-ids-v1:5b227a64662e6465222c225a44462e6465404765726d616e79225d--></channel>
-  <programme start="20261203235500 +0000" stop="20261204001000 +0000" channel="zdf.de">
-    <title lang="de">heute journal update</title>
-    <desc lang="de">Themen der Hauptsendung werden aufgegriffen und dazu die neuesten Erkenntnisse präsentiert. Das Update verlängert dadurch die Informationsstärke der Nachrichten und setzt durch die Auswahl der Themen und Interviews eigene Akzente.</desc>
-    <date>20260101</date>
-    <category lang="de">500-Information</category>
-    <category lang="de">Nachrichten</category>
-    <country lang="de">DE</country>
-  </programme>
-  <programme start="20261204001000 +0000" stop="20261204011500 +0000" channel="zdf.de">
+  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="zdf.de">
     <title lang="de">maybrit illner</title>
     <desc lang="de">Die Moderatorin Maybrit Illner präsentiert Gäste aus Politik und Gesellschaft. Gemeinsam mit ihrer Gesprächsrunde diskutiert sie die aktuellen Themen aus Deutschland und der Welt. Dabei geht es oft kontrovers und schlagfertig zu.</desc>
     <date>20260101</date>
@@ -298369,7 +298519,7 @@
     <category lang="de">Talkshow</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204011500 +0000" stop="20261204023000 +0000" channel="zdf.de">
+  <programme start="20261204010000 +0000" stop="20261204021500 +0000" channel="zdf.de">
     <title lang="de">Markus Lanz</title>
     <sub-title lang="de">Folge 2300</sub-title>
     <desc lang="de">Markus Lanz spricht in seiner Talkshow mit seinen Gästen über aktuelle und gesellschaftlich relevante Themen - unterhaltend und journalistisch hintergründig.</desc>
@@ -298379,7 +298529,7 @@
     <category lang="de">Talkshow</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="zdf.de">
+  <programme start="20261204021500 +0000" stop="20261204024500 +0000" channel="zdf.de">
     <title lang="de">auslandsjournal</title>
     <desc lang="de">Im Mittelpunkt stehen ein überraschender Triumph der Demokraten in Mississippi sowie radikale Siedler im Westjordanland. Zudem geht es um Kolumbiens brüchigen Frieden im Kampf gegen Drogenkartelle und das Ringen in der Mongolei.</desc>
     <date>20260101</date>
@@ -298388,7 +298538,7 @@
     <category lang="de">Nachrichten</category>
     <country lang="de">DE</country>
   </programme>
-  <programme start="20261204030000 +0000" stop="20261204033000 +0000" channel="zdf.de">
+  <programme start="20261204024500 +0000" stop="20261204033000 +0000" channel="zdf.de">
     <title lang="de">WISO</title>
     <desc lang="de">Moderator Marcus Niehaves beleuchtet die Folgen des starken Dollars mit Währungsgewinnen und Zollverlusten. Zudem stehen mögliche Rentenabschläge nach 35 Beitragsjahren sowie europäische Erfahrungen mit einem Spritpreisdeckel im Fokus.</desc>
     <date>20260101</date>
