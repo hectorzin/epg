@@ -27818,6 +27818,10 @@
   </programme>
   <programme start="20261204190000 +0000" stop="20261204193500 +0000" channel="Canale5.it@SD">
     <title lang="it">Tg5</title>
+    <sub-title lang="it">TG5 - ORE 20.00</sub-title>
+    <desc lang="it">Le notizie piu' importanti, nazionali e internazionali, con approfondimenti e rubriche, a cura della redazione giornalistica di Canale 5.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314202201135101/media/29/93/f87da148-d0d9-4e11-ba30-094a1f153f75/d587df7d-8492-434c-b034-e008617960b2.jpg</image>
   </programme>
   <programme start="20261204193500 +0000" stop="20261204202000 +0000" channel="Canale5.it@SD">
     <title lang="it">La ruota della fortuna</title>
@@ -101054,7 +101058,7 @@
     <url>https://www.raiplay.it/dirette/italiana/Amarcord---Ritorno-al-Sud---Quarta-puntata-69907e5e-20ba-4253-bab8-a69b61ec4a95.html</url>
     <episode-num system="xmltv_ns">0.88.0/1</episode-num>
     <episode-num system="onscreen">S01E89</episode-num>
-    <image>https://www.raiplay.it/dl/img/2026/09/30/1790760833000_Italiana_Tappo_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796410490255_1796410550418.png</image>
   </programme>
   <programme start="20261204072000 +0000" stop="20261204075000 +0000" channel="Italiana.it@SD">
     <title lang="it">Linea Verde Illumina - Sport e Salute - Lombardia - 28/06/2025</title>
@@ -101137,7 +101141,7 @@
     <url>https://www.raiplay.it/dirette/italiana/Amarcord---Ritorno-al-Sud---Quarta-puntata-d53a77e6-1a07-4a7c-ba66-8a6df2f8a059.html</url>
     <episode-num system="xmltv_ns">0.88.0/1</episode-num>
     <episode-num system="onscreen">S01E89</episode-num>
-    <image>https://www.raiplay.it/dl/img/2026/09/30/1790760833000_Italiana_Tappo_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796410490255_1796410550418.png</image>
   </programme>
   <programme start="20261204145000 +0000" stop="20261204150500 +0000" channel="Italiana.it@SD">
     <title lang="it">I colori dei borghi - Collalto Sabino (Rieti) - Solidarietà</title>
@@ -126404,7 +126408,7 @@
   <channel id="RAIPLAY.it@SD">
     <display-name>RAIPLAY</display-name>
   </channel>
-  <programme start="20261204202000 +0000" stop="20261204230000 +0000" channel="RAIPLAY.it@SD">
+  <programme start="20261204202000 +0000" stop="20261204231500 +0000" channel="RAIPLAY.it@SD">
     <title lang="it">Zecchino d'Oro Accessibile 2026</title>
     <sub-title lang="it">Zecchino d'Oro Accessibile 2026</sub-title>
     <desc lang="it">La 69ª edizione dello Zecchino d'Oro sottotitolato e in LIS, la Lingua dei Segni Italiana</desc>
@@ -131534,7 +131538,7 @@
     <sub-title lang="it">Puntata del 04/12/2026</sub-title>
     <desc lang="it">Il game show di Rai Uno in cui 7 concorrenti si sfidano in diverse prove ad eliminazione, fino ad arrivare alla fase finale del gioco, l'imperdibile Ghigliottina. Qui, il campione della giornata, deve indovinare una parola attraverso le "parole indizio" per vincere.</desc>
     <url>https://www.raiplay.it/dirette/rai1/LEredita---Puntata-del-04122026-6eca44e1-6da5-403d-b200-a78b9f0881c5.html</url>
-    <image>https://www.raiplay.it/dl/img/2026/10/19/1792417870492_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796410227415_1796410210276.png</image>
   </programme>
   <programme start="20261204190000 +0000" stop="20261204193000 +0000" channel="RAI1.it@SD">
     <title lang="it">TELEGIORNALE</title>
@@ -131543,10 +131547,10 @@
   </programme>
   <programme start="20261204193000 +0000" stop="20261204193500 +0000" channel="RAI1.it@SD">
     <title lang="it">Cinque Minuti - Puntata del 04/12/2026</title>
-    <sub-title lang="it">Puntata del 04/12/2026</sub-title>
-    <desc lang="it">Bruno Vespa racconta l'Italia e il mondo attraverso interviste a personaggi della politica interna e internazionale, del mondo artistico, culturale e dello spettacolo per approfondire le notizie giorno per giorno.</desc>
+    <sub-title lang="it">Simone Verde - 04/12/2026</sub-title>
+    <desc lang="it">Il Direttore Gallerie degli Uffizi a Firenze Simone Verde, è ospite di Bruno Vespa, nella puntata di "Cinque minuti",</desc>
     <url>https://www.raiplay.it/dirette/rai1/Cinque-Minuti---Puntata-del-04122026-79471750-2def-4d80-8d71-e48d0753e0ef.html</url>
-    <image>https://www.raiplay.it/dl/img/2023/03/01/1677675187944_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796411583327_vlcsnap-2026-12-04-20h12m20s310.png</image>
   </programme>
   <programme start="20261204193500 +0000" stop="20261204203000 +0000" channel="RAI1.it@SD">
     <title lang="it">Affari tuoi - Puntata del 04/12/2026</title>
@@ -131574,7 +131578,7 @@
     <sub-title lang="it">Puntata del 04/12/2026</sub-title>
     <desc lang="it">La sicurezza dei lavoratori civili nelle zone di conflitto apre la puntata, a partire dalla morte dei due tecnici italiani in Kuwait. Attraverso le testimonianze di chi ha vissuto esperienze analoghe, l'inchiesta approfondisce il tema della protezione di chi opera nei territori di crisi. Spazio poi al caso di Luca Canfora, il costumista trovato senza vita nelle acque di Capri durante le riprese del film "Parthenope", con una nuova ricostruzione digitale del luogo del ritrovamento. Dalla Spagna, un reportage racconta il nuovo scenario politico all'indomani delle elezioni, tra immigrazione, emergenza abitativa, economia e possibili ripercussioni sugli equilibri europei. Ad Haiti, il racconto di un Paese segnato dalla violenza delle bande criminali, tra la lotta per il controllo del territorio e una crisi umanitaria sempre più grave. Si torna in Italia con un approfondimento sui successi del tennis azzurro, dagli investimenti sui giovani al ruolo degli allenatori e delle strutture sportive. Spazio anche al mercato automobilistico europeo, tra segnali di ripresa, transizione elettrica e prospettive dell'industria, con un viaggio negli stabilimenti Stellantis di Mirafiori. A pochi giorni dall'inaugurazione della stagione del Teatro alla Scala, un incontro con il maestro Myung-Whun Chung, nuovo direttore musicale, tra carriera, passione e direzione d'orchestra. Infine, dagli archivi di Tv7 del 1963, un viaggio nell'Italia del boom economico attraverso le automobili che hanno segnato la storia del costume e del design italiano.</desc>
     <url>https://www.raiplay.it/dirette/rai1/Tv7---Puntata-del-04122026-79637078-01f4-4a75-8d35-02433b524c72.html</url>
-    <image>https://www.raiplay.it/dl/img/2023/09/22/1695362186206_tv7.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796411715388_Thumb-EP%201.jpg</image>
   </programme>
   <programme start="20261205003000 +0000" stop="20261205012500 +0000" channel="RAI1.it@SD">
     <title lang="it">La Nottatanza - Puntata del 04/12/2026</title>
@@ -131886,9 +131890,9 @@
   <programme start="20261206091500 +0000" stop="20261206095500 +0000" channel="RAI1.it@SD">
     <title lang="it">A Sua immagine - Puntata del 06/12/2026</title>
     <sub-title lang="it">Puntata del 06/12/2026</sub-title>
-    <desc lang="it">Programma di approfondimento religioso con all'interno la Santa Messa e la Recita dell'Angelus da Piazza San Pietro.</desc>
+    <desc lang="it">In occasione della festa di San Nicola, Lorena Bianchetti dedica la puntata ai santi dell'Avvento che accompagnano il cammino verso il Natale. Con don Andrea Cavallini, Alice Poletto ed Elisabetta Moro, un viaggio tra le testimonianze storiche, le biografie e le tradizioni popolari legate a San Nicola, Santa Lucia e Sant'Ambrogio. Spazio poi alla rubrica "Chiesa in viaggio", con un reportage da Castellammare di Stabia alla scoperta dell'antica tradizione del canto religioso in onore dell'Immacolata Concezione.</desc>
     <url>https://www.raiplay.it/dirette/rai1/A-Sua-immagine---Puntata-del-06122026-fb82089d-cc22-437d-843b-31791005b9bb.html</url>
-    <image>https://www.raiplay.it/dl/img/2025/12/16/1765897591865_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/11/23/1795440573917_1794087276307_1793616470063_1792345053750_1791792709985_1788614209165_1774802239757_A%20sua%20immagine.jpg</image>
   </programme>
   <programme start="20261206095500 +0000" stop="20261206105000 +0000" channel="RAI1.it@SD">
     <title lang="it">Santa Messa dalla Cattedrale di Acireale (Catania) - 06/12/2026</title>
@@ -131900,9 +131904,9 @@
   <programme start="20261206105000 +0000" stop="20261206110000 +0000" channel="RAI1.it@SD">
     <title lang="it">A Sua immagine - Puntata del 06/12/2026</title>
     <sub-title lang="it">Puntata del 06/12/2026</sub-title>
-    <desc lang="it">Programma di approfondimento religioso con all'interno la Santa Messa e la Recita dell'Angelus da Piazza San Pietro.</desc>
+    <desc lang="it">In occasione della festa di San Nicola, Lorena Bianchetti dedica la puntata ai santi dell'Avvento che accompagnano il cammino verso il Natale. Con don Andrea Cavallini, Alice Poletto ed Elisabetta Moro, un viaggio tra le testimonianze storiche, le biografie e le tradizioni popolari legate a San Nicola, Santa Lucia e Sant'Ambrogio. Spazio poi alla rubrica "Chiesa in viaggio", con un reportage da Castellammare di Stabia alla scoperta dell'antica tradizione del canto religioso in onore dell'Immacolata Concezione.</desc>
     <url>https://www.raiplay.it/dirette/rai1/A-Sua-immagine---Puntata-del-06122026-a322d9b9-2e0a-4578-9872-063058b48b26.html</url>
-    <image>https://www.raiplay.it/dl/img/2025/12/16/1765897591865_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/11/23/1795440573917_1794087276307_1793616470063_1792345053750_1791792709985_1788614209165_1774802239757_A%20sua%20immagine.jpg</image>
   </programme>
   <programme start="20261206110000 +0000" stop="20261206111000 +0000" channel="RAI1.it@SD">
     <title lang="it">Recita dell'Angelus del 06/12/2026</title>
@@ -131914,7 +131918,7 @@
   <programme start="20261206111000 +0000" stop="20261206112000 +0000" channel="RAI1.it@SD">
     <title lang="it">A Sua immagine - Puntata del 06/12/2026</title>
     <sub-title lang="it">Puntata del 06/12/2026</sub-title>
-    <desc lang="it">Programma di approfondimento religioso con all'interno la Santa Messa e la Recita dell'Angelus da Piazza San Pietro.</desc>
+    <desc lang="it">In occasione della festa di San Nicola, Lorena Bianchetti dedica la puntata ai santi dell'Avvento che accompagnano il cammino verso il Natale. Con don Andrea Cavallini, Alice Poletto ed Elisabetta Moro, un viaggio tra le testimonianze storiche, le biografie e le tradizioni popolari legate a San Nicola, Santa Lucia e Sant'Ambrogio. Spazio poi alla rubrica "Chiesa in viaggio", con un reportage da Castellammare di Stabia alla scoperta dell'antica tradizione del canto religioso in onore dell'Immacolata Concezione.</desc>
     <url>https://www.raiplay.it/dirette/rai1/A-Sua-immagine---Puntata-del-06122026-83fe7a22-4d88-4c5e-abca-7ed17e486f38.html</url>
     <image>https://www.raiplay.it/dl/img/2026/11/23/1795440573917_1794087276307_1793616470063_1792345053750_1791792709985_1788614209165_1774802239757_A%20sua%20immagine.jpg</image>
   </programme>
@@ -134590,9 +134594,9 @@
   <programme start="20261205231500 +0000" stop="20261206000600 +0000" channel="RAI2.it@SD">
     <title lang="it">TG2 Storie. I racconti della settimana - Puntata del 05/12/2026</title>
     <sub-title lang="it">Puntata del 05/12/2026</sub-title>
-    <desc lang="it">Le storie e i protagonisti di fatti di cronaca e di costume che si raccontano nella loro quotidianità. Direttore Antonio Preziosi Vicedirettore Alfonso Samengo Curato e condotto da Adriana Pannitteri</desc>
+    <desc lang="it">Adriana Pannitteri apre la puntata con la testimonianza di Monica Busetto, tornata in libertà dopo tredici anni di carcere da innocente. Ospite in studio Massimo Wertmuller, a teatro con "Fratello Sole, sorella Luna". Spazio poi a una storia di riscatto dopo il carcere, ai misteri dell'agenda rossa di Paolo Borsellino e al dolore delle madri di Gaza raccontato attraverso gli scatti di Eduardo Castaldo. In vista della maratona Telethon, la storia di Vincenzo, affetto dalla sindrome di Usher. Tra gli altri racconti, le difficoltà delle librerie indipendenti, il viaggio lungo la via degli eremi in Abruzzo e la fotografia sportiva di Gigi Soldano.</desc>
     <url>https://www.raiplay.it/dirette/rai2/TG2-Storie-I-racconti-della-settimana---Puntata-del-05122026-1a970be0-868c-466e-a8bd-cc26241f1417.html</url>
-    <image>https://www.raiplay.it/dl/img/2025/11/05/1762340286839_Tg2_Storie_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796411207925_Thumb-EP.jpg</image>
   </programme>
   <programme start="20261206000600 +0000" stop="20261206001000 +0000" channel="RAI2.it@SD">
     <title lang="it">Meteo 2</title>
@@ -134656,9 +134660,9 @@
   <programme start="20261206060000 +0000" stop="20261206064000 +0000" channel="RAI2.it@SD">
     <title lang="it">TG2 Storie. I racconti della settimana - Puntata del 05/12/2026</title>
     <sub-title lang="it">Puntata del 05/12/2026</sub-title>
-    <desc lang="it">Le storie e i protagonisti di fatti di cronaca e di costume che si raccontano nella loro quotidianità. Direttore Antonio Preziosi Vicedirettore Alfonso Samengo Curato e condotto da Adriana Pannitteri</desc>
+    <desc lang="it">Adriana Pannitteri apre la puntata con la testimonianza di Monica Busetto, tornata in libertà dopo tredici anni di carcere da innocente. Ospite in studio Massimo Wertmuller, a teatro con "Fratello Sole, sorella Luna". Spazio poi a una storia di riscatto dopo il carcere, ai misteri dell'agenda rossa di Paolo Borsellino e al dolore delle madri di Gaza raccontato attraverso gli scatti di Eduardo Castaldo. In vista della maratona Telethon, la storia di Vincenzo, affetto dalla sindrome di Usher. Tra gli altri racconti, le difficoltà delle librerie indipendenti, il viaggio lungo la via degli eremi in Abruzzo e la fotografia sportiva di Gigi Soldano.</desc>
     <url>https://www.raiplay.it/dirette/rai2/TG2-Storie-I-racconti-della-settimana---Puntata-del-05122026-5567e1e3-ed1c-4d1d-82f8-1ff5faf5cb95.html</url>
-    <image>https://www.raiplay.it/dl/img/2025/11/05/1762340286839_Tg2_Storie_2048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796411207925_Thumb-EP.jpg</image>
   </programme>
   <programme start="20261206064000 +0000" stop="20261206065000 +0000" channel="RAI2.it@SD">
     <title lang="it">TG2 Tutto il bello che c'è del 03/12/2026</title>
@@ -134763,11 +134767,11 @@
     <image>https://www.raiplay.it/dl/img/2026/11/23/1795424504259_2048x1152.jpg</image>
   </programme>
   <programme start="20261206161000 +0000" stop="20261206165500 +0000" channel="RAI2.it@SD">
-    <title lang="it">Tg2 Dossier - Puntata del 06/12/2026</title>
-    <sub-title lang="it">Puntata del 06/12/2026</sub-title>
-    <desc lang="it">Approfondimento del Tg2.</desc>
-    <url>https://www.raiplay.it/dirette/rai2/Tg2-Dossier---Puntata-del-06122026-f2b789b9-e375-4218-9d49-b1e168d5a137.html</url>
-    <image>https://www.raiplay.it/dl/img/2025/11/05/1762339650024_Tg2_Dossier_2048x1152.jpg</image>
+    <title lang="it">Tg2 Dossier - Il mondo di Kimi - Puntata del 06/12/2026</title>
+    <sub-title lang="it">Il mondo di Kimi - 06/12/2026</sub-title>
+    <desc lang="it">Il reportage di Antonio Farnè, racconta Andrea Kimi Antonelli, il giovane talento italiano della Formula 1. Un ritratto che va oltre le gare e le sfide sui circuiti internazionali, alla scoperta del ragazzo dietro il pilota. I luoghi, le passioni, le abitudini e gli affetti per conoscere la dimensione più personale di un atleta che ha conquistato milioni di appassionati.</desc>
+    <url>https://www.raiplay.it/dirette/rai2/Tg2-Dossier---Il-mondo-di-Kimi---Puntata-del-06122026-f2b789b9-e375-4218-9d49-b1e168d5a137.html</url>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796411344301_vlcsnap-2026-12-04-20h08m48s156.png</image>
   </programme>
   <programme start="20261206165500 +0000" stop="20261206165800 +0000" channel="RAI2.it@SD">
     <title lang="it">TG2 L.I.S.</title>
@@ -136073,7 +136077,7 @@
     <sub-title lang="it">Puntata del 04/12/2026</sub-title>
     <desc lang="it">Venti minuti di "surrogato televisivo". La tv smontata, rimontata e messa a nudo attraverso il montaggio per svelare cosa il video e i suoi protagonisti di tutti i giorni ci dicono in realtà.</desc>
     <url>https://www.raiplay.it/dirette/rai3/Blob---Puntata-del-04122026-ce278783-aa63-4638-a104-7d02141b7eed.html</url>
-    <image>https://www.raiplay.it/dl/img/2019/11/13/1573642200950_Blob%202048x1152.jpg</image>
+    <image>https://www.raiplay.it/dl/img/2026/12/04/1796411880061_1796411875066.png</image>
   </programme>
   <programme start="20261204230000 +0000" stop="20261205000000 +0000" channel="Rai3.it@Italy">
     <title lang="it">Tg3 Linea Notte</title>
@@ -170009,14 +170013,17 @@
   </programme>
   <programme start="20261204175800 +0000" stop="20261204183200 +0000" channel="Rete4.it@SD">
     <title lang="it">Tg4</title>
-    <sub-title lang="it">04/12/2026</sub-title>
+    <sub-title lang="it">Edizione ore 19.00 del 4 dicembre</sub-title>
     <desc lang="it">Informazione quotidiana con le notizie dall'Italia e dal mondo per il telegiornale di Rete 4. A seguire, le previsioni metereologiche.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314232501067601/media/0/0/b9233ff3-5aed-4e79-9079-8200eb5a60ab/df4ba109-6d09-40a8-ae7f-edc5ec2a210f.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314232501067601/media/0/0/d814de34-8eb3-4bc1-bb54-e4ad2e7e6adf/1e0ff293-50af-486a-8027-bade737b0e60.jpg</image>
   </programme>
   <programme start="20261204183200 +0000" stop="20261204184800 +0000" channel="Rete4.it@SD">
     <title lang="it">10 minuti</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314705901006501/epg/media/3/3/6e27e6f0-fcf5-4b00-9053-4f1c69421226/cc171d75-58ea-4ba8-aef4-68c96282bc55.jpg</image>
+    <sub-title lang="it">Venerdì 4 dicembre</sub-title>
+    <desc lang="it">In questa puntata: caro energia, impennata di luce e gas: cosa può fare la politica.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314705901006501/media/22/86/d5ef91fc-5df5-45da-ae99-7a6f65c930cf/ccfb1b68-469e-46b9-a3e9-c39050e4b0a4.jpg</image>
   </programme>
   <programme start="20261204184800 +0000" stop="20261204193000 +0000" channel="Rete4.it@SD">
     <title lang="it">La promessa - PrimaTv</title>
@@ -222785,14 +222792,17 @@
   </programme>
   <programme start="20261204175800 +0000" stop="20261204183200 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Tg4</title>
-    <sub-title lang="it">04/12/2026</sub-title>
+    <sub-title lang="it">Edizione ore 19.00 del 4 dicembre</sub-title>
     <desc lang="it">Informazione quotidiana con le notizie dall'Italia e dal mondo per il telegiornale di Rete 4. A seguire, le previsioni metereologiche.</desc>
     <category lang="it">Intrattenimento</category>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314232501067601/media/0/0/b9233ff3-5aed-4e79-9079-8200eb5a60ab/df4ba109-6d09-40a8-ae7f-edc5ec2a210f.jpg</image>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314232501067601/media/0/0/d814de34-8eb3-4bc1-bb54-e4ad2e7e6adf/1e0ff293-50af-486a-8027-bade737b0e60.jpg</image>
   </programme>
   <programme start="20261204183200 +0000" stop="20261204184400 +0000" channel="Tgcom24.it@SD">
     <title lang="it">10 minuti</title>
-    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314705901006501/epg/media/3/3/6e27e6f0-fcf5-4b00-9053-4f1c69421226/cc171d75-58ea-4ba8-aef4-68c96282bc55.jpg</image>
+    <sub-title lang="it">Venerdì 4 dicembre</sub-title>
+    <desc lang="it">In questa puntata: caro energia, impennata di luce e gas: cosa può fare la politica.</desc>
+    <category lang="it">Intrattenimento</category>
+    <image>https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/F314705901006501/media/22/86/d5ef91fc-5df5-45da-ae99-7a6f65c930cf/ccfb1b68-469e-46b9-a3e9-c39050e4b0a4.jpg</image>
   </programme>
   <programme start="20261204184400 +0000" stop="20261204185400 +0000" channel="Tgcom24.it@SD">
     <title lang="it">Tgcom24</title>
