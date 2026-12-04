@@ -39,6 +39,30 @@ jobs:
           npm ci --ignore-scripts
           npm run api:load
 
+      - name: Configure tv24 schedule request User-Agent
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          config = Path("upstream/sites/tv24.co.uk/tv24.co.uk.config.js")
+          source = config.read_text(encoding="utf-8")
+          request = """  request: {
+              headers: {
+                'User-Agent':
+                  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130.0.0.0 Safari/537.36'
+              }
+            },
+          """
+          if request.strip() not in source:
+              if "  request:" in source:
+                  raise SystemExit("tv24.co.uk already defines request settings; refusing to overwrite them")
+              anchor = "  days: 2,\n"
+              if source.count(anchor) != 1:
+                  raise SystemExit("Unexpected tv24.co.uk config; cannot safely add request headers")
+              source = source.replace(anchor, anchor + request, 1)
+              config.write_text(source, encoding="utf-8")
+          PY
+
       - name: Generate British coverage
         id: generate
         working-directory: upstream
