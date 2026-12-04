@@ -49,7 +49,7 @@ from xtream_matching import channel_stem  # noqa: E402
 MIN_CHANNELS = 100
 MIN_PROGRAMMES = 1000
 MAX_DROP_RATIO = 0.60
-MAX_DOWNLOAD_BYTES = 80 * 1024 * 1024
+MAX_DOWNLOAD_BYTES = 512 * 1024 * 1024
 EXPECTED_ALIAS_COUNT = 66
 MIN_ALIAS_IDS = 60
 ID_RE = re.compile(r"^[^\s<>\"']+$")
