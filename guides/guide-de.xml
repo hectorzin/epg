@@ -2778,7 +2778,13 @@
   </programme>
   <programme start="20261204171500 +0000" stop="20261204180000 +0000" channel="3sat.de@Germany">
     <title lang="de">NANO: Todesfalle Krankenhaus? Fehler vermeiden -</title>
-    <desc lang="de">Deutschland 2026 Trotz Hightech- und Spitzenmedizin sind in Deutschland jedes Jahr circa 170.000 Menschen von Behandlungsfehlern im Krankenhaus betroffen. Rund 17.000 bezahlen dafür mit ihrem Leben. Ursachen können Sepsis, Resistenzen, Fehldiagnosen oder falsche Medikamente sein. Jasmina Neudecker macht sich auf die Suche: Wie kann es sein, dass ausgerechnet Krankenhäuser so häufig krank machen, und was kann die Forschung dazu beitragen, um Risiken zu verringern? HD-Produktion</desc>
+    <sub-title lang="de">Todesfalle Krankenhaus? Fehler vermeiden - Menschen retten</sub-title>
+    <desc lang="de">Jasmina Neudecker untersucht die hohe Zahl von Behandlungsfehlern in deutschen Kliniken. Trotz moderner medizinischer Standards sterben jährlich viele Patienten an Sepsis oder aufgrund von Fehldiagnosen. Wie kann die Forschung eine Lösung schaffen?</desc>
+    <date>20260101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Wissen</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204180000 +0000" stop="20261204182000 +0000" channel="3sat.de@Germany">
     <title lang="de">Im Flug über New York</title>
@@ -13739,7 +13745,7 @@
   </programme>
   <channel id="BabyTV.de@SD">
     <display-name>Baby TV</display-name>
-  <display-name>DE baby</display-name><!--dispatcharr-equivalent-ids-v1:5b226261627974762e6465222c224261627954562e6465405344225d--></channel>
+  <display-name>DE baby</display-name><display-name>DE Baby TV</display-name><!--dispatcharr-equivalent-ids-v1:5b226261627974762e6465222c224261627954562e6465405344225d--></channel>
   <programme start="20261203235800 +0000" stop="20261204000200 +0000" channel="BabyTV.de@SD">
     <title lang="de">Schließe deine Augen</title>
     <desc lang="de">Es wird entspannende Musik gespielt, um dabei zu helfen, friedlich einzuschlafen.</desc>
@@ -49581,7 +49587,7 @@
   </programme>
   <channel id="DiscoveryChannel.de@SD">
     <display-name>Discovery Channel</display-name>
-  <display-name>DE Discovery Channel 4K</display-name><display-name>DE Discovery Channel HD</display-name><!--dispatcharr-equivalent-ids-v1:5b22646973636f766572796368616e6e656c2e6465222c22446973636f766572794368616e6e656c2e6465405344225d--></channel>
+  <display-name>DE Discovery Channel</display-name><display-name>DE Discovery Channel 4K</display-name><display-name>DE Discovery Channel HD</display-name><!--dispatcharr-equivalent-ids-v1:5b22646973636f766572796368616e6e656c2e6465222c22446973636f766572794368616e6e656c2e6465405344225d--></channel>
   <programme start="20261203235100 +0000" stop="20261204003800 +0000" channel="DiscoveryChannel.de@SD">
     <title lang="de">Der gefährlichste Job Alaskas</title>
     <sub-title lang="de">Kran außer Kontrolle</sub-title>
@@ -179395,7 +179401,7 @@
   </programme>
   <programme start="20261205210000 +0000" stop="20261205214500 +0000" channel="tagesschau24.de@SD">
     <title lang="de">Wenn Rechtsextremisten freie Schulen unterwandern</title>
-    <sub-title lang="de">Die Story</sub-title>
+    <sub-title lang="de">WDR Story</sub-title>
     <desc lang="de">Gezeigt wird eine Dokumentation zum Jahrestag der Auschwitz-Befreiung und dem Holocaust-Gedenktag.</desc>
     <date>20210101</date>
     <category lang="de">500-Information</category>
@@ -230210,7 +230216,13 @@
   </programme>
   <programme start="20261204171500 +0000" stop="20261204180000 +0000" channel="3sat.de">
     <title lang="de">NANO: Todesfalle Krankenhaus? Fehler vermeiden -</title>
-    <desc lang="de">Deutschland 2026 Trotz Hightech- und Spitzenmedizin sind in Deutschland jedes Jahr circa 170.000 Menschen von Behandlungsfehlern im Krankenhaus betroffen. Rund 17.000 bezahlen dafür mit ihrem Leben. Ursachen können Sepsis, Resistenzen, Fehldiagnosen oder falsche Medikamente sein. Jasmina Neudecker macht sich auf die Suche: Wie kann es sein, dass ausgerechnet Krankenhäuser so häufig krank machen, und was kann die Forschung dazu beitragen, um Risiken zu verringern? HD-Produktion</desc>
+    <sub-title lang="de">Todesfalle Krankenhaus? Fehler vermeiden - Menschen retten</sub-title>
+    <desc lang="de">Jasmina Neudecker untersucht die hohe Zahl von Behandlungsfehlern in deutschen Kliniken. Trotz moderner medizinischer Standards sterben jährlich viele Patienten an Sepsis oder aufgrund von Fehldiagnosen. Wie kann die Forschung eine Lösung schaffen?</desc>
+    <date>20260101</date>
+    <category lang="de">500-Information</category>
+    <category lang="de">Wissen</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">DE</country>
   </programme>
   <programme start="20261204180000 +0000" stop="20261204182000 +0000" channel="3sat.de">
     <title lang="de">Im Flug über New York</title>
@@ -234733,7 +234745,7 @@
   </programme>
   <channel id="babytv.de">
     <display-name>Baby TV</display-name>
-  <display-name>DE baby</display-name><!--dispatcharr-equivalent-ids-v1:5b226261627974762e6465222c224261627954562e6465405344225d--></channel>
+  <display-name>DE baby</display-name><display-name>DE Baby TV</display-name><!--dispatcharr-equivalent-ids-v1:5b226261627974762e6465222c224261627954562e6465405344225d--></channel>
   <programme start="20261203235800 +0000" stop="20261204000200 +0000" channel="babytv.de">
     <title lang="de">Schließe deine Augen</title>
     <desc lang="de">Es wird entspannende Musik gespielt, um dabei zu helfen, friedlich einzuschlafen.</desc>
@@ -251812,7 +251824,7 @@
   </programme>
   <channel id="discoverychannel.de">
     <display-name>Discovery Channel</display-name>
-  <display-name>DE Discovery Channel 4K</display-name><display-name>DE Discovery Channel HD</display-name><!--dispatcharr-equivalent-ids-v1:5b22646973636f766572796368616e6e656c2e6465222c22446973636f766572794368616e6e656c2e6465405344225d--></channel>
+  <display-name>DE Discovery Channel</display-name><display-name>DE Discovery Channel 4K</display-name><display-name>DE Discovery Channel HD</display-name><!--dispatcharr-equivalent-ids-v1:5b22646973636f766572796368616e6e656c2e6465222c22446973636f766572794368616e6e656c2e6465405344225d--></channel>
   <programme start="20261203235100 +0000" stop="20261204003800 +0000" channel="discoverychannel.de">
     <title lang="de">Der gefährlichste Job Alaskas</title>
     <sub-title lang="de">Kran außer Kontrolle</sub-title>
@@ -290583,7 +290595,7 @@
   </programme>
   <programme start="20261205210000 +0000" stop="20261205214500 +0000" channel="tagesschau24.de">
     <title lang="de">Wenn Rechtsextremisten freie Schulen unterwandern</title>
-    <sub-title lang="de">Die Story</sub-title>
+    <sub-title lang="de">WDR Story</sub-title>
     <desc lang="de">Gezeigt wird eine Dokumentation zum Jahrestag der Auschwitz-Befreiung und dem Holocaust-Gedenktag.</desc>
     <date>20210101</date>
     <category lang="de">500-Information</category>
