@@ -5,7 +5,9 @@
     "reason": "No corresponde a M+ Deportes",
     "verified_at": "2026-12-02",
     "exclude_display_names": {
-      "cpdep": ["M+ Deporte"]
+      "cpdep": [
+        "M+ Deporte"
+      ]
     }
   },
   "cima.es.genre.documentaires": {
@@ -13,5 +15,17 @@
     "observed_content": "RTVE",
     "reason": "No corresponde a M+ Documentales",
     "verified_at": "2026-12-02"
+  },
+  "disneychannel.es": {
+    "provider_name": "DISNEY CH FULL HD",
+    "observed_content": "Squirrel",
+    "reason": "El canal emite Squirrel según verificación visual del usuario. No asociar a Disney Channel.",
+    "verified_at": "2026-12-04"
+  },
+  "disneyjunior.es": {
+    "provider_name": "Disney Junior",
+    "observed_content": "Squirrel",
+    "reason": "El canal emite Squirrel según verificación visual del usuario. No asociar a Disney Junior.",
+    "verified_at": "2026-12-04"
   }
 }

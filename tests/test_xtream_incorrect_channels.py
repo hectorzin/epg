@@ -34,8 +34,16 @@ class IncorrectXtreamChannelsTests(unittest.TestCase):
         )
         incorrect.add_informational_channels(root, entries, today=date(2026, 12, 2))
         channels = {node.get("id"): node for node in root.findall("channel")}
-        self.assertEqual(len(channels), 3)
+        self.assertEqual(len(channels), 5)
         self.assertEqual(channels["cpdep"].findtext("display-name"), "M+ Deportes")
+        self.assertEqual(set(entries), {
+            "cima.es.genre.sport",
+            "cima.es.genre.documentaires",
+            "disneychannel.es",
+            "disneyjunior.es",
+        })
+        self.assertEqual(entries["disneychannel.es"]["observed_content"], "Squirrel")
+        self.assertEqual(entries["disneyjunior.es"]["observed_content"], "Squirrel")
         for channel_id, entry in entries.items():
             self.assertIn(channel_id, channels)
             self.assertIn(channel_id, channels[channel_id].findtext("display-name"))

@@ -18,7 +18,6 @@
   "cima.es.extremadura": "extre",
   "cima.es.iberalia": "iberal",
   "cima.es.mdocumentales": "mdoc",
-  "cima.es.paramount": "parch",
   "cima.es.somos": "Somos.es",
   "cima.es.tv3": "tv3cat",
   "cima.es.tv3cat": "tvc",
@@ -91,8 +90,6 @@
   "Historia.es@SD": "Historia.es",
   "cima.es.bbchistory": "MovistarPlus.bbhis",
   "clantve.es": "clantv",
-  "cima.es.disneych": "playdc",
-  "disneyjunior.es": "playdc",
   "3CatInfo.es@SD": "ElPais.449",
   "APunt.es@SD": "apunt",
   "hollywood.es": "CanalHollywood.es",
@@ -100,5 +97,7 @@
   "cima.es.iberian": "SundanceTV.es",
   "cima.es.a3cine": "cima.es.a3cine",
   "6086d3f420fc8500075f8dbf": "6086d3f420fc8500075f8dbf",
-  "mtv.es": "mtv"
+  "mtv.es": "mtv",
+  "discoverychannel.es": "dcr",
+  "24Horas.es@SD": "24h"
 }

@@ -20,12 +20,6 @@
   ],
   "pending_equivalences": [
     {
-      "stream": "Canal 24 Horas Internacional",
-      "provider_epg_id": "24Horas.es@SD",
-      "xmltv_id_after_rename": "ch24hIntl",
-      "reason": "Provider keeps legacy EPG id; no clone (matchKey collides with 24horas.es). Needs catalogue-side id update or separate non-colliding feed."
-    },
-    {
       "stream": "M+ Cine / M+ Cine Selección",
       "provider_epg_id": "movistarestrenos.es",
       "reason": "No scrape target; deny shared clone mapping."
