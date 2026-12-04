@@ -28047,9 +28047,6 @@
     <title>Classical Stretch: By Essentrics</title>
     <desc>S14 E18 — Waist ToningStretching to strengthen abs, tone the waist and increase flexibility in the legs, hips and spine.</desc>
   </programme>
-  <programme start="20261204110000 +0000" stop="20261204120000 +0000" channel="PlanetePlus.ca@HD">
-    <title>Canada, la force de la nature</title>
-  </programme>
   <programme channel="PrimeAsia.ca@SD" start="20261204110000 +0000" stop="20261204120000 +0000">
     <title lang="en">Chajj Da Vichar</title>
     <desc lang="en">The host invites prominent personalities and talks to them about important issues affecting the people.</desc>
@@ -28786,12 +28783,6 @@
       <value>0</value>
     </rating>
   </programme>
-  <programme start="20261204110000 +0000" stop="20261204120000 +0000" channel="planeteplus.ca">
-    <title>Canada, la force de la nature</title>
-  </programme>
-  <programme start="20261204110200 +0000" stop="20261204122800 +0000" channel="ICIVancouver.ca@HD">
-    <title>24·60</title>
-  </programme>
   <programme channel="CBCCharlottetown.ca@SD" start="20261204110400 +0000" stop="20261204110700 +0000">
     <title lang="en">Mini-Jon and Mini-Maple</title>
     <sub-title lang="en">The Fishing Trip</sub-title>
@@ -28934,9 +28925,6 @@
     <rating system="USA Parental Rating">
       <value>TVG</value>
     </rating>
-  </programme>
-  <programme start="20261204110800 +0000" stop="20261204112000 +0000" channel="TeleQuebec.ca@HD">
-    <title>Sam-Sam : aventures cosmiques</title>
   </programme>
   <programme channel="CBCMontreal.ca@HD" start="20261204111000 +0000" stop="20261204120000 +0000">
     <title lang="en">Live: Daybreak</title>
@@ -29221,9 +29209,6 @@
       <value>5.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261204111500 +0000" stop="20261204113000 +0000" channel="ICIMontreal.ca@HD">
-    <title>Le village enchanté de Pinocchio</title>
-  </programme>
   <programme channel="ICIOntario.ca@HD" start="20261204111500 +0000" stop="20261204112700 +0000">
     <title lang="fr">Le village enchanté de Pinocchio</title>
     <sub-title lang="fr">Le poisson d'or</sub-title>
@@ -29260,9 +29245,6 @@
     <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
       <value>0</value>
     </rating>
-  </programme>
-  <programme start="20261204111500 +0000" stop="20261204113000 +0000" channel="TFO.ca@HD">
-    <title>Vraiment top!</title>
   </programme>
   <programme channel="Crave4East.ca@SD" start="20261204112000 +0000" stop="20261204120000 +0000">
     <title lang="en">And Just Like That...</title>
@@ -29306,9 +29288,6 @@
     <rating system="Instituto Nacional de Cine y Artes Audiovisuales">
       <value>SAM 16</value>
     </rating>
-  </programme>
-  <programme start="20261204112000 +0000" stop="20261204113100 +0000" channel="TeleQuebec.ca@HD">
-    <title>La baie des Kangourous</title>
   </programme>
   <programme channel="CartoonNetwork.ca@HD" start="20261204112300 +0000" stop="20261204114500 +0000">
     <title lang="en">Hotel Transylvania: The Series</title>
@@ -30224,9 +30203,6 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261204113000 +0000" stop="20261204114500 +0000" channel="ICIMontreal.ca@HD">
-    <title>Petronix : les défenseurs des animaux</title>
-  </programme>
   <programme channel="ICITele.ca@HD" start="20261204113000 +0000" stop="20261204120000 +0000">
     <title lang="fr">Entre-nous</title>
     <desc lang="fr">On invite des talents émergents à partager leurs parcours et leurs passions. On s'ouvre sur le monde de l'entrainement physique, de la santé et plus encore.</desc>
@@ -30433,12 +30409,6 @@
     <title>Alma's Way</title>
     <desc>S02 E11 — Alma's Yes Day; Alma's Hypothe-saurAlma and her family spend the day saying yes to everything; Alma helps Junior and Emi test a hypothesis.</desc>
   </programme>
-  <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="RDS.ca@HD">
-    <title>Sports 30</title>
-  </programme>
-  <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="RDSInfo.ca@HD">
-    <title>Sports 30</title>
-  </programme>
   <programme channel="Showcase.ca@HD" start="20261204113000 +0000" stop="20261204120000 +0000">
     <title lang="en">Kim's Convenience</title>
     <sub-title lang="en">Field of Schemes</sub-title>
@@ -30507,9 +30477,6 @@
       <value>U</value>
     </rating>
   </programme>
-  <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="TFO.ca@HD">
-    <title>Hôtel Beyrouth</title>
-  </programme>
   <programme channel="TSN1.ca@HD" start="20261204113000 +0000" stop="20261204123000 +0000">
     <title lang="en">SportsCentre</title>
     <desc lang="en">TSN's flagship show providing news, highlights, analysis and interviews from the world of sports.</desc>
@@ -30537,12 +30504,6 @@
     <category lang="en">Sports talk</category>
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <previously-shown />
-  </programme>
-  <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="TV5Quebec.ca@HD">
-    <title>Tenir salon</title>
-  </programme>
-  <programme start="20261204113000 +0000" stop="20261204152900 +0000" channel="TVAMontreal.ca@HD">
-    <title>Salut bonjour</title>
   </programme>
   <programme channel="VisionTV.ca@HD" start="20261204113000 +0000" stop="20261204120000 +0000">
     <title lang="en">Tomorrow's World</title>
@@ -30624,9 +30585,6 @@
     <rating system="Régie du cinéma">
       <value>G</value>
     </rating>
-  </programme>
-  <programme start="20261204113100 +0000" stop="20261204114200 +0000" channel="TeleQuebec.ca@HD">
-    <title>Les trois Bricochons</title>
   </programme>
   <programme channel="GlobalVancouver.ca@HD" start="20261204113500 +0000" stop="20261204120000 +0000">
     <title lang="en">SIGN OFF</title>
@@ -30742,9 +30700,6 @@
       <value>AL</value>
     </rating>
   </programme>
-  <programme start="20261204114200 +0000" stop="20261204115300 +0000" channel="TeleQuebec.ca@HD">
-    <title>Barbapapa</title>
-  </programme>
   <programme channel="BBCNewsNorthAmerica.ca@SD" start="20261204114500 +0000" stop="20261204115500 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
@@ -30776,9 +30731,6 @@
     <rating system="Régie du cinéma">
       <value>G</value>
     </rating>
-  </programme>
-  <programme start="20261204114500 +0000" stop="20261204120000 +0000" channel="ICIMontreal.ca@HD">
-    <title>Garfield &amp; Cie</title>
   </programme>
   <programme channel="Starz1East.ca@HD" start="20261204114500 +0000" stop="20261204123000 +0000">
     <title lang="en">Sanctuary</title>
@@ -30911,9 +30863,6 @@
     <rating system="Régie du cinéma">
       <value>G</value>
     </rating>
-  </programme>
-  <programme start="20261204115300 +0000" stop="20261204120000 +0000" channel="TeleQuebec.ca@HD">
-    <title>La famille Weasy</title>
   </programme>
   <programme channel="CBCCharlottetown.ca@SD" start="20261204115400 +0000" stop="20261204120800 +0000">
     <title lang="en">Paw Patrol: Show Clips</title>
@@ -31781,12 +31730,6 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="CanalVie.ca@HD">
-    <title>Vendre ou rénover au Québec</title>
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="Casa.ca@HD">
-    <title>À 100 jours d'un rêve</title>
-  </programme>
   <programme channel="CitytvMontreal.ca@HD" start="20261204120000 +0000" stop="20261204123000 +0000">
     <title lang="en">CityNews Tonight Montreal</title>
     <desc lang="en">Stay informed with the latest breaking news and headlines.</desc>
@@ -32027,9 +31970,6 @@
     <rating system="Régie du cinéma">
       <value>G</value>
     </rating>
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="Evasion.ca@SD">
-    <title>Vivre sous zéro</title>
   </programme>
   <programme channel="FXCanada.ca@HD" start="20261204120000 +0000" stop="20261204130000 +0000">
     <title lang="en">Hudson &amp; Rex</title>
@@ -32322,9 +32262,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p26792337_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="Historia.ca@HD">
-    <title>Les mécanos de Rust Valley</title>
-  </programme>
   <programme channel="History.ca@HD" start="20261204120000 +0000" stop="20261204130000 +0000">
     <title lang="en">Rust Valley Restorers</title>
     <sub-title lang="en">Unlikely Alliances</sub-title>
@@ -32400,12 +32337,6 @@
     <rating system="Canadian Parental Rating">
       <value>G</value>
     </rating>
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="ICIARTV.ca@HD">
-    <title>Grantchester</title>
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204121500 +0000" channel="ICIMontreal.ca@HD">
-    <title>Les marsupilamis</title>
   </programme>
   <programme channel="ICITele.ca@HD" start="20261204120000 +0000" stop="20261204130000 +0000">
     <title lang="fr">Ava TV</title>
@@ -32544,9 +32475,6 @@
     <rating system="Medietilsynet">
       <value>15 år</value>
     </rating>
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="MeteoMedia.ca@HD">
-    <title>Prévisions météorologiques</title>
   </programme>
   <programme channel="MiracleChannel.ca@SD" start="20261204120000 +0000" stop="20261204123000 +0000">
     <title lang="en">Genesis Week</title>
@@ -32752,9 +32680,6 @@
     <title>Wild Kratts</title>
     <desc>S03 E22 — Chameleons on TargetLearn about the world of chameleons.</desc>
   </programme>
-  <programme start="20261204120000 +0000" stop="20261204133000 +0000" channel="PlanetePlus.ca@HD">
-    <title>Coupable non coupable</title>
-  </programme>
   <programme channel="PrimeAsia.ca@SD" start="20261204120000 +0000" stop="20261204123000 +0000">
     <title lang="en">Prime View</title>
     <desc lang="en">In-depth news analysis of the day's most notable headlines.</desc>
@@ -32762,12 +32687,6 @@
     <category lang="en">Community</category>
     <icon src="http://dtil.tmsimg.com/assets/p15852642_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204123000 +0000" channel="RDS.ca@HD">
-    <title>Sports 30</title>
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204123000 +0000" channel="RDSInfo.ca@HD">
-    <title>Sports 30</title>
   </programme>
   <programme channel="ShoppingChannel.ca@SD" start="20261204120000 +0000" stop="20261204130000 +0000">
     <title lang="en">Gatte Chocolates</title>
@@ -32955,9 +32874,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p17613291_b_h8_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261204120000 +0000" stop="20261204134500 +0000" channel="SuperEcran1.ca@HD">
-    <title>Ma mère, Dieu et Sylvie Vartan</title>
-  </programme>
   <programme channel="SuperEcran2.ca@HD" start="20261204120000 +0000" stop="20261204134500 +0000">
     <title lang="en">Bookworm</title>
     <desc lang="fr">La vie de Mildred est bouleversée lorsque sa mère est hospitalisée et que son père vient s'occuper d'elle ; il emmène Mildred camper dans la nature sauvage de la Nouvelle-Zélande et la paire se lance dans l'épreuve ultime des liens familiaux.</desc>
@@ -33077,9 +32993,6 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261204120000 +0000" stop="20261204123000 +0000" channel="TFO.ca@HD">
-    <title>Hôtel Beyrouth</title>
-  </programme>
   <programme start="20261204120000 +0000" stop="20261204123000 +0000" channel="TLC.ca@SD">
     <title>Extreme Cheapskates - Matt; Sarah</title>
     <desc>To afford his dream of becoming a professional wrestler a man reduces his spending to $300 a month; a woman never leaves her family's catering events without leftovers.</desc>
@@ -33115,12 +33028,6 @@
     <category lang="en">Sports talk</category>
     <icon src="http://dtil.tmsimg.com/assets/p19487661_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="TV5Quebec.ca@HD">
-    <title>Saveurs précieuses</title>
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204120700 +0000" channel="TeleQuebec.ca@HD">
-    <title>Bluey</title>
   </programme>
   <programme channel="Temoin.ca@HD" start="20261204120000 +0000" stop="20261204130000 +0000">
     <title lang="fr">82 jours: l'affaire Charles Marion</title>
@@ -33193,9 +33100,6 @@
     <rating system="방송통신심의위원회">
       <value>All</value>
     </rating>
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204123000 +0000" channel="Unis.ca@HD">
-    <title>Quelles familles!</title>
   </programme>
   <programme channel="VisionTV.ca@HD" start="20261204120000 +0000" stop="20261204123000 +0000">
     <title lang="en">Quick Study Bible Discovery</title>
@@ -33329,9 +33233,6 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="addikTV.ca@HD">
-    <title>Croisière vers la mort</title>
-  </programme>
   <programme channel="beINSportsCanada.ca@HD" start="20261204120000 +0000" stop="20261204130000 +0000">
     <title lang="en">Boundless</title>
     <desc lang="en">Adventure junkies Simon Donato and Paul "Turbo" Trebilcock try to prove that boundaries are meant to be broken as they test their limits in some of the world's toughest endurance races. Donato, who holds a doctorate in geology, is the brains of the duo and a self-proclaimed nomad. Trebilcock, a dedicated athlete with a background in running, is considered the heart of the team. Together, they participate in competitions that include a seven-day race through volcanic terrain in Iceland, a 46-mile foot race with obstacles, and a 142-mile run through Cambodian jungles. From running, biking, skiing, swimming and climbing, their love for the rush coupled with their undeniable stamina makes it a wild ride with a few cuts and bruised egos along the way. Endurance athletes Rory Bosio and Hunter McIntyre join the team beginning in Season 3.</desc>
@@ -33359,9 +33260,6 @@
     <rating system="Australian Classification Board">
       <value>MA 15+</value>
     </rating>
-  </programme>
-  <programme start="20261204120000 +0000" stop="20261204133000 +0000" channel="planeteplus.ca">
-    <title>Coupable non coupable</title>
   </programme>
   <programme channel="CBCMontreal.ca@HD" start="20261204120400 +0000" stop="20261204120700 +0000">
     <title lang="en">Mini-Jon and Mini-Maple</title>
@@ -33634,9 +33532,6 @@
     <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
       <value>L</value>
     </rating>
-  </programme>
-  <programme start="20261204120700 +0000" stop="20261204121400 +0000" channel="TeleQuebec.ca@HD">
-    <title>Bébé Lemmings</title>
   </programme>
   <programme channel="YTV.ca@HD" start="20261204120700 +0000" stop="20261204123000 +0000">
     <title lang="en">Piñata Smashlings</title>
@@ -143352,7 +143247,7 @@
     <title>Yoga in Practice</title>
     <desc>S02 E09 — Cultivate Self-RespectFinding inner grace with the Pigeon Pose.</desc>
   </programme>
-  <programme start="20261205100000 +0000" stop="20261205103000 +0000" channel="PlanetePlus.ca@HD">
+  <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="PlanetePlus.ca@HD">
     <title>L'homme qui a fait de Gaulle</title>
   </programme>
   <programme channel="PrimeAsia.ca@SD" start="20261205100000 +0000" stop="20261205110000 +0000">
@@ -143887,7 +143782,7 @@
     <icon src="http://dtil.tmsimg.com/assets/p8827101_b_h10_ag.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261205100000 +0000" stop="20261205103000 +0000" channel="planeteplus.ca">
+  <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="planeteplus.ca">
     <title>L'homme qui a fait de Gaulle</title>
   </programme>
   <programme channel="KTLA.ca@SD" start="20261205100500 +0000" stop="20261205103100 +0000">
@@ -144120,7 +144015,7 @@
       <value>5.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261205101500 +0000" stop="20261205104500 +0000" channel="SuperEcran1.ca@HD">
+  <programme start="20261205101500 +0000" stop="20261205120000 +0000" channel="SuperEcran1.ca@HD">
     <title>Ici</title>
   </programme>
   <programme channel="SuperEcran3.ca@HD" start="20261205101500 +0000" stop="20261205120000 +0000">
@@ -146935,7 +146830,7 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="CanalVie.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="CanalVie.ca@HD">
     <title>Vendre ou rénover au Québec</title>
   </programme>
   <programme channel="CartoonNetwork.ca@HD" start="20261205110000 +0000" stop="20261205112300 +0000">
@@ -146977,7 +146872,7 @@
       <value>6</value>
     </rating>
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="Casa.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="Casa.ca@HD">
     <title>Bâtir avec les Baeumler</title>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="Cinepop.ca@HD">
@@ -147280,7 +147175,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="Evasion.ca@SD">
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="Evasion.ca@SD">
     <title>Avec ou sans cash</title>
   </programme>
   <programme channel="FXCanada.ca@HD" start="20261205110000 +0000" stop="20261205120000 +0000">
@@ -147676,7 +147571,7 @@
     <episode-num system="onscreen">E641</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="Historia.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="Historia.ca@HD">
     <title>La malédiction d'Oak Island</title>
   </programme>
   <programme channel="History.ca@HD" start="20261205110000 +0000" stop="20261205120000 +0000">
@@ -147761,10 +147656,10 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="ICIARTV.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="ICIARTV.ca@HD">
     <title>Pour emporter</title>
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="ICIMontreal.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205111100 +0000" channel="ICIMontreal.ca@HD">
     <title>Gigantosaurus</title>
   </programme>
   <programme channel="ICIOntario.ca@HD" start="20261205110000 +0000" stop="20261205111100 +0000">
@@ -147985,7 +147880,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="MeteoMedia.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="MeteoMedia.ca@HD">
     <title>Prévisions météorologiques</title>
   </programme>
   <programme channel="MiracleChannel.ca@SD" start="20261205110000 +0000" stop="20261205120000 +0000">
@@ -148515,16 +148410,16 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="TV5Quebec.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="TV5Quebec.ca@HD">
     <title>Saveurs précieuses</title>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="TVAMontreal.ca@HD">
     <title>Les Looney Tunes</title>
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="TVASports2.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="TVASports2.ca@HD">
     <title>Red Bull : 444 jours - L'histoire d'Aidan Heslop</title>
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="TeleQuebec.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205110600 +0000" channel="TeleQuebec.ca@HD">
     <title>Les puffinuuks</title>
   </programme>
   <programme channel="Temoin.ca@HD" start="20261205110000 +0000" stop="20261205120000 +0000">
@@ -148797,7 +148692,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="addikTV.ca@HD">
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="addikTV.ca@HD">
     <title>CSI: Miami</title>
   </programme>
   <programme channel="beINSportsCanada.ca@HD" start="20261205110000 +0000" stop="20261205120000 +0000">
@@ -151022,7 +150917,7 @@
   <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="TFO.ca@HD">
     <title>Le bus magique</title>
   </programme>
-  <programme start="20261205113000 +0000" stop="20261205153000 +0000" channel="TVAMontreal.ca@HD">
+  <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="TVAMontreal.ca@HD">
     <title>Salut bonjour week-end</title>
   </programme>
   <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="Unis.ca@HD">
@@ -153333,10 +153228,10 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="CanalVie.ca@HD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="CanalVie.ca@HD">
     <title>Vendre ou rénover au Québec</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="Casa.ca@HD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="Casa.ca@HD">
     <title>Bâtir avec les Baeumler</title>
   </programme>
   <programme channel="Citytv.ca@SD" start="20261205120000 +0000" stop="20261205123000 +0000">
@@ -153606,7 +153501,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="Evasion.ca@SD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="Evasion.ca@SD">
     <title>Avec ou sans cash</title>
   </programme>
   <programme channel="FXCanada.ca@HD" start="20261205120000 +0000" stop="20261205130000 +0000">
@@ -154237,7 +154132,7 @@
       <value>19</value>
     </rating>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="MeteoMedia.ca@HD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="MeteoMedia.ca@HD">
     <title>Prévisions météorologiques</title>
   </programme>
   <programme channel="MiracleChannel.ca@SD" start="20261205120000 +0000" stop="20261205123000 +0000">
@@ -154390,7 +154285,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="PlanetePlus.ca@HD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="PlanetePlus.ca@HD">
     <title>Coincés ?! Les animaux des Calanques</title>
   </programme>
   <programme channel="PrimeAsia.ca@SD" start="20261205120000 +0000" stop="20261205123000 +0000">
@@ -154559,7 +154454,7 @@
     <icon src="http://dtil.tmsimg.com/assets/p20965877_b_h11_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205135500 +0000" channel="SuperEcran1.ca@HD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="SuperEcran1.ca@HD">
     <title>La chorale</title>
   </programme>
   <programme channel="SuperEcran2.ca@HD" start="20261205120000 +0000" stop="20261205135000 +0000">
@@ -154681,13 +154576,13 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="TV5Quebec.ca@HD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="TV5Quebec.ca@HD">
     <title>Elles</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205133000 +0000" channel="TVASports2.ca@HD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="TVASports2.ca@HD">
     <title>JiC</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205124600 +0000" channel="TeleQuebec.ca@HD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="TeleQuebec.ca@HD">
     <title>Mystery Lane: enquêtes extraordinaires</title>
   </programme>
   <programme channel="Temoin.ca@HD" start="20261205120000 +0000" stop="20261205130000 +0000">
@@ -154921,7 +154816,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="addikTV.ca@HD">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="addikTV.ca@HD">
     <title>CSI: Miami</title>
   </programme>
   <programme channel="beINSportsCanada.ca@HD" start="20261205120000 +0000" stop="20261205123000 +0000">
@@ -154954,7 +154849,7 @@
       <value>AL</value>
     </rating>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="planeteplus.ca">
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="planeteplus.ca">
     <title>Coincés ?! Les animaux des Calanques</title>
   </programme>
   <programme channel="OneSoccer.ca@SD" start="20261205120000 -0500" stop="20261205123000 -0500">
@@ -155527,7 +155422,7 @@
       <value>-10</value>
     </rating>
   </programme>
-  <programme start="20261205121200 +0000" stop="20261205121500 +0000" channel="ICIMontreal.ca@HD">
+  <programme start="20261205121200 +0000" stop="20261205124200 +0000" channel="ICIMontreal.ca@HD">
     <title>Les africanimaux d'Arthur L'aventurier - capsules</title>
   </programme>
   <programme channel="ICIOntario.ca@HD" start="20261205121200 +0000" stop="20261205121500 +0000">
