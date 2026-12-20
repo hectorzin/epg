@@ -128,7 +128,12 @@ def validate_xtream_layer(guide_path: Path, aliases_path: Path, xtream_path: Pat
     configured = json.loads(xtream_path.read_text(encoding="utf-8")) if xtream_path.is_file() else {}
     if configured:
         raise SystemExit("Italy xtream-aliases-it.json must remain empty")
-    missing_alias = sorted(set(aliases) - channels)
+    process_epg = process_epg or _load_process_epg()
+    missing_alias = sorted(
+        channel_id
+        for channel_id in aliases
+        if process_epg.pick_canonical_original(channel_id, channels) is None
+    )
     if missing_alias:
         raise SystemExit("Display alias keys missing from guide: " + ", ".join(missing_alias[:8]))
     return {"alias_ids": len(aliases), "clone_ids": 0}

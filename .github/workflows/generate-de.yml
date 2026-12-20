@@ -34,10 +34,9 @@ jobs:
         run: git clone --depth 1 https://github.com/iptv-org/epg.git upstream
 
       - name: Install upstream dependencies
-        working-directory: upstream
         run: |
-          npm ci --ignore-scripts
-          npm run api:load
+          bash scripts/ci/npm-ci-retry.sh upstream
+          npm --prefix upstream run api:load
 
       - name: Generate German coverage
         id: generate

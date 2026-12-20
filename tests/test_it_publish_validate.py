@@ -44,6 +44,58 @@ def write_minimal_guide(path: Path, *, channel_count: int = 85, programme_count:
 
 
 class ItalyPublishValidateTests(unittest.TestCase):
+    def test_display_alias_key_uses_process_epg_canonical_resolution(self):
+        root = ET.Element("tv")
+        channel = ET.SubElement(root, "channel", id="RealTime.it@Italy")
+        ET.SubElement(channel, "display-name").text = "Real time HD"
+        for index in range(5000):
+            programme = ET.SubElement(
+                root,
+                "programme",
+                channel="RealTime.it@Italy",
+                start="20261220010000 +0000",
+                stop="20261220020000 +0000",
+            )
+            ET.SubElement(programme, "title").text = f"Programme {index}"
+        with tempfile.TemporaryDirectory() as directory:
+            guide = Path(directory) / "guide.xml"
+            alias_path = Path(directory) / "aliases.json"
+            xtream_path = Path(directory) / "xtream.json"
+            ET.ElementTree(root).write(guide, encoding="utf-8", xml_declaration=True)
+            alias_path.write_text(json.dumps({"RealTime.it@SD": ["IT Real Time HD"]}), encoding="utf-8")
+            xtream_path.write_text("{}", encoding="utf-8")
+            process_epg = validate._load_process_epg()
+            self.assertEqual(
+                process_epg.pick_canonical_original("RealTime.it@SD", {"RealTime.it@Italy"}),
+                "RealTime.it@Italy",
+            )
+            result = validate.validate_xtream_layer(guide, alias_path, xtream_path, process_epg=process_epg)
+        self.assertEqual(result["alias_ids"], 1)
+        self.assertEqual(result["clone_ids"], 0)
+
+    def test_display_alias_key_without_canonical_guide_id_is_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            guide = root / "guide.xml"
+            alias_path = root / "aliases.json"
+            xtream_path = root / "xtream.json"
+            write_minimal_guide(guide)
+            alias_path.write_text(json.dumps({"Missing.it@SD": ["IT Missing"]}), encoding="utf-8")
+            xtream_path.write_text("{}", encoding="utf-8")
+            with self.assertRaisesRegex(SystemExit, "Display alias keys missing from guide: Missing.it@SD"):
+                validate.validate_xtream_layer(
+                    guide, alias_path, xtream_path, process_epg=validate._load_process_epg()
+                )
+
+    def test_realtime_alias_resolves_against_current_italy_guide(self):
+        aliases = json.loads((ROOT / "epg" / "aliases-it.json").read_text(encoding="utf-8"))
+        process_epg = validate._load_process_epg()
+        channels = {"RealTime.it@SD"}
+        self.assertIn("RealTime.it@SD", aliases)
+        self.assertEqual(
+            process_epg.pick_canonical_original("RealTime.it@SD", channels), "RealTime.it@SD"
+        )
+
     def test_private_catalog_missing_skips_coverage_with_warning(self):
         aliases = {"TestChannel0.it@SD": ["IT Test 0"]}
         with tempfile.TemporaryDirectory() as directory:
