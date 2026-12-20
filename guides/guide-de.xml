@@ -211205,11 +211205,8 @@
   </programme>
   <programme start="20261220165000 +0000" stop="20261220190000 +0000" channel="France2.de@SD">
     <title lang="de">Handball : Euro féminin</title>
-    <sub-title lang="de">France - Allemagne</sub-title>
-    <desc lang="de">Depuis le Spodek de Katowice, Pologne.</desc>
+    <desc lang="de">Direction le Spodek de Katowice pour suivre la très attendue finale de cet Euro féminin de handball qui met aux prises les Bleues à l'équipe d'Allemagne. Après avoir vaincu la Norvège, triple te.</desc>
     <date>20260101</date>
-    <category lang="de">300-Sport</category>
-    <category lang="de">Sport</category>
   </programme>
   <programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="France2.de@SD">
     <title lang="de">Journal 20h00</title>
@@ -304313,22 +304310,27 @@
   </programme>
   <programme start="20261220191500 +0000" stop="20261220201500 +0000" channel="MOMENTS.de@SD">
     <title lang="de">Herr Raue reist! Steiermark</title>
+    <sub-title lang="de">Steiermark</sub-title>
     <desc lang="de">Tim Raue reist in die winterliche Steiermark. Dort wandelt er auf den Pfaden der österreichischen Sterneküche und besucht die Alm und den bekannten „Wurstlstand“. Auch das Abenteuer kommt nicht zu kurz, mutig rodelt Tim bei Nacht die Piste hinab. 59 Min. DEU 2024.</desc>
     <date>20240101</date>
-    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
-    <episode-num system="onscreen">S04E02</episode-num>
-  </programme>
-  <programme start="20261220201500 +0000" stop="20261220212000 +0000" channel="MOMENTS.de@SD">
-    <title lang="de">Herr Raue reist! Hongkong</title>
-    <sub-title lang="de">Steiermark</sub-title>
-    <desc lang="de">In Hongkong staunt Tim Raue über kunstvolle Desserts, genießt den Trubel im Teahouse und probiert den besten Tofu. Geheime Street-Food-Schätze, lebender Fisch aus dem Aquarium und tolle Begegnungen inspirieren ihn zu einem Vier-Gänge-Menü. 63 Min. DEU 2025.</desc>
-    <date>20250101</date>
     <category lang="de">400-Show</category>
     <category lang="de">Kochen</category>
     <category lang="de">Abenteuer</category>
     <country lang="de">DE</country>
     <episode-num system="xmltv_ns">3.1.0/1</episode-num>
     <episode-num system="onscreen">S04E02</episode-num>
+  </programme>
+  <programme start="20261220201500 +0000" stop="20261220212000 +0000" channel="MOMENTS.de@SD">
+    <title lang="de">Herr Raue reist! Hongkong</title>
+    <sub-title lang="de">Hongkong</sub-title>
+    <desc lang="de">In Hongkong staunt Tim Raue über kunstvolle Desserts, genießt den Trubel im Teahouse und probiert den besten Tofu. Geheime Street-Food-Schätze, lebender Fisch aus dem Aquarium und tolle Begegnungen inspirieren ihn zu einem Vier-Gänge-Menü. 63 Min. DEU 2025.</desc>
+    <date>20250101</date>
+    <category lang="de">400-Show</category>
+    <category lang="de">Kochen</category>
+    <category lang="de">Abenteuer</category>
+    <country lang="de">DE</country>
+    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <episode-num system="onscreen">S04E03</episode-num>
   </programme>
   <programme start="20261220212000 +0000" stop="20261220222000 +0000" channel="MOMENTS.de@SD">
     <title lang="de">Rock am Ring 2026 - Within Temptation</title>
@@ -304351,6 +304353,9 @@
     <title lang="de">EARNED NOT GIVEN - Blut, Schweiß &amp; Tränen</title>
     <desc lang="de">Eine Saison voller Rückschläge, Kampfgeist und großer Emotionen: Die Eisbären Berlin kämpfen sich trotz Verletzungen und Personalsorgen durch eine turbulente Hauptrunde bis in die Playoffs. Begleite Kapitän Kai Wissmann auf seinem Weg zurück aufs Eis und erlebe die Saison 2025/2026 hautnah - inklusive dem Traum vom 12. Meistertitel. 58 Min. DEU 2026.</desc>
     <date>20260101</date>
+    <category lang="de">300-Sport</category>
+    <category lang="de">Sport</category>
+    <category lang="de">Dokumentation</category>
   </programme>
   <programme start="20261221001000 +0000" stop="20261221011500 +0000" channel="MOMENTS.de@SD">
     <title lang="de">Herr Raue reist! Steiermark</title>
@@ -432168,8 +432173,14 @@
     <episode-num system="onscreen">S04E03</episode-num>
   </programme>
   <programme start="20261220065600 +0000" stop="20261220084300 +0000" channel="RedBullTV.de@SD">
-    <title lang="de">Red Bull Seifenkistenrennen</title>
-    <desc lang="de">Auf dem Alexandra Palace in London kämpfen 59 Teams beim Red Bull Seifenkistenrennen gegen einen kniffligen Kurs – Ziel: mit ihren kreativen Gefährten heil und schnell ins Ziel kommen.</desc>
+    <title lang="de">Red Bull Soapbox Race</title>
+    <sub-title lang="de">Alexandra Palace</sub-title>
+    <desc lang="de">Beim Red Bull Seifenkistenrennen 2024 in London waren 59 Teams dabei, die sich auf einem kniffligen Parcours im Alexandra Palace abwärts bewegten und dabei versuchten, ihre einfallsreichen, von der Schwerkraft angetriebenen Fahrzeuge intakt zu halten.</desc>
+    <date>20260101</date>
+    <category lang="de">300-Sport</category>
+    <category lang="de">Sport</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">US</country>
   </programme>
   <programme start="20261220084300 +0000" stop="20261220085600 +0000" channel="RedBullTV.de@SD">
     <title lang="de">Red Bull Soapbox Race</title>
@@ -432192,8 +432203,14 @@
     <country lang="de">US</country>
   </programme>
   <programme start="20261220095900 +0000" stop="20261220114600 +0000" channel="RedBullTV.de@SD">
-    <title lang="de">Red Bull Seifenkistenrennen</title>
-    <desc lang="de">Auf dem Alexandra Palace in London kämpfen 59 Teams beim Red Bull Seifenkistenrennen gegen einen kniffligen Kurs – Ziel: mit ihren kreativen Gefährten heil und schnell ins Ziel kommen.</desc>
+    <title lang="de">Red Bull Soapbox Race</title>
+    <sub-title lang="de">Alexandra Palace</sub-title>
+    <desc lang="de">Beim Red Bull Seifenkistenrennen 2024 in London waren 59 Teams dabei, die sich auf einem kniffligen Parcours im Alexandra Palace abwärts bewegten und dabei versuchten, ihre einfallsreichen, von der Schwerkraft angetriebenen Fahrzeuge intakt zu halten.</desc>
+    <date>20260101</date>
+    <category lang="de">300-Sport</category>
+    <category lang="de">Sport</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">US</country>
   </programme>
   <programme start="20261220114600 +0000" stop="20261220123700 +0000" channel="RedBullTV.de@SD">
     <title lang="de">Red Bull Soapbox Race</title>
@@ -433770,13 +433787,19 @@
     <category lang="de">Dokumentation</category>
   </programme>
   <programme start="20261225133500 +0000" stop="20261225152200 +0000" channel="RedBullTV.de@SD">
-    <title lang="de">Red Bull Seifenkistenrennen</title>
-    <desc lang="de">Auf dem Alexandra Palace in London kämpfen 59 Teams beim Red Bull Seifenkistenrennen gegen einen kniffligen Kurs – Ziel: mit ihren kreativen Gefährten heil und schnell ins Ziel kommen.</desc>
+    <title lang="de">Red Bull Soapbox Race</title>
+    <sub-title lang="de">Alexandra Palace</sub-title>
+    <desc lang="de">Beim Red Bull Seifenkistenrennen 2024 in London waren 59 Teams dabei, die sich auf einem kniffligen Parcours im Alexandra Palace abwärts bewegten und dabei versuchten, ihre einfallsreichen, von der Schwerkraft angetriebenen Fahrzeuge intakt zu halten.</desc>
+    <date>20260101</date>
+    <category lang="de">300-Sport</category>
+    <category lang="de">Sport</category>
+    <category lang="de">Dokumentation</category>
+    <country lang="de">US</country>
   </programme>
   <programme start="20261225152200 +0000" stop="20261225161400 +0000" channel="RedBullTV.de@SD">
     <title lang="de">Red Bull Soapbox Race</title>
-    <sub-title lang="de">Hyderabad</sub-title>
-    <desc lang="de">Beim Red Bull Seifenkistenrennen im indischen Hyderabad sind Mut und Präzision gefragt. Auf einem Kurs voller Hindernisse müssen die kreativen Eigenbauten bei der Jagd nach dem Sieg zeigen, was sie taugen, um unbeschadet das Ziel zu erreichen.</desc>
+    <sub-title lang="de">Hyderabad 2024</sub-title>
+    <desc lang="de">Im indischen Hyderabad entfacht das Red Bull Seifenkistenrennen das absolute Chaos.</desc>
     <date>20260101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
@@ -433809,13 +433832,11 @@
   </programme>
   <programme start="20261225184500 +0000" stop="20261225193600 +0000" channel="RedBullTV.de@SD">
     <title lang="de">Red Bull Seifenkistenrennen</title>
-    <sub-title lang="de">Red Bull Seifenkistenrennen - S11 E3</sub-title>
-    <desc lang="de">In der norwegischen Hauptstadt Oslo sausen einfallsreiche Konstrukteure steile Hügel hinab und meistern enge Kurven. Mit ihren waghalsigen Eigenbauten kämpfen die Teams auf dem anspruchsvollen Parcours gegen die Zeit und drohende Unfälle.</desc>
-    <date>20260101</date>
+    <desc lang="de">Die Sendung zeigt das große Red Bull Seifenkistenrennen im Aargauerstalden in Bern.</desc>
+    <date>20230101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
-    <category lang="de">Dokumentation</category>
-    <country lang="de">US</country>
+    <country lang="de">CH</country>
   </programme>
   <programme start="20261225193600 +0000" stop="20261225203100 +0000" channel="RedBullTV.de@SD">
     <title lang="de">Red Bull Seifenkistenrennen: Top 50 Crashes</title>
@@ -434093,13 +434114,11 @@
   </programme>
   <programme start="20261226190300 +0000" stop="20261226195300 +0000" channel="RedBullTV.de@SD">
     <title lang="de">Red Bull Seifenkistenrennen</title>
-    <sub-title lang="de">Red Bull Seifenkistenrennen - S11 E3</sub-title>
-    <desc lang="de">In der norwegischen Hauptstadt Oslo sausen einfallsreiche Konstrukteure steile Hügel hinab und meistern enge Kurven. Mit ihren waghalsigen Eigenbauten kämpfen die Teams auf dem anspruchsvollen Parcours gegen die Zeit und drohende Unfälle.</desc>
-    <date>20260101</date>
+    <desc lang="de">Die Sendung zeigt das große Red Bull Seifenkistenrennen im Aargauerstalden in Bern.</desc>
+    <date>20230101</date>
     <category lang="de">300-Sport</category>
     <category lang="de">Sport</category>
-    <category lang="de">Dokumentation</category>
-    <country lang="de">US</country>
+    <country lang="de">CH</country>
   </programme>
   <programme start="20261226195300 +0000" stop="20261226204400 +0000" channel="RedBullTV.de@SD">
     <title lang="de">Red Bull Seifenkistenrennen</title>
@@ -434653,7 +434672,7 @@
     <category lang="de">Sport</category>
   </programme>
   <programme start="20261220213200 +0000" stop="20261220220600 +0000" channel="RedBullTVMotorsport.de@SD">
-    <title lang="de">Dakar: In the Dust</title>
+    <title lang="de">In the Dust - die Highlights der Rally Dakar 2024</title>
     <sub-title lang="de">Wie man in der Wüste die Orientierung behält</sub-title>
     <desc lang="de">In der Sendung wird beleuchtet, was es bedeutet, wenn man mitten im Rennen in Dakar strandet.</desc>
     <date>20240101</date>
@@ -434905,7 +434924,7 @@
     <desc lang="de">Zweiter Stopp, voller Fokus auf Dreetz: Beim Sonntagsrennen der ADAC MX Masters 2026 kämpfen die Fahrer um wichtige Punkte und jeden Meter auf der Strecke.</desc>
   </programme>
   <programme start="20261221120200 +0000" stop="20261221123700 +0000" channel="RedBullTVMotorsport.de@SD">
-    <title lang="de">Dakar: In the Dust</title>
+    <title lang="de">In the Dust - die Highlights der Rally Dakar 2024</title>
     <sub-title lang="de">Wie man in der Wüste die Orientierung behält</sub-title>
     <desc lang="de">In der Sendung wird beleuchtet, was es bedeutet, wenn man mitten im Rennen in Dakar strandet.</desc>
     <date>20240101</date>
@@ -717568,14 +717587,6 @@
     <title lang="de">Herr Raue reist! Steiermark</title>
     <desc lang="de">Tim Raue reist in die winterliche Steiermark. Dort wandelt er auf den Pfaden der österreichischen Sterneküche und besucht die Alm und den bekannten „Wurstlstand“. Auch das Abenteuer kommt nicht zu kurz, mutig rodelt Tim bei Nacht die Piste hinab. 59 Min. DEU 2024.</desc>
     <date>20240101</date>
-    <icon src="http://ngiss.t-online.de/cm1s/media/2ef0a3c73466f3598e9391a22ec448f2f7a7ffbe.png" />
-    <image>http://ngiss.t-online.de/cm1s/media/2ef0a3c73466f3598e9391a22ec448f2f7a7ffbe.png</image>
-  </programme>
-  <programme start="20261220201500 +0000" stop="20261220212000 +0000" channel="DabeiTV.de@SD">
-    <title lang="de">Herr Raue reist! Hongkong</title>
-    <sub-title lang="de">Steiermark</sub-title>
-    <desc lang="de">In Hongkong staunt Tim Raue über kunstvolle Desserts, genießt den Trubel im Teahouse und probiert den besten Tofu. Geheime Street-Food-Schätze, lebender Fisch aus dem Aquarium und tolle Begegnungen inspirieren ihn zu einem Vier-Gänge-Menü. 63 Min. DEU 2025.</desc>
-    <date>20250101</date>
     <category lang="de">Kochen</category>
     <category lang="de">Abenteuer</category>
     <icon src="http://ngiss.t-online.de/cm1s/media/gracenote/2/8/p28727597_i_h9_aa_2024-11-11T11_13_36.jpg" />
@@ -717583,6 +717594,18 @@
     <episode-num system="xmltv_ns">3.1.0/1</episode-num>
     <episode-num system="onscreen">S04E02</episode-num>
     <image>http://ngiss.t-online.de/cm1s/media/gracenote/2/8/p28727597_i_h9_aa_2024-11-11T11_13_36.jpg</image>
+  </programme>
+  <programme start="20261220201500 +0000" stop="20261220212000 +0000" channel="DabeiTV.de@SD">
+    <title lang="de">Herr Raue reist! Hongkong</title>
+    <desc lang="de">In Hongkong staunt Tim Raue über kunstvolle Desserts, genießt den Trubel im Teahouse und probiert den besten Tofu. Geheime Street-Food-Schätze, lebender Fisch aus dem Aquarium und tolle Begegnungen inspirieren ihn zu einem Vier-Gänge-Menü. 63 Min. DEU 2025.</desc>
+    <date>20250101</date>
+    <category lang="de">Kochen</category>
+    <category lang="de">Abenteuer</category>
+    <icon src="http://ngiss.t-online.de/cm1s/media/gracenote/2/9/p29076815_e_h9_ab_2025-01-08T11_03_31.jpg" />
+    <country lang="de">DE</country>
+    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <episode-num system="onscreen">S04E03</episode-num>
+    <image>http://ngiss.t-online.de/cm1s/media/gracenote/2/9/p29076815_e_h9_ab_2025-01-08T11_03_31.jpg</image>
   </programme>
   <programme start="20261220212000 +0000" stop="20261220222000 +0000" channel="DabeiTV.de@SD">
     <title lang="de">Rock am Ring 2026 - Within Temptation</title>
@@ -717605,8 +717628,10 @@
     <title lang="de">EARNED NOT GIVEN - Blut, Schweiß &amp; Tränen</title>
     <desc lang="de">Eine Saison voller Rückschläge, Kampfgeist und großer Emotionen: Die Eisbären Berlin kämpfen sich trotz Verletzungen und Personalsorgen durch eine turbulente Hauptrunde bis in die Playoffs. Begleite Kapitän Kai Wissmann auf seinem Weg zurück aufs Eis und erlebe die Saison 2025/2026 hautnah - inklusive dem Traum vom 12. Meistertitel. 58 Min. DEU 2026.</desc>
     <date>20260101</date>
-    <icon src="http://ngiss.t-online.de/cm1s/media/2ef0a3c73466f3598e9391a22ec448f2f7a7ffbe.png" />
-    <image>http://ngiss.t-online.de/cm1s/media/2ef0a3c73466f3598e9391a22ec448f2f7a7ffbe.png</image>
+    <category lang="de">Sport</category>
+    <category lang="de">Dokumentation</category>
+    <icon src="http://ngiss.t-online.de/cm1s/media/gracenote/3/3/p33225654_i_h9_aa_2026-05-29T08_55_58.jpg" />
+    <image>http://ngiss.t-online.de/cm1s/media/gracenote/3/3/p33225654_i_h9_aa_2026-05-29T08_55_58.jpg</image>
   </programme>
   <programme start="20261221001000 +0000" stop="20261221011500 +0000" channel="DabeiTV.de@SD">
     <title lang="de">Herr Raue reist! Steiermark</title>
