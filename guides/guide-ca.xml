@@ -76117,9 +76117,6 @@
       <value>A</value>
     </rating>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="AssembleeNationale.ca@SD">
-    <title>Assemblée nationale</title>
-  </programme>
   <programme channel="BBCNewsNorthAmerica.ca@SD" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
@@ -76743,12 +76740,6 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="CanalVie.ca@HD">
-    <title>SOS dermato</title>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="Casa.ca@HD">
-    <title>Les voyeurs du soir</title>
-  </programme>
   <programme channel="Citytv.ca@SD" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">Hudson &amp; Rex</title>
     <sub-title lang="en">Working for the Weekend</sub-title>
@@ -77219,9 +77210,6 @@
       <value>A12</value>
     </rating>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="Evasion.ca@SD">
-    <title>Avec ou sans cash</title>
-  </programme>
   <programme channel="FXCanada.ca@HD" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">Chicago Med</title>
     <desc lang="en">Members of the city's most highly skilled medical team save lives while navigating their unique interpersonal relationships. The Gaffney Chicago Medical Center's elite team of dedicated doctors, nurses and staff face challenges each day as they do what it takes to treat their patients, sometimes in surprisingly inventive ways. As the city's last line of defense, doctors Charles, Halstead, Marcel, Choi and Manning; nurses Sexton and Lockwood; and hospital administrator Sharon Goodwin embody the heart of Dick Wolf's triad of Chicago series.</desc>
@@ -77544,9 +77532,6 @@
       <value>15</value>
     </rating>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="Historia.ca@HD">
-    <title>À la recherche des sous-marins perdus</title>
-  </programme>
   <programme channel="History.ca@HD" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">Forged in Fire</title>
     <sub-title lang="en">Pimp My Knife</sub-title>
@@ -77619,12 +77604,6 @@
     <rating system="Kijkwijzer">
       <value>12</value>
     </rating>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="ICIARTV.ca@HD">
-    <title>Notre-Dame de Paris, les grandes retrouvailles : 25 ans après</title>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="ICIRDI.ca@HD">
-    <title>L'info maintenant</title>
   </programme>
   <programme channel="ICITele.ca@HD" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="fr">Le monde arabe</title>
@@ -77796,9 +77775,6 @@
     <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
       <value>A14</value>
     </rating>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="MeteoMedia.ca@HD">
-    <title>Prévisions météorologiques</title>
   </programme>
   <programme channel="MiracleChannel.ca@SD" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">Springs Church With Zach Fontaine</title>
@@ -78023,9 +77999,6 @@
     <episode-num system="onscreen">E27</episode-num>
     <premiere lang="en" />
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="PlanetePlus.ca@HD">
-    <title>Gucci : Luxe, drame et volupté</title>
-  </programme>
   <programme channel="PrimeAsia.ca@SD" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">Prime Focus</title>
     <desc lang="en">The latest socio-economic and political news, updates and developments from various parts of the world.</desc>
@@ -78033,9 +78006,6 @@
     <category lang="en">Community</category>
     <icon src="http://dtil.tmsimg.com/assets/p14489789_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261221003000 +0000" channel="RDS.ca@HD">
-    <title>Football</title>
   </programme>
   <programme channel="ShoppingChannel.ca@SD" start="20261220210000 +0000" stop="20261220220000 +0000">
     <title lang="en">Hailey Lyn: Save Up To 40%</title>
@@ -78151,12 +78121,6 @@
     <episode-num system="onscreen">E32</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="TV5Quebec.ca@HD">
-    <title>Championnats de pâtisserie : 9 mois avec l'équipe belge</title>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220233000 +0000" channel="TVASports2.ca@HD">
-    <title>UFC en direct - Combats préliminaires</title>
-  </programme>
   <programme channel="Temoin.ca@HD" start="20261220210000 +0000" stop="20261220213000 +0000">
     <title lang="fr">Le parloir</title>
     <sub-title lang="fr">Criminel, mais non-responsable</sub-title>
@@ -78231,9 +78195,6 @@
     <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
       <value>AL</value>
     </rating>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="Unis.ca@HD">
-    <title>Chambres en ville</title>
   </programme>
   <programme channel="WGN.ca@SD" start="20261220210000 +0000" stop="20261220213000 +0000">
     <title lang="en">Test Miles</title>
@@ -78471,9 +78432,6 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="planeteplus.ca">
-    <title>Gucci : Luxe, drame et volupté</title>
-  </programme>
   <programme channel="CTV2Atlantic.ca@HD" start="20261220210500 +0000" stop="20261220212500 +0000">
     <title lang="en">NFL on CTV Live</title>
     <date>2026</date>
@@ -78658,9 +78616,6 @@
     <rating system="Kijkwijzer">
       <value>AL</value>
     </rating>
-  </programme>
-  <programme start="20261220211300 +0000" stop="20261220225200 +0000" channel="TFO.ca@HD">
-    <title>Sous le signe de Monte-Cristo</title>
   </programme>
   <programme channel="CartoonNetwork.ca@HD" start="20261220211500 +0000" stop="20261220212700 +0000">
     <title lang="en">We Bare Bears</title>
@@ -79954,9 +79909,6 @@
       <value>15</value>
     </rating>
   </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="ICIRDI.ca@HD">
-    <title>L'info maintenant</title>
-  </programme>
   <programme channel="KTLA.ca@SD" start="20261220213000 +0000" stop="20261220220000 +0000">
     <title lang="en">Lung Cancer from Asbestos?</title>
     <desc lang="en">Diagnosed with Mesothelioma or Lung Cancer after exposure to asbestos. Call Weitz and Luxenberg.</desc>
@@ -80140,9 +80092,6 @@
   <programme start="20261220213000 +0000" stop="20261220223000 +0000" channel="PBSWNED.ca@SD">
     <title>An Irish Christmas With Michael Londra</title>
     <desc>Michael Londra shares beloved Irish favorites and traditional holiday songs; featuring a blend of enchanting melodies, stories of Irish Christmases, pipes, fiddles and Irish step dancing.</desc>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="RDSInfo.ca@HD">
-    <title>Le 5 à 7 En rappel</title>
   </programme>
   <programme channel="Sportsnet360.ca@HD" start="20261220213000 +0000" stop="20261220220000 +0000">
     <title lang="en">NHL's Best</title>
@@ -80471,9 +80420,6 @@
       <value>6</value>
     </rating>
   </programme>
-  <programme start="20261220214500 +0000" stop="20261220221500 +0000" channel="RDS2.ca@HD">
-    <title>Destination ski</title>
-  </programme>
   <programme channel="Starz2East.ca@SD" start="20261220214500 +0000" stop="20261220233500 +0000">
     <title lang="en">The Next Karate Kid</title>
     <desc lang="en">Karate master Mr. Miyagi goes to Boston to attend a military reunion. There, he visits with Louisa, the widow of his former commander, and meets her granddaughter, Julie. Julie's parents were recently killed in a car accident, and she is still reeling from the loss. When Julie surprises Miyagi with her knowledge of karate, he takes her to a Buddhist monastery for training and to help her come to terms with her angst.</desc>
@@ -80576,9 +80522,6 @@
     <rating system="Freiwillige Selbstkontrolle Fernsehen">
       <value>6</value>
     </rating>
-  </programme>
-  <programme start="20261220215000 +0000" stop="20261220233000 +0000" channel="Cinepop.ca@HD">
-    <title>Hôtel Transylvanie 3: Les vacances d'été</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261220215000 +0000" stop="20261220221500 +0000">
     <title lang="en">Hamsters of Hamsterdale</title>
@@ -81335,12 +81278,6 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="CanalVie.ca@HD">
-    <title>SOS dermato</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="Casa.ca@HD">
-    <title>Mission resort</title>
-  </programme>
   <programme channel="Citytv.ca@SD" start="20261220220000 +0000" stop="20261220230000 +0000">
     <title lang="en">Hudson &amp; Rex</title>
     <sub-title lang="en">The Cook, The Chief, The Cop and His Lover</sub-title>
@@ -81710,9 +81647,6 @@
       <value>A</value>
     </rating>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="Evasion.ca@SD">
-    <title>Deux tapons au Japon</title>
-  </programme>
   <programme channel="FXCanada.ca@HD" start="20261220220000 +0000" stop="20261220230000 +0000">
     <title lang="en">Chicago Fire</title>
     <desc lang="en">As the firefighters, rescue squad and paramedics of Chicago Firehouse 51 forge headfirst into danger, the choices they make can mean the difference between life and death. But from the relentless pressure of saving lives, an extended family is forged. When it's go time, Firehouse 51 lays it all on the line for each other. This high-octane drama from Executive Producer Dick Wolf offers an edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions.</desc>
@@ -82036,9 +81970,6 @@
       <value>15</value>
     </rating>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="Historia.ca@HD">
-    <title>AvGeek</title>
-  </programme>
   <programme channel="History.ca@HD" start="20261220220000 +0000" stop="20261220230000 +0000">
     <title lang="en">The Food That Built America</title>
     <sub-title lang="en">Chocolate in a Glass</sub-title>
@@ -82078,12 +82009,6 @@
       <value>M 15+</value>
     </rating>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="ICIARTV.ca@HD">
-    <title>Notre-Dame de Paris, les grandes retrouvailles : 25 ans après</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="ICIMontreal.ca@HD">
-    <title>Pendant que la Terre tourne</title>
-  </programme>
   <programme channel="ICIOntario.ca@HD" start="20261220220000 +0000" stop="20261220230000 +0000">
     <title lang="fr">Pendant que la Terre tourne</title>
     <desc lang="fr">Près d'un an après la capture de Maduro par les États-Unis, on vous emmène au Venezuela; on y a rencontré une population pleine d'espoir, malgré les épreuves et l'incertitude.</desc>
@@ -82097,9 +82022,6 @@
     <episode-num system="onscreen">S1 E6</episode-num>
     <premiere lang="fr" />
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223100 +0000" channel="ICIRDI.ca@HD">
-    <title>Le téléjournal avec Claudine Bourbonnais</title>
-  </programme>
   <programme channel="ICITele.ca@HD" start="20261220220000 +0000" stop="20261220223000 +0000">
     <title lang="en">OMNI News: Arabic Edition</title>
     <desc lang="en">A team of diverse Arabic-speaking journalists will share stories that reflect Canada's diverse community, bridging gaps and shedding light on underreported topics.</desc>
@@ -82107,9 +82029,6 @@
     <category lang="en">News</category>
     <icon src="http://dtil.tmsimg.com/assets/p18698522_b_h10_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="ICIVancouver.ca@HD">
-    <title>Le fabuleux Noël de Zoey</title>
   </programme>
   <programme channel="InvestigationDiscovery.ca@SD" start="20261220220000 +0000" stop="20261220230000 +0000">
     <title lang="en">Web of Lies</title>
@@ -82226,9 +82145,6 @@
     <rating system="Australian Classification Board">
       <value>G</value>
     </rating>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="MeteoMedia.ca@HD">
-    <title>Prévisions météorologiques</title>
   </programme>
   <programme channel="MiracleChannel.ca@SD" start="20261220220000 +0000" stop="20261220223000 +0000">
     <title lang="en">Anthony Greco</title>
@@ -82442,18 +82358,12 @@
     <icon src="http://dtil.tmsimg.com/assets/p18698522_b_h10_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="PlanetePlus.ca@HD">
-    <title>Catherine Leroy, une française dans la guerre du Vietnam</title>
-  </programme>
   <programme channel="PrimeAsia.ca@SD" start="20261220220000 +0000" stop="20261220223000 +0000">
     <title lang="en">Prime Special</title>
     <date>2017</date>
     <category lang="en">Cooking</category>
     <icon src="http://dtil.tmsimg.com/assets/p14590228_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="RDSInfo.ca@HD">
-    <title>Le 5 à 7 En rappel</title>
   </programme>
   <programme channel="ShoppingChannel.ca@SD" start="20261220220000 +0000" stop="20261220230000 +0000">
     <title lang="en">Elizabeth Grant Skin Care</title>
@@ -82672,12 +82582,6 @@
     <episode-num system="onscreen">E24</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220225000 +0000" channel="TV5Quebec.ca@HD">
-    <title>Tout le monde veut prendre sa place</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="TeleQuebec.ca@HD">
-    <title>Caméra à la patte</title>
-  </programme>
   <programme channel="Temoin.ca@HD" start="20261220220000 +0000" stop="20261220230000 +0000">
     <title lang="fr">Presque résolus</title>
     <sub-title lang="fr">Retourner sa veste</sub-title>
@@ -82706,9 +82610,6 @@
     <category lang="en">Weather</category>
     <icon src="http://dtil.tmsimg.com/assets/p17042543_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="Unis.ca@HD">
-    <title>La guerre du web</title>
   </programme>
   <programme channel="VisionTV.ca@HD" start="20261220220000 +0000" stop="20261220223000 +0000">
     <title lang="en">Arise</title>
@@ -82843,9 +82744,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p9414874_b_h10_ab.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E564</episode-num>
     <previously-shown />
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="planeteplus.ca">
-    <title>Catherine Leroy, une française dans la guerre du Vietnam</title>
   </programme>
   <programme channel="CartoonNetwork.ca@HD" start="20261220220500 +0000" stop="20261220221700 +0000">
     <title lang="en">We Bare Bears</title>
@@ -83046,12 +82944,6 @@
     <star-rating system="TMS">
       <value>7.0/10</value>
     </star-rating>
-  </programme>
-  <programme start="20261220221500 +0000" stop="20261220223000 +0000" channel="RDS2.ca@HD">
-    <title>Le sport en toute liberté</title>
-  </programme>
-  <programme start="20261220221500 +0000" stop="20261220234000 +0000" channel="SuperEcran1.ca@HD">
-    <title>Snowbound for the Holidays (v.f.)</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261220221500 +0000" stop="20261220224000 +0000">
     <title lang="en">Rubble &amp; Crew</title>
@@ -84622,9 +84514,6 @@
       <value>15</value>
     </rating>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="Historia.ca@HD">
-    <title>Bécanes de rêve</title>
-  </programme>
   <programme channel="ICITele.ca@HD" start="20261220223000 +0000" stop="20261220230000 +0000">
     <title lang="fr">La table de Maria</title>
     <desc lang="fr">Le partage d'astuces et de recettes de cuisine gourmandes avec Maria Sanz.</desc>
@@ -84828,12 +84717,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p14590228_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="RDS2.ca@HD">
-    <title>Hockey Le Magazine</title>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="RDSInfo.ca@HD">
-    <title>Le 5 à 7 En rappel</title>
-  </programme>
   <programme channel="Slice.ca@HD" start="20261220223000 +0000" stop="20261221003000 +0000">
     <title lang="en">Blades of Glory</title>
     <desc lang="en">Figure skaters Chazz Michael Michaels and Jimmy MacElroy take their intense rivalry too far during the Olympic Winter Games in Salt Lake City; both are banned from competition after a nasty brawl. After several years out of the public eye and hungry for glory, the men decide to set aside their feud and exploit a loophole that allows them to compete as a pair.</desc>
@@ -85002,9 +84885,6 @@
     <episode-num system="onscreen">E28</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="Unis.ca@HD">
-    <title>La guerre du web</title>
-  </programme>
   <programme channel="VisionTV.ca@HD" start="20261220223000 +0000" stop="20261220230000 +0000">
     <title lang="en">Tomorrow's World</title>
     <desc lang="en">Tomorrow's World teaches a message of hope and makes sense of today's events with answers from your Bible.</desc>
@@ -85105,9 +84985,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p9414874_b_h10_ab.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E563</episode-num>
     <previously-shown />
-  </programme>
-  <programme start="20261220223100 +0000" stop="20261220230000 +0000" channel="ICIRDI.ca@HD">
-    <title>Le téléjournal avec Claudine Bourbonnais</title>
   </programme>
   <programme channel="DisneyChannel.ca@HD" start="20261220223500 +0000" stop="20261220230000 +0000">
     <title lang="en">Phineas and Ferb</title>
@@ -175527,7 +175404,7 @@
     <icon src="http://dtil.tmsimg.com/assets/p34607602_b_h8_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
-  <programme start="20261221170000 +0000" stop="20261221173000 +0000" channel="AssembleeNationale.ca@SD">
+  <programme start="20261221170000 +0000" stop="20261221210000 +0000" channel="AssembleeNationale.ca@SD">
     <title>Voeux des fêtes</title>
   </programme>
   <programme channel="BBCNewsNorthAmerica.ca@SD" start="20261221170000 +0000" stop="20261221173000 +0000">
@@ -182534,7 +182411,7 @@
     <icon src="http://dtil.tmsimg.com/assets/p12983643_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261221180000 +0000" stop="20261221183000 +0000" channel="RDS.ca@HD">
+  <programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="RDS.ca@HD">
     <title>PGA: Championnat PNC</title>
   </programme>
   <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="RDS2.ca@HD">
@@ -187128,7 +187005,7 @@
     <icon src="http://dtil.tmsimg.com/assets/p14590249_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="RDS2.ca@HD">
+  <programme start="20261221190000 +0000" stop="20261221213000 +0000" channel="RDS2.ca@HD">
     <title>Le hockey des Sénateurs</title>
   </programme>
   <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="RDSInfo.ca@HD">
@@ -187495,7 +187372,7 @@
     <episode-num system="onscreen">E12</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="TVASports2.ca@HD">
+  <programme start="20261221190000 +0000" stop="20261221213000 +0000" channel="TVASports2.ca@HD">
     <title>Le Hockey LNH</title>
   </programme>
   <programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="TeleQuebec.ca@HD">
@@ -188185,7 +188062,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261221192000 +0000" stop="20261221195000 +0000" channel="Cinepop.ca@HD">
+  <programme start="20261221192000 +0000" stop="20261221210000 +0000" channel="Cinepop.ca@HD">
     <title>Elle a tout pour elle</title>
   </programme>
   <programme channel="DisneyChannel.ca@HD" start="20261221192000 +0000" stop="20261221194500 +0000">
@@ -190979,7 +190856,7 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="CanalVie.ca@HD">
+  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="CanalVie.ca@HD">
     <title>Rénovations de Noël</title>
   </programme>
   <programme channel="CartoonNetwork.ca@HD" start="20261221200000 +0000" stop="20261221201200 +0000">
@@ -191020,7 +190897,7 @@
       <value>ATP</value>
     </rating>
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="Casa.ca@HD">
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Casa.ca@HD">
     <title>Affrontement sur la plage</title>
   </programme>
   <programme channel="Citytv.ca@SD" start="20261221200000 +0000" stop="20261221203000 +0000">
@@ -191333,7 +191210,7 @@
     <icon src="http://dtil.tmsimg.com/assets/p32015204_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="Evasion.ca@SD">
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Evasion.ca@SD">
     <title>Ice Vikings: Pêche extrême</title>
   </programme>
   <programme channel="FXCanada.ca@HD" start="20261221200000 +0000" stop="20261221210000 +0000">
@@ -191840,10 +191717,10 @@
       <value>6</value>
     </rating>
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="ICIARTV.ca@HD">
+  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="ICIARTV.ca@HD">
     <title>Sissi</title>
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="ICIMontreal.ca@HD">
+  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="ICIMontreal.ca@HD">
     <title>Deux coeurs à Noël</title>
   </programme>
   <programme channel="ICIOntario.ca@HD" start="20261221200000 +0000" stop="20261221220000 +0000">
@@ -191903,7 +191780,7 @@
       <value>TVG</value>
     </rating>
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="ICIVancouver.ca@HD">
+  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="ICIVancouver.ca@HD">
     <title>Meurtres au paradis</title>
   </programme>
   <programme channel="InvestigationDiscovery.ca@SD" start="20261221200000 +0000" stop="20261221210000 +0000">
@@ -192041,7 +191918,7 @@
       <value>U</value>
     </rating>
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="MeteoMedia.ca@HD">
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="MeteoMedia.ca@HD">
     <title>Prévisions météorologiques</title>
   </programme>
   <programme channel="MovieTime.ca@HD" start="20261221200000 +0000" stop="20261221223000 +0000">
@@ -192367,7 +192244,7 @@
     <icon src="http://dtil.tmsimg.com/assets/p18753306_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="RDSInfo.ca@HD">
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="RDSInfo.ca@HD">
     <title>Trajectoires</title>
   </programme>
   <programme channel="ShoppingChannel.ca@SD" start="20261221200000 +0000" stop="20261221210000 +0000">
@@ -192528,7 +192405,7 @@
   <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="TVAMontreal.ca@HD">
     <title>Infopublicité</title>
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="TeleQuebec.ca@HD">
+  <programme start="20261221200000 +0000" stop="20261221215600 +0000" channel="TeleQuebec.ca@HD">
     <title>Le journal d'Aurélie Laflamme</title>
   </programme>
   <programme channel="TheWeatherNetwork.ca@HD" start="20261221200000 +0000" stop="20261221210000 +0000">
@@ -193060,7 +192937,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261221202000 +0000" stop="20261221205000 +0000" channel="SuperEcran1.ca@HD">
+  <programme start="20261221202000 +0000" stop="20261221221500 +0000" channel="SuperEcran1.ca@HD">
     <title>Choc</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261221202000 +0000" stop="20261221203500 +0000">
@@ -194068,7 +193945,7 @@
     <title>Rick Steves' Europe</title>
     <desc>S11 E08 — Why We TravelRick Steves talks about the value of travel.</desc>
   </programme>
-  <programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="PlanetePlus.ca@HD">
+  <programme start="20261221203000 +0000" stop="20261221213000 +0000" channel="PlanetePlus.ca@HD">
     <title>Gucci : Luxe, drame et volupté</title>
   </programme>
   <programme channel="PrimeAsia.ca@SD" start="20261221203000 +0000" stop="20261221210000 +0000">
@@ -194153,7 +194030,7 @@
   <programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="TV5Quebec.ca@HD">
     <title>Journal Suisse</title>
   </programme>
-  <programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="TVAMontreal.ca@HD">
+  <programme start="20261221203000 +0000" stop="20261221212800 +0000" channel="TVAMontreal.ca@HD">
     <title>Les feux de l'amour</title>
   </programme>
   <programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="Unis.ca@HD">
@@ -194304,7 +194181,7 @@
       <value>AL</value>
     </rating>
   </programme>
-  <programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="planeteplus.ca">
+  <programme start="20261221203000 +0000" stop="20261221213000 +0000" channel="planeteplus.ca">
     <title>Gucci : Luxe, drame et volupté</title>
   </programme>
   <programme channel="OneSoccer.ca@SD" start="20261221203000 -0500" stop="20261221210000 -0500">
@@ -194440,7 +194317,7 @@
       <value>All</value>
     </rating>
   </programme>
-  <programme start="20261221203800 +0000" stop="20261221210800 +0000" channel="TFO.ca@HD">
+  <programme start="20261221203800 +0000" stop="20261221210000 +0000" channel="TFO.ca@HD">
     <title>Pompom Ours - L'esprit de l'hiver</title>
   </programme>
   <programme channel="CPACEnglish.ca@HD" start="20261221204000 +0000" stop="20261221211000 +0000">
@@ -196073,7 +195950,7 @@
   <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="Casa.ca@HD">
     <title>SOS maisons sinistrées</title>
   </programme>
-  <programme start="20261221210000 +0000" stop="20261221230000 +0000" channel="Cinepop.ca@HD">
+  <programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="Cinepop.ca@HD">
     <title>Annie</title>
   </programme>
   <programme channel="Citytv.ca@SD" start="20261221210000 +0000" stop="20261221213000 +0000">
@@ -199256,13 +199133,13 @@
     <title>People of the North</title>
     <desc>S03 E06 — Bugoynes: Little Finland in NorwayBugoynes, a remote fishing village at the edge of Norway, where Finnish heritage and Arctic traditions thrive; reindeer herding; Arctic farming.</desc>
   </programme>
-  <programme start="20261221213000 +0000" stop="20261221230000 +0000" channel="PlanetePlus.ca@HD">
+  <programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="PlanetePlus.ca@HD">
     <title>France, le fabuleux voyage</title>
   </programme>
   <programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="RDS.ca@HD">
     <title>Chasse pêche TV</title>
   </programme>
-  <programme start="20261221213000 +0000" stop="20261221230000 +0000" channel="RDS2.ca@HD">
+  <programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="RDS2.ca@HD">
     <title>30 sur 30</title>
   </programme>
   <programme channel="Showcase.ca@HD" start="20261221213000 +0000" stop="20261222000000 +0000">
@@ -199703,7 +199580,7 @@
       <value>7 år</value>
     </rating>
   </programme>
-  <programme start="20261221213000 +0000" stop="20261221230000 +0000" channel="planeteplus.ca">
+  <programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="planeteplus.ca">
     <title>France, le fabuleux voyage</title>
   </programme>
   <programme channel="SuperChannelVault.ca@HD" start="20261221213500 +0000" stop="20261221232000 +0000">
@@ -200155,7 +200032,7 @@
     <icon src="http://dtil.tmsimg.com/assets/p9490107_b_h8_ae.jpg?w=960&amp;h=540" />
     <premiere lang="fr" />
   </programme>
-  <programme start="20261221215800 +0000" stop="20261221225800 +0000" channel="TVAMontreal.ca@HD">
+  <programme start="20261221215800 +0000" stop="20261221222800 +0000" channel="TVAMontreal.ca@HD">
     <title>TVA nouvelles</title>
   </programme>
   <programme channel="CTVHalifax.ca@HD" start="20261221215900 +0000" stop="20261221230000 +0000">
@@ -201291,7 +201168,7 @@
   <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="CanalVie.ca@HD">
     <title>Décore ta vie : Top 25</title>
   </programme>
-  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="Casa.ca@HD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="Casa.ca@HD">
     <title>MasterChef Junior</title>
   </programme>
   <programme channel="Citytv.ca@SD" start="20261221220000 +0000" stop="20261221230000 +0000">
@@ -201582,7 +201459,7 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="Evasion.ca@SD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="Evasion.ca@SD">
     <title>Josh Gates, traqueur de mystères</title>
   </programme>
   <programme channel="FXCanada.ca@HD" start="20261221220000 +0000" stop="20261221230000 +0000">
@@ -202103,10 +201980,10 @@
       <value>6</value>
     </rating>
   </programme>
-  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="ICIARTV.ca@HD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="ICIARTV.ca@HD">
     <title>Hercule Poirot</title>
   </programme>
-  <programme start="20261221220000 +0000" stop="20261221225900 +0000" channel="ICIMontreal.ca@HD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="ICIMontreal.ca@HD">
     <title>Les Pays d'en Haut</title>
   </programme>
   <programme channel="ICIOntario.ca@HD" start="20261221220000 +0000" stop="20261221225900 +0000">
@@ -202145,7 +202022,7 @@
     <icon src="http://dtil.tmsimg.com/assets/p18698522_b_h10_ab.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
-  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="ICIVancouver.ca@HD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="ICIVancouver.ca@HD">
     <title>Deux coeurs à Noël</title>
   </programme>
   <programme channel="InvestigationDiscovery.ca@SD" start="20261221220000 +0000" stop="20261221230000 +0000">
@@ -202368,7 +202245,7 @@
       <value>A14</value>
     </rating>
   </programme>
-  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="MeteoMedia.ca@HD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="MeteoMedia.ca@HD">
     <title>Prévisions météorologiques</title>
   </programme>
   <programme channel="MiracleChannel.ca@SD" start="20261221220000 +0000" stop="20261221223000 +0000">
@@ -202557,10 +202434,10 @@
     <icon src="http://dtil.tmsimg.com/assets/p18753306_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
-  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="RDS.ca@HD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="RDS.ca@HD">
     <title>Le 5 à 7</title>
   </programme>
-  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="RDSInfo.ca@HD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="RDSInfo.ca@HD">
     <title>Panorama</title>
   </programme>
   <programme channel="ShoppingChannel.ca@SD" start="20261221220000 +0000" stop="20261221230000 +0000">
@@ -202729,13 +202606,13 @@
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003KVCMN.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
-  <programme start="20261221220000 +0000" stop="20261221225000 +0000" channel="TV5Quebec.ca@HD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="TV5Quebec.ca@HD">
     <title>Tout le monde veut prendre sa place</title>
   </programme>
   <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="TVASports2.ca@HD">
     <title>Long Range Hunter</title>
   </programme>
-  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="TeleQuebec.ca@HD">
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="TeleQuebec.ca@HD">
     <title>Documentaire</title>
   </programme>
   <programme channel="Temoin.ca@HD" start="20261221220000 +0000" stop="20261222000000 +0000">
@@ -203218,7 +203095,7 @@
       <value>SAM 13</value>
     </rating>
   </programme>
-  <programme start="20261221221500 +0000" stop="20261222001000 +0000" channel="SuperEcran1.ca@HD">
+  <programme start="20261221221500 +0000" stop="20261221224500 +0000" channel="SuperEcran1.ca@HD">
     <title>Priscilla</title>
   </programme>
   <programme start="20261221221500 +0000" stop="20261221223000 +0000" channel="TFO.ca@HD">
@@ -203897,7 +203774,7 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221223000 +0000" stop="20261221233000 +0000" channel="CanalVie.ca@HD">
+  <programme start="20261221223000 +0000" stop="20261221230000 +0000" channel="CanalVie.ca@HD">
     <title>Vendre ou rénover?</title>
   </programme>
   <programme channel="CartoonNetwork.ca@HD" start="20261221223000 +0000" stop="20261221224500 +0000">
@@ -204340,7 +204217,7 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221223000 +0000" stop="20261221225900 +0000" channel="ICIRDI.ca@HD">
+  <programme start="20261221223000 +0000" stop="20261221230000 +0000" channel="ICIRDI.ca@HD">
     <title>Zone économie: profil</title>
   </programme>
   <programme channel="ICITele.ca@HD" start="20261221223000 +0000" stop="20261221230000 +0000">
@@ -205195,7 +205072,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221224500 +0000" stop="20261221230000 +0000" channel="TFO.ca@HD">
+  <programme start="20261221224500 +0000" stop="20261221231500 +0000" channel="TFO.ca@HD">
     <title>Rebelles</title>
   </programme>
   <programme channel="YTV.ca@HD" start="20261221224500 +0000" stop="20261221230000 +0000">
@@ -236730,6 +236607,9 @@
     <episode-num system="onscreen">E30</episode-num>
     <previously-shown />
   </programme>
+  <programme start="20261222050000 +0000" stop="20261222053000 +0000" channel="TVASports2.ca@HD">
+    <title>Dans l'oeil du chat</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261222050000 +0000" stop="20261222053000 +0000">
     <title lang="fr">Vlog</title>
     <desc lang="fr">Dominic Arpin présente les crimes qui captivent le web; enquêtes citoyennes virales, phénomènes policiers, infractions qui génèrent des millions de clics: rien n'échappe à la loupe de l'animateur et de son équipe.</desc>
@@ -238877,6 +238757,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E31</episode-num>
     <previously-shown />
+  </programme>
+  <programme start="20261222053000 +0000" stop="20261222060000 +0000" channel="TVASports2.ca@HD">
+    <title>Isa, femme de sports</title>
   </programme>
   <programme channel="Temoin.ca@HD" start="20261222053000 +0000" stop="20261222060000 +0000">
     <title lang="fr">Vlog</title>
@@ -241431,6 +241314,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
+  <programme start="20261222060000 +0000" stop="20261222063000 +0000" channel="TVASports2.ca@HD">
+    <title>Infopublicité</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261222060000 +0000" stop="20261222070000 +0000">
     <title lang="en">Scamanda</title>
     <sub-title lang="en">Stade 1: Épouse parfaite, vie parfaite</sub-title>
@@ -243610,6 +243496,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E31</episode-num>
     <previously-shown />
+  </programme>
+  <programme start="20261222063000 +0000" stop="20261222073000 +0000" channel="TVASports2.ca@HD">
+    <title>Le magazine de la WTA</title>
   </programme>
   <programme channel="WGN.ca@SD" start="20261222063000 +0000" stop="20261222070000 +0000">
     <title lang="en">Last Man Standing</title>
@@ -248637,6 +248526,9 @@
     <episode-num system="onscreen">E31</episode-num>
     <previously-shown />
   </programme>
+  <programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="TVASports2.ca@HD">
+    <title>Héroïnes</title>
+  </programme>
   <programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="Unis.ca@HD">
     <title>Hunter X Hunter</title>
   </programme>
@@ -251470,6 +251362,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p19487661_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
+  <programme start="20261222080000 +0000" stop="20261222083000 +0000" channel="TVASports2.ca@HD">
+    <title>Héroïnes</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261222080000 +0000" stop="20261222090000 +0000">
     <title lang="fr">Tuez, vous êtes filmé!</title>
     <sub-title lang="fr">L'empreinte sanglante</sub-title>
@@ -253272,6 +253167,9 @@
     <category lang="en">Sports talk</category>
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <previously-shown />
+  </programme>
+  <programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="TVASports2.ca@HD">
+    <title>Héroïnes</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261222083000 +0000" stop="20261222085500 +0000">
     <title lang="en">Thomas &amp; Friends: All Engines Go</title>
@@ -256620,6 +256518,9 @@
   <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="TV5Quebec.ca@HD">
     <title>L'anneau</title>
   </programme>
+  <programme start="20261222090000 +0000" stop="20261222093000 +0000" channel="TVASports2.ca@HD">
+    <title>Héroïnes</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261222090000 +0000" stop="20261222100000 +0000">
     <title lang="fr">Tuez, vous êtes filmé!</title>
     <sub-title lang="fr">Feu dans le désert</sub-title>
@@ -258220,6 +258121,9 @@
     <category lang="en">Sports talk</category>
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <previously-shown />
+  </programme>
+  <programme start="20261222093000 +0000" stop="20261222100000 +0000" channel="TVASports2.ca@HD">
+    <title>Héroïnes</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261222093000 +0000" stop="20261222094500 +0000">
     <title lang="en">Ben &amp; Holly's Little Kingdom</title>
@@ -261365,6 +261269,9 @@
   <programme start="20261222100000 +0000" stop="20261222101400 +0000" channel="TVAMontreal.ca@HD">
     <title>La victoire de l'amour</title>
   </programme>
+  <programme start="20261222100000 +0000" stop="20261222103000 +0000" channel="TVASports2.ca@HD">
+    <title>Héroïnes</title>
+  </programme>
   <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="TeleQuebec.ca@HD">
     <title>La Pat'Patrouille : Feu de foyer festif</title>
   </programme>
@@ -262836,6 +262743,9 @@
   </programme>
   <programme start="20261222103000 +0000" stop="20261222110000 +0000" channel="TVAMontreal.ca@HD">
     <title>Infopublicité</title>
+  </programme>
+  <programme start="20261222103000 +0000" stop="20261222110000 +0000" channel="TVASports2.ca@HD">
+    <title>Héroïnes</title>
   </programme>
   <programme channel="Temoin.ca@HD" start="20261222103000 +0000" stop="20261222110000 +0000">
     <title lang="fr">Un meurtrier parmi nous</title>
@@ -266082,6 +265992,9 @@
   <programme start="20261222110000 +0000" stop="20261222113000 +0000" channel="TVAMontreal.ca@HD">
     <title>Les Looney Tunes</title>
   </programme>
+  <programme start="20261222110000 +0000" stop="20261222113000 +0000" channel="TVASports2.ca@HD">
+    <title>Infopublicité</title>
+  </programme>
   <programme start="20261222110000 +0000" stop="20261222112300 +0000" channel="TeleQuebec.ca@HD">
     <title>Mighty Express : L'aventure de Noël</title>
   </programme>
@@ -268298,6 +268211,9 @@
   </programme>
   <programme start="20261222113000 +0000" stop="20261222152900 +0000" channel="TVAMontreal.ca@HD">
     <title>Salut bonjour</title>
+  </programme>
+  <programme start="20261222113000 +0000" stop="20261222140000 +0000" channel="TVASports2.ca@HD">
+    <title>Red Bull Cliff Diving</title>
   </programme>
   <programme channel="VisionTV.ca@HD" start="20261222113000 +0000" stop="20261222120000 +0000">
     <title lang="en">Tomorrow's World</title>
@@ -283219,6 +283135,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p19487661_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="TVASports2.ca@HD">
+    <title>Le magazine de la WTA</title>
+  </programme>
   <programme start="20261222140000 +0000" stop="20261222153800 +0000" channel="TeleQuebec.ca@HD">
     <title>Opération arctique</title>
   </programme>
@@ -289090,6 +289009,9 @@
   <programme start="20261222150000 +0000" stop="20261222153000 +0000" channel="TV5Quebec.ca@HD">
     <title>Journal de France 2 - 13 h</title>
   </programme>
+  <programme start="20261222150000 +0000" stop="20261222153000 +0000" channel="TVASports2.ca@HD">
+    <title>Infopublicité</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261222150000 +0000" stop="20261222170000 +0000">
     <title lang="fr">L'intrus</title>
     <desc lang="fr">De jeunes mariés achètent une superbe maison qui s'étend sur plusieurs hectares de terrain à Napa Valley, seulement pour découvrir que l'homme à qui ils l'ont achetée refuse d'abandonner sa propriété. Ce dernier élabore un plan mortel afin de reprendre ce qui, selon lui, devrait lui revenir.</desc>
@@ -291603,6 +291525,9 @@
   </programme>
   <programme start="20261222153000 +0000" stop="20261222154500 +0000" channel="TV5Quebec.ca@HD">
     <title>Outremer l'info</title>
+  </programme>
+  <programme start="20261222153000 +0000" stop="20261222160000 +0000" channel="TVASports2.ca@HD">
+    <title>L'avant-match de la LNH</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261222153000 +0000" stop="20261222155500 +0000">
     <title lang="en">PAW Patrol</title>
@@ -295204,6 +295129,9 @@
     <category lang="en">Sports talk</category>
     <icon src="http://dtil.tmsimg.com/assets/p19487661_b_h8_ac.jpg?w=960&amp;h=540" />
     <previously-shown />
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222183000 +0000" channel="TVASports2.ca@HD">
+    <title>Le Hockey LNH</title>
   </programme>
   <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="TeleQuebec.ca@HD">
     <title>Hiveraganza</title>
@@ -307144,6 +307072,9 @@
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003KNPDG.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
+  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="TVASports2.ca@HD">
+    <title>L'avant-match de la LNH</title>
+  </programme>
   <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="Unis.ca@HD">
     <title>Ramdam</title>
   </programme>
@@ -310451,6 +310382,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p11433618_b_h10_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E6</episode-num>
     <previously-shown />
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222213000 +0000" channel="TVASports2.ca@HD">
+    <title>Le Hockey LNH</title>
   </programme>
   <programme start="20261222190000 +0000" stop="20261222192800 +0000" channel="TeleQuebec.ca@HD">
     <title>Les mystérieuses cités d'or</title>
@@ -322910,6 +322844,9 @@
   <programme start="20261222213000 +0000" stop="20261222215300 +0000" channel="TFO.ca@HD">
     <title>Savoirs Légendaires</title>
   </programme>
+  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="TVASports2.ca@HD">
+    <title>Au sommet</title>
+  </programme>
   <programme channel="WGN.ca@SD" start="20261222213000 +0000" stop="20261222220000 +0000">
     <title lang="en">Judy Justice</title>
     <sub-title lang="en">The Love Bomb Loan and Beard Product Heist</sub-title>
@@ -326075,6 +326012,9 @@
   <programme start="20261222220000 +0000" stop="20261222225000 +0000" channel="TV5Quebec.ca@HD">
     <title>Tout le monde veut prendre sa place</title>
   </programme>
+  <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="TVASports2.ca@HD">
+    <title>Expédition faune</title>
+  </programme>
   <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="TeleQuebec.ca@HD">
     <title>Documentaire</title>
   </programme>
@@ -328151,6 +328091,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E13</episode-num>
     <previously-shown />
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="TVASports2.ca@HD">
+    <title>Long Range Hunter</title>
   </programme>
   <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="Unis.ca@HD">
     <title>Tactik</title>
@@ -331602,6 +331545,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
+  <programme start="20261222230000 +0000" stop="20261222233000 +0000" channel="TVASports2.ca@HD">
+    <title>Le guide de l'auto 2026</title>
+  </programme>
   <programme start="20261222230000 +0000" stop="20261222233000 +0000" channel="TeleQuebec.ca@HD">
     <title>Qui a poussé Mélodie?</title>
   </programme>
@@ -333502,6 +333448,9 @@
   </programme>
   <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="TV5Quebec.ca@HD">
     <title>Journal de France 2</title>
+  </programme>
+  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="TVASports2.ca@HD">
+    <title>L'académie du Guide de l'auto</title>
   </programme>
   <programme start="20261222233000 +0000" stop="20261223005200 +0000" channel="TeleQuebec.ca@HD">
     <title>Astérix et la surprise de César</title>
@@ -336770,6 +336719,9 @@
   </programme>
   <programme start="20261223000000 +0000" stop="20261223020000 +0000" channel="TV5Quebec.ca@HD">
     <title>Des racines et des ailes</title>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223020000 +0000" channel="TVASports2.ca@HD">
+    <title>UFC en direct - Combats préliminaires</title>
   </programme>
   <programme channel="Temoin.ca@HD" start="20261223000000 +0000" stop="20261223020000 +0000">
     <title lang="fr">Assaut sur Londres</title>
@@ -346773,6 +346725,9 @@
   </programme>
   <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="TVAMontreal.ca@HD">
     <title>Noël, une tradition en chanson (2023)</title>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="TVASports2.ca@HD">
+    <title>UFC en direct - Fight night</title>
   </programme>
   <programme channel="Temoin.ca@HD" start="20261223020000 +0000" stop="20261223043000 +0000">
     <title lang="fr">Le justicier 2</title>
@@ -360037,6 +359992,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="TVASports2.ca@HD">
+    <title>Branché sur l'Éthiopie</title>
+  </programme>
   <programme channel="TheWeatherNetwork.ca@HD" start="20261223050000 +0000" stop="20261223060000 +0000">
     <title lang="en">Overnight on The Weather Network</title>
     <desc lang="en">Recapping the day's weather stories with forecasts for the days ahead.</desc>
@@ -365200,6 +365158,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
+  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="TVASports2.ca@HD">
+    <title>Infopublicité</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261223060000 +0000" stop="20261223070000 +0000">
     <title lang="en">Scamanda</title>
     <sub-title lang="en">Stade 3: Les rouages de la justice</sub-title>
@@ -367190,6 +367151,9 @@
     <rating system="Canadian Parental Rating">
       <value>18+</value>
     </rating>
+  </programme>
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
   </programme>
   <programme channel="WGN.ca@SD" start="20261223063000 +0000" stop="20261223070000 +0000">
     <title lang="en">Last Man Standing</title>
@@ -370174,6 +370138,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261223070000 +0000" stop="20261223080000 +0000">
     <title lang="en">Scamanda</title>
     <sub-title lang="en">Stade 4 Attrapez-moi si vous le pouvez</sub-title>
@@ -372442,6 +372409,9 @@
     <category lang="en">Hockey</category>
     <icon src="http://dtil.tmsimg.com/assets/p34526766_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
+  </programme>
+  <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
   </programme>
   <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="Unis.ca@HD">
     <title>Hunter X Hunter</title>
@@ -375118,6 +375088,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
+  <programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261223080000 +0000" stop="20261223090000 +0000">
     <title lang="fr">Le prince charmant n'existe pas</title>
     <sub-title lang="fr">Le genou au sol, le bouquet et la bague</sub-title>
@@ -376752,6 +376725,9 @@
     <star-rating system="TMS">
       <value>4.0/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261223083000 +0000" stop="20261223085500 +0000">
     <title lang="en">Thomas &amp; Friends: All Engines Go</title>
@@ -379917,6 +379893,9 @@
   <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="TV5Quebec.ca@HD">
     <title>L'anneau</title>
   </programme>
+  <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261223090000 +0000" stop="20261223100000 +0000">
     <title lang="fr">Le prince charmant n'existe pas</title>
     <sub-title lang="fr">Derrière le conte de fées</sub-title>
@@ -381417,6 +381396,9 @@
     <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
       <value>16</value>
     </rating>
+  </programme>
+  <programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261223093000 +0000" stop="20261223094500 +0000">
     <title lang="en">Ben &amp; Holly's Little Kingdom</title>
@@ -384530,6 +384512,9 @@
   <programme start="20261223100000 +0000" stop="20261223101400 +0000" channel="TVAMontreal.ca@HD">
     <title>La victoire de l'amour</title>
   </programme>
+  <programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
+  </programme>
   <programme start="20261223100000 +0000" stop="20261223102300 +0000" channel="TeleQuebec.ca@HD">
     <title>La Pat'Patrouille</title>
   </programme>
@@ -385926,6 +385911,9 @@
   </programme>
   <programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="TVAMontreal.ca@HD">
     <title>Infopublicité</title>
+  </programme>
+  <programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
   </programme>
   <programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="Unis.ca@HD">
     <title>50 façons de tuer sa mère</title>
@@ -389073,6 +389061,9 @@
   <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="TVAMontreal.ca@HD">
     <title>Les Looney Tunes</title>
   </programme>
+  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261223110000 +0000" stop="20261223120000 +0000">
     <title lang="fr">Jemma Mitchell: la dépeceuse de Londres</title>
     <desc lang="fr">Le 27 juin 2021, des vacanciers découvrent des restes humains décapités. La victime est Deborah Chong, une Londonienne de 67 ans.</desc>
@@ -391299,6 +391290,9 @@
   </programme>
   <programme start="20261223113000 +0000" stop="20261223152900 +0000" channel="TVAMontreal.ca@HD">
     <title>Salut bonjour</title>
+  </programme>
+  <programme start="20261223113000 +0000" stop="20261223120000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme channel="VisionTV.ca@HD" start="20261223113000 +0000" stop="20261223120000 +0000">
     <title lang="en">Tomorrow's World</title>
@@ -393843,6 +393837,9 @@
   <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="TV5Quebec.ca@HD">
     <title>Allons boire ailleurs</title>
   </programme>
+  <programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261223120000 +0000" stop="20261223130000 +0000">
     <title lang="fr">Jemma Mitchell: la dépeceuse de Londres</title>
     <desc lang="fr">La police arrête Gemma Mitchell, suspecte du meurtre de Deborah Chong, disposant d'un dossier circonstanciel. Le cinéaste examine comment les preuves de vidéosurveillance mènent à son arrestation.</desc>
@@ -395936,6 +395933,9 @@
     <category lang="en">Hockey</category>
     <icon src="http://dtil.tmsimg.com/assets/p34526766_b_h8_aa.jpg?w=960&amp;h=540" />
     <previously-shown />
+  </programme>
+  <programme start="20261223123000 +0000" stop="20261223130000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261223123000 +0000" stop="20261223123500 +0000">
     <title lang="en">Peppa Pig</title>
@@ -399705,6 +399705,9 @@
   <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="TV5Quebec.ca@HD">
     <title>Nous, les Européens</title>
   </programme>
+  <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme start="20261223130000 +0000" stop="20261223131000 +0000" channel="TeleQuebec.ca@HD">
     <title>Les Pingouins de Madagascar - Mission Noël</title>
   </programme>
@@ -402073,6 +402076,9 @@
   </programme>
   <programme start="20261223133000 +0000" stop="20261223143000 +0000" channel="TV5Quebec.ca@HD">
     <title>Le 23 h France info</title>
+  </programme>
+  <programme start="20261223133000 +0000" stop="20261223140000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261223133000 +0000" stop="20261223135500 +0000" channel="TeleQuebec.ca@HD">
     <title>La Pat'Patrouille</title>
@@ -405762,6 +405768,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
+  <programme start="20261223140000 +0000" stop="20261223143000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme start="20261223140000 +0000" stop="20261223153400 +0000" channel="TeleQuebec.ca@HD">
     <title>Oscar et le monde des chats</title>
   </programme>
@@ -407792,6 +407801,9 @@
   </programme>
   <programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="TV5Quebec.ca@HD">
     <title>Journal belge</title>
+  </programme>
+  <programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="Unis.ca@HD">
     <title>50 façons de tuer sa mère</title>
@@ -411328,6 +411340,9 @@
   <programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="TV5Quebec.ca@HD">
     <title>Journal de France 2 - 13 h</title>
   </programme>
+  <programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="TVASports2.ca@HD">
+    <title>Infopublicité</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261223150000 +0000" stop="20261223170000 +0000">
     <title lang="fr">Elizabeth Smart, kidnappée à 14 ans</title>
     <desc lang="fr">La police de Salt Lake City déclenche une vaste enquête pour retrouver vivante une adolescente, kidnappée dans sa chambre à coucher.</desc>
@@ -413935,6 +413950,9 @@
   </programme>
   <programme start="20261223153000 +0000" stop="20261223154500 +0000" channel="TV5Quebec.ca@HD">
     <title>Outremer l'info</title>
+  </programme>
+  <programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme channel="Treehouse.ca@HD" start="20261223153000 +0000" stop="20261223154500 +0000">
     <title lang="en">PAW Patrol</title>
@@ -417529,6 +417547,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p492912_b_h10_ae.jpg?w=960&amp;h=540" />
     <previously-shown />
   </programme>
+  <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="TeleQuebec.ca@HD">
     <title>Hiveraganza</title>
   </programme>
@@ -419569,6 +419590,9 @@
   </programme>
   <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="RDSInfo.ca@HD">
     <title>Sports 30</title>
+  </programme>
+  <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261223163000 +0000" stop="20261223165600 +0000" channel="TeleQuebec.ca@HD">
     <title>Le monde secret du père Noël</title>
@@ -422945,6 +422969,9 @@
   <programme start="20261223170000 +0000" stop="20261223180500 +0000" channel="TV5Quebec.ca@HD">
     <title>Le 64'</title>
   </programme>
+  <programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme start="20261223170000 +0000" stop="20261223182900 +0000" channel="TeleQuebec.ca@HD">
     <title>Tous à l'Ouest: Une aventure de Lucky Luke</title>
   </programme>
@@ -424932,6 +424959,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E11</episode-num>
     <previously-shown />
+  </programme>
+  <programme start="20261223173000 +0000" stop="20261223180000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261223173000 +0000" stop="20261223180000 +0000" channel="Unis.ca@HD">
     <title>La guerre du web</title>
@@ -428157,6 +428187,9 @@
   <programme start="20261223180000 +0000" stop="20261223194500 +0000" channel="TVAMontreal.ca@HD">
     <title>Noël au paradis</title>
   </programme>
+  <programme start="20261223180000 +0000" stop="20261223183000 +0000" channel="TVASports2.ca@HD">
+    <title>Au sommet</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261223180000 +0000" stop="20261223190000 +0000">
     <title lang="fr">Crimes insolites près de chez vous</title>
     <sub-title lang="fr">Outrage aux cadavres</sub-title>
@@ -429810,6 +429843,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E17</episode-num>
     <previously-shown />
+  </programme>
+  <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="TVASports2.ca@HD">
+    <title>L'académie du Guide de l'auto</title>
   </programme>
   <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="Unis.ca@HD">
     <title>Dans une galaxie près de chez vous</title>
@@ -432691,6 +432727,9 @@
     <category lang="en">Motorcycle racing</category>
     <icon src="http://dtil.tmsimg.com/assets/p27644807_b_h10_ab.jpg?w=960&amp;h=540" />
     <previously-shown />
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223213000 +0000" channel="TVASports2.ca@HD">
+    <title>Red Bull Cliff Diving</title>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223192800 +0000" channel="TeleQuebec.ca@HD">
     <title>Les mystérieuses cités d'or</title>
@@ -445212,6 +445251,9 @@
     <icon src="http://dtil.tmsimg.com/assets/p11413944_b_h10_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E32</episode-num>
     <previously-shown />
+  </programme>
+  <programme start="20261223213000 +0000" stop="20261224000000 +0000" channel="TVASports2.ca@HD">
+    <title>Red Bull Cliff Diving</title>
   </programme>
   <programme channel="WGN.ca@SD" start="20261223213000 +0000" stop="20261223220000 +0000">
     <title lang="en">Judy Justice</title>
@@ -459270,6 +459312,9 @@
   <programme start="20261224000000 +0000" stop="20261224020000 +0000" channel="TV5Quebec.ca@HD">
     <title>Des racines et des ailes</title>
   </programme>
+  <programme start="20261224000000 +0000" stop="20261224020000 +0000" channel="TVASports2.ca@HD">
+    <title>UFC en direct - Combats préliminaires</title>
+  </programme>
   <programme channel="Temoin.ca@HD" start="20261224000000 +0000" stop="20261224023000 +0000">
     <title lang="fr">L'ultime assaut</title>
     <desc lang="fr">Lors d'une tentative d'assassinat contre le président américain, l'agent des services secrets Mike Banning est accusé à tort et placé en détention. Après s'être échappé, il doit déjouer sa propre agence ainsi que le FBI alors qu'il tente de trouver le responsable. Voulant découvrir la vérité, Banning se tourne vers des alliés improbables pour blanchir son nom, protéger sa famille et sauver le pays des dangers imminents.</desc>
@@ -469510,6 +469555,9 @@
   </programme>
   <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="TVAMontreal.ca@HD">
     <title>Noël, une tradition en chanson (2021)</title>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="TVASports2.ca@HD">
+    <title>UFC en direct - Fight night</title>
   </programme>
   <programme channel="TheWeatherNetwork.ca@HD" start="20261224020000 +0000" stop="20261224030000 +0000">
     <title lang="en">Evenings on the Weather Network</title>
@@ -487183,6 +487231,9 @@
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="RDSInfo.ca@HD">
     <title>Panorama</title>
   </programme>
+  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="TVASports2.ca@HD">
+    <title>Isa, femme de sports</title>
+  </programme>
   <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="Unis.ca@HD">
     <title>Trait d'humour</title>
   </programme>
@@ -487212,6 +487263,9 @@
   </programme>
   <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="RDS2.ca@HD">
     <title>30 images/seconde</title>
+  </programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="TVASports2.ca@HD">
+    <title>Isa, femme de sports</title>
   </programme>
   <programme start="20261225053000 +0000" stop="20261225080000 +0000" channel="addikTV.ca@HD">
     <title>Le mystérieux messager</title>
@@ -487252,6 +487306,9 @@
   <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="RDSInfo.ca@HD">
     <title>Panorama</title>
   </programme>
+  <programme start="20261225060000 +0000" stop="20261225063000 +0000" channel="TVASports2.ca@HD">
+    <title>Isa, femme de sports</title>
+  </programme>
   <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="Unis.ca@HD">
     <title>Nouveaux visages de l'humour</title>
   </programme>
@@ -487278,6 +487335,9 @@
   </programme>
   <programme start="20261225063000 +0000" stop="20261225073000 +0000" channel="RDS2.ca@HD">
     <title>Le 5 à 7</title>
+  </programme>
+  <programme start="20261225063000 +0000" stop="20261225070000 +0000" channel="TVASports2.ca@HD">
+    <title>Isa, femme de sports</title>
   </programme>
   <programme start="20261225063500 +0000" stop="20261225081000 +0000" channel="Cinepop.ca@HD">
     <title>Second d</title>
@@ -487318,6 +487378,9 @@
   <programme start="20261225070000 +0000" stop="20261225082500 +0000" channel="TFO.ca@HD">
     <title>Storybox ukrainienne: Les voix de la guerre</title>
   </programme>
+  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="TVASports2.ca@HD">
+    <title>Isa, femme de sports</title>
+  </programme>
   <programme start="20261225070000 +0000" stop="20261225090100 +0000" channel="TeleQuebec.ca@HD">
     <title>Goldfinger</title>
   </programme>
@@ -487341,6 +487404,9 @@
   </programme>
   <programme start="20261225073000 +0000" stop="20261225100000 +0000" channel="RDS2.ca@HD">
     <title>Basketball</title>
+  </programme>
+  <programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="TVASports2.ca@HD">
+    <title>Isa, femme de sports</title>
   </programme>
   <programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="Unis.ca@HD">
     <title>Hunter X Hunter</title>
@@ -487371,6 +487437,9 @@
   </programme>
   <programme start="20261225080000 +0000" stop="20261225090000 +0000" channel="RDSInfo.ca@HD">
     <title>Panorama</title>
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="TVASports2.ca@HD">
+    <title>Isa, femme de sports</title>
   </programme>
   <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="Unis.ca@HD">
     <title>Hunter X Hunter</title>
@@ -487407,6 +487476,9 @@
   </programme>
   <programme start="20261225083000 +0000" stop="20261225100000 +0000" channel="PlanetePlus.ca@HD">
     <title>Naachtun le royaume maya révélé</title>
+  </programme>
+  <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="TVASports2.ca@HD">
+    <title>Isa, femme de sports</title>
   </programme>
   <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="Unis.ca@HD">
     <title>Hunter X Hunter</title>
@@ -487446,6 +487518,9 @@
   </programme>
   <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="TV5Quebec.ca@HD">
     <title>L'anneau</title>
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="TVASports2.ca@HD">
+    <title>Le magazine de la WTA</title>
   </programme>
   <programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="Unis.ca@HD">
     <title>Ramdam</title>
@@ -487519,6 +487594,9 @@
   <programme start="20261225100000 +0000" stop="20261225101400 +0000" channel="TVAMontreal.ca@HD">
     <title>La victoire de l'amour</title>
   </programme>
+  <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
+  </programme>
   <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="TeleQuebec.ca@HD">
     <title>La Pat'Patrouille : Feu de foyer festif</title>
   </programme>
@@ -487560,6 +487638,9 @@
   </programme>
   <programme start="20261225103000 +0000" stop="20261225104500 +0000" channel="TVAMontreal.ca@HD">
     <title>Les aventures de Tom &amp; Jerry</title>
+  </programme>
+  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="TVASports2.ca@HD">
+    <title>50 ans de sports</title>
   </programme>
   <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="Unis.ca@HD">
     <title>50 façons de tuer sa mère</title>
@@ -487621,6 +487702,9 @@
   <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="TV5Quebec.ca@HD">
     <title>Demain l'Afrique</title>
   </programme>
+  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="TVASports2.ca@HD">
+    <title>Ski Mag</title>
+  </programme>
   <programme start="20261225110000 +0000" stop="20261225110500 +0000" channel="TeleQuebec.ca@HD">
     <title>Simon</title>
   </programme>
@@ -487662,6 +487746,9 @@
   </programme>
   <programme start="20261225113000 +0000" stop="20261225114500 +0000" channel="TFO.ca@HD">
     <title>Gang de Hockey</title>
+  </programme>
+  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="TVASports2.ca@HD">
+    <title>Ski Mag</title>
   </programme>
   <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="Unis.ca@HD">
     <title>Les inventifs</title>
@@ -487723,6 +487810,9 @@
   <programme start="20261225120000 +0000" stop="20261225130000 +0000" channel="TV5Quebec.ca@HD">
     <title>Saveurs précieuses</title>
   </programme>
+  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="TVASports2.ca@HD">
+    <title>Ski Mag</title>
+  </programme>
   <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="Unis.ca@HD">
     <title>Les inventifs</title>
   </programme>
@@ -487755,6 +487845,9 @@
   </programme>
   <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="TFO.ca@HD">
     <title>Le studio</title>
+  </programme>
+  <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="TVASports2.ca@HD">
+    <title>Ski Mag</title>
   </programme>
   <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="Unis.ca@HD">
     <title>Les inventifs</title>
@@ -487813,6 +487906,9 @@
   <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="TV5Quebec.ca@HD">
     <title>Mon animal et moi</title>
   </programme>
+  <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="TVASports2.ca@HD">
+    <title>Ski Mag</title>
+  </programme>
   <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="Unis.ca@HD">
     <title>Ramdam</title>
   </programme>
@@ -487848,6 +487944,9 @@
   </programme>
   <programme start="20261225133000 +0000" stop="20261225152900 +0000" channel="TVAMontreal.ca@HD">
     <title>Beethoven 3</title>
+  </programme>
+  <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="TVASports2.ca@HD">
+    <title>Ski Mag</title>
   </programme>
   <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="Unis.ca@HD">
     <title>Tactik</title>
@@ -487917,6 +488016,9 @@
   </programme>
   <programme start="20261225140000 +0000" stop="20261225141500 +0000" channel="TFO.ca@HD">
     <title>Les Dragouilles</title>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="TVASports2.ca@HD">
+    <title>Le magazine de la WTA</title>
   </programme>
   <programme start="20261225140000 +0000" stop="20261225152600 +0000" channel="TeleQuebec.ca@HD">
     <title>Les Elfkins: Opération pâtisserie</title>
@@ -487993,6 +488095,9 @@
   <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="TV5Quebec.ca@HD">
     <title>Journal de France 2 - 13 h</title>
   </programme>
+  <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="TVASports2.ca@HD">
+    <title>Infopublicité</title>
+  </programme>
   <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="Unis.ca@HD">
     <title>Chambres en ville</title>
   </programme>
@@ -488025,6 +488130,9 @@
   </programme>
   <programme start="20261225153000 +0000" stop="20261225154500 +0000" channel="TV5Quebec.ca@HD">
     <title>Outremer l'info</title>
+  </programme>
+  <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="TVASports2.ca@HD">
+    <title>Au sommet</title>
   </programme>
   <programme start="20261225153500 +0000" stop="20261225154100 +0000" channel="ICIVancouver.ca@HD">
     <title>Contes chrono</title>
@@ -488074,6 +488182,9 @@
   <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="RDSInfo.ca@HD">
     <title>Dans une classe à part</title>
   </programme>
+  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="TVASports2.ca@HD">
+    <title>Au sommet</title>
+  </programme>
   <programme start="20261225160000 +0000" stop="20261225164900 +0000" channel="TeleQuebec.ca@HD">
     <title>Le monde secret du père Noël</title>
   </programme>
@@ -488106,6 +488217,9 @@
   </programme>
   <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="RDSInfo.ca@HD">
     <title>Dans une classe à part</title>
+  </programme>
+  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="TVASports2.ca@HD">
+    <title>Au sommet</title>
   </programme>
   <programme start="20261225163100 +0000" stop="20261225165200 +0000" channel="TFO.ca@HD">
     <title>Pompom Ours - L'esprit de l'hiver</title>
@@ -488176,6 +488290,9 @@
   <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="TVAMontreal.ca@HD">
     <title>TVA nouvelles</title>
   </programme>
+  <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="TVASports2.ca@HD">
+    <title>Au sommet</title>
+  </programme>
   <programme start="20261225170000 +0000" stop="20261225183000 +0000" channel="TeleQuebec.ca@HD">
     <title>Dr. Seuss: Le chat dans le chapeau</title>
   </programme>
@@ -488217,6 +488334,9 @@
   </programme>
   <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="TVAMontreal.ca@HD">
     <title>Bloopers TVA</title>
+  </programme>
+  <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="TVASports2.ca@HD">
+    <title>Au sommet</title>
   </programme>
   <programme start="20261225174600 +0000" stop="20261225180000 +0000" channel="TFO.ca@HD">
     <title>Notes sur la mémoire et l'oubli</title>
@@ -488263,6 +488383,9 @@
   <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="TVAMontreal.ca@HD">
     <title>Notre plus belle saison</title>
   </programme>
+  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="TVASports2.ca@HD">
+    <title>Au sommet</title>
+  </programme>
   <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="Unis.ca@HD">
     <title>Radio Enfer</title>
   </programme>
@@ -488292,6 +488415,9 @@
   </programme>
   <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="TFO.ca@HD">
     <title>Si les routes avaient des oreilles / 12 récits de gens d'ici</title>
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261225183000 +0000" stop="20261225185400 +0000" channel="TeleQuebec.ca@HD">
     <title>Les vacances du Père Noël</title>
@@ -488350,6 +488476,9 @@
   <programme start="20261225190000 +0000" stop="20261225203000 +0000" channel="TFO.ca@HD">
     <title>Ducobu passe au vert!</title>
   </programme>
+  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="TeleQuebec.ca@HD">
     <title>Les mystérieuses cités d'or</title>
   </programme>
@@ -488373,6 +488502,9 @@
   </programme>
   <programme start="20261225193000 +0000" stop="20261225203000 +0000" channel="PlanetePlus.ca@HD">
     <title>Alice Guy, l'inconnue du 7e art</title>
+  </programme>
+  <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="TeleQuebec.ca@HD">
     <title>Hiveraganza</title>
@@ -488425,6 +488557,9 @@
   <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="TVAMontreal.ca@HD">
     <title>Infopublicité</title>
   </programme>
+  <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme start="20261225200000 +0000" stop="20261225213000 +0000" channel="TeleQuebec.ca@HD">
     <title>La ballade des Dalton</title>
   </programme>
@@ -488451,6 +488586,9 @@
   </programme>
   <programme start="20261225203000 +0000" stop="20261225212800 +0000" channel="TVAMontreal.ca@HD">
     <title>Les feux de l'amour</title>
+  </programme>
+  <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="Unis.ca@HD">
     <title>Dans une galaxie près de chez vous</title>
@@ -488503,6 +488641,9 @@
   <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="TV5Quebec.ca@HD">
     <title>L'anneau</title>
   </programme>
+  <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="Unis.ca@HD">
     <title>Dans une galaxie près de chez vous</title>
   </programme>
@@ -488535,6 +488676,9 @@
   </programme>
   <programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="RDSInfo.ca@HD">
     <title>30 images/seconde</title>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261225213000 +0000" stop="20261225213700 +0000" channel="TeleQuebec.ca@HD">
     <title>Les Dalton</title>
@@ -488617,6 +488761,9 @@
   <programme start="20261225220000 +0000" stop="20261225225000 +0000" channel="TV5Quebec.ca@HD">
     <title>Tout le monde veut prendre sa place</title>
   </programme>
+  <programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme start="20261225220000 +0000" stop="20261225225700 +0000" channel="TeleQuebec.ca@HD">
     <title>Documentaire</title>
   </programme>
@@ -488640,6 +488787,9 @@
   </programme>
   <programme start="20261225223000 +0000" stop="20261225224500 +0000" channel="TFO.ca@HD">
     <title>Gang de Hockey</title>
+  </programme>
+  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261225224500 +0000" stop="20261225230000 +0000" channel="TFO.ca@HD">
     <title>Gang de Hockey</title>
@@ -488692,6 +488842,9 @@
   <programme start="20261225230000 +0000" stop="20261225231500 +0000" channel="TFO.ca@HD">
     <title>Gang de Hockey</title>
   </programme>
+  <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
+  </programme>
   <programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="TeleQuebec.ca@HD">
     <title>Liam</title>
   </programme>
@@ -488727,6 +488880,9 @@
   </programme>
   <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="TV5Quebec.ca@HD">
     <title>Journal de France 2</title>
+  </programme>
+  <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="TVASports2.ca@HD">
+    <title>QVO (Québec à vol d'oiseau)</title>
   </programme>
   <programme start="20261225233000 +0000" stop="20261226005300 +0000" channel="TeleQuebec.ca@HD">
     <title>Astérix chez les Bretons</title>
@@ -488772,6 +488928,9 @@
   </programme>
   <programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="TV5Quebec.ca@HD">
     <title>Des racines et des ailes</title>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="TVASports2.ca@HD">
+    <title>UFC en direct - Combats préliminaires</title>
   </programme>
   <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="Unis.ca@HD">
     <title>Le grand ménage des Fêtes!</title>
@@ -488922,6 +489081,9 @@
   </programme>
   <programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="TVAMontreal.ca@HD">
     <title>Lise Dion - Chu rendue là</title>
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="TVASports2.ca@HD">
+    <title>UFC en direct - Fight night</title>
   </programme>
   <programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="planeteplus.ca">
     <title>Épidémies, l'empreinte de l'homme</title>
